@@ -1,0 +1,78 @@
+---
+import { Image } from 'astro:assets';
+import { journey, widths } from '@/components/results/data';
+import { postUrl, type Lang } from '@/lib/i18n';
+import { image } from '@/lib/images';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const steps = journey.steps.map((s) => ({ ...s, title: s.title[lang].split(', '), src: image(s.image.src), style: 'position' in s.image ? `object-position:${s.image.position}` : undefined }));
+---
+<section class="on-deep band" aria-labelledby="yol-h">
+  <div class="wrap">
+    <header>
+      <h2 id="yol-h">{journey.heading[lang]}</h2>
+      <p class="lead">{journey.intro[lang]}</p>
+    </header>
+    <ol>
+      {steps.map((s) => (
+        <li class:list={{ last: s.place === 1 }}>
+          <a href={postUrl(lang, s.post)}>
+            <span class="pic">
+              <Image src={s.src} alt={s.image.alt[lang]} widths={widths(s.src, [300, 480, 720])} sizes={s.place === 1 ? '(min-width:900px) 34vw, 100vw' : '(min-width:600px) 30vw, 40vw'} quality={82} loading="lazy" style={s.style} />
+              {s.place && <span class="num" aria-hidden="true">{s.place}</span>}
+            </span>
+            <span class="txt">
+              <strong>{s.title[0]}</strong>{s.title[1] && <span class="date">{s.title[1]}</span>}
+              <span class="say">{s.text[lang]}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+<style>
+  header{display:grid;gap:18px;margin-bottom:clamp(28px,3.4vw,52px)}
+  h2{max-width:13em}
+  ol{display:grid;gap:16px;--cell:48px}
+  a{display:grid;grid-template-columns:32% 1fr;gap:0 16px;text-decoration:none}
+  .pic{position:relative;display:block;aspect-ratio:1;overflow:hidden}
+  img{width:100%;height:100%;object-fit:cover}
+  /* the place stands on the photo like the first column of the ledger */
+  .num{position:absolute;left:0;top:0;display:grid;place-items:center;width:var(--cell);height:calc(var(--cell)*1.18);font-size:calc(var(--cell)*.82);font-weight:700;line-height:1;letter-spacing:-.05em;background:#fff;color:var(--ink)}
+  .last{--cell:72px}
+  .last .num{background:var(--lamp)}
+  .txt{display:grid;gap:4px;align-content:start}
+  strong{text-wrap:balance;font-size:20px;font-weight:700;line-height:1.2;letter-spacing:-.015em;text-decoration:underline #ffffff59 1px;text-underline-offset:.2em;transition:text-decoration-color .2s}
+  
+  .date{font-weight:600;line-height:1.3}
+  .say{color:var(--soft);max-width:32em;font-size:16px;line-height:1.4;text-wrap:pretty}
+  /* the name on this cover is cut in the file itself: a small square shows the hero alone */
+  @media(max-width:899px){
+    li:nth-child(2) img{transform:scale(1.4);transform-origin:0 25%}
+    li{margin-inline:calc(var(--pad)*-1)}
+    .txt{padding-right:var(--pad)}
+    .last a{display:block}
+    .last .pic{aspect-ratio:16/10}
+    .last .txt{padding:14px var(--pad) 0}
+    .last strong{font-size:24px}
+  }
+  @media(min-width:600px) and (max-width:899px){
+    ol{grid-template-columns:repeat(3,1fr);gap:28px 20px}
+    li{margin:0}
+    li:not(.last) a{display:block}
+    .txt{padding:12px 0 0}
+    .last{grid-column:1/-1}
+    .last a{display:grid;grid-template-columns:3fr 2fr;gap:24px}
+  }
+  @media(min-width:900px){
+    header{grid-template-columns:1fr minmax(0,24em);gap:var(--gap);align-items:end}
+    /* one line from the fourth place to the first */
+    ol{grid-template-columns:3fr 2.3fr 2.3fr 4.4fr;gap:clamp(16px,1.7vw,28px);--cell:clamp(56px,5vw,84px)}
+    .last{--cell:clamp(72px,6.4vw,112px)}
+    a{display:block}
+    .pic{aspect-ratio:auto;height:clamp(230px,23vw,400px);margin-bottom:16px}
+    .last strong{font-size:clamp(22px,1.9vw,30px)}
+  }
+  @media(hover:hover){a:hover strong{text-decoration-color:var(--lamp)}}
+</style>
