@@ -1,0 +1,63 @@
+---
+import { Picture } from 'astro:assets';
+import Bulb from '@/components/Bulb.astro';
+import IdeaRow from '@/components/IdeaRow.astro';
+import results from '@/data/results.json';
+import site from '@/data/site.json';
+import { glue } from '@/components/glue';
+import type { Lang } from '@/lib/i18n';
+import { image } from '@/lib/images';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = glue(site.hero);
+// The newest first place
+const won = results.items.filter((r) => r.place === 1).sort((a, b) => b.date.iso.localeCompare(a.date.iso))[0]!;
+---
+<section class="hero on-seal" data-stage data-level="0">
+  <div class="wrap grid">
+    <h1>{t.heading[lang]}</h1>
+    <a class="proof" href="#neticeler">
+      <span class="year">{won.date.iso.slice(0, 4)}</span>
+      <span class="what"><span class="sort">{t.proof[lang]}</span><strong>{won.result[lang]}, {won.contest[lang]}</strong><span class="who">{won.people.join(', ')}</span></span>
+    </a>
+    <div class="lamp"><Bulb lang={lang} pull wire /></div>
+    <div class="own"><IdeaRow lang={lang} id="ideya" /></div>
+    <p class="lead">{t.text[lang]}</p>
+    <figure>
+      <Picture src={image(t.photo.src)} alt={t.photo.alt[lang]} widths={[480, 720, 1059]} sizes="(max-width: 900px) 100vw, 62vw" formats={['avif', 'webp']} fallbackFormat="webp" loading="eager" />
+      <figcaption>{t.photo.caption[lang]}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+  .hero { position: relative; overflow-x: clip; --col: clamp(96px, 12vw, 200px) }
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) clamp(230px, 27vw, 440px); grid-template-areas: 'h1 lamp' 'proof lamp' 'own own' 'photo photo'; column-gap: var(--gap); padding-top: clamp(22px, 3.2vw, 56px) }
+  h1 { grid-area: h1; line-height: .98 }
+  .proof { grid-area: proof; align-self: end; display: grid; grid-template-columns: var(--col) 1fr; column-gap: var(--gap); align-items: center; padding-block: 28px 20px; text-decoration: none }
+  .year { font-size: clamp(34px, 4.4vw, 72px); font-weight: 700; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums }
+  .what > * { display: block; line-height: 1.35 }
+  .what strong { font-size: clamp(18px, 1.5vw, 22px) }
+  .sort, .who { font-size: 16px; color: var(--soft) }
+  @media (hover: hover) { .proof:hover strong { text-decoration: underline; text-underline-offset: .2em } }
+  .lamp { grid-area: lamp; align-self: end }
+  .own { grid-area: own }
+
+  /* below the row: the photograph leaves the page on the left, the paragraph keeps the bulb's column */
+  figure { grid-area: photo; width: 62vw; margin: 44px 0 0 calc((100vw - min(100vw, 1680px)) / -2 - var(--pad)) }
+  figure :global(img) { width: 100%; aspect-ratio: 3 / 2; object-fit: cover }
+  figcaption { position: absolute; left: calc(62vw + var(--gap)); bottom: 28px; max-width: 26em; font-size: 16px; color: var(--soft) }
+  .lead { grid-area: photo; justify-self: end; width: calc(100vw - 62vw - var(--pad) - var(--gap) - (100vw - min(100vw, 1680px)) / 2); margin-top: 40px }
+
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: minmax(0, 1fr) clamp(120px, 38vw, 260px); grid-template-areas: 'h1 h1' 'proof lamp' 'own own' 'photo photo' 'lead lead'; column-gap: 16px }
+    .proof { display: block; padding-block: 18px 14px }
+    .proof .year { display: none }
+    .what strong { font-size: 18px; margin-block: 2px }
+    .lamp { margin-top: 12px }
+    figure { width: auto; margin: 22px calc(var(--pad) * -1) 0 }
+    figcaption { position: static; padding: 10px var(--pad) 0; max-width: none }
+    .lead { grid-area: lead; width: auto; justify-self: start; margin-block: 26px 48px }
+  }
+  @media (max-width: 420px) { .who { display: none } }
+</style>

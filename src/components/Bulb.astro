@@ -1,0 +1,61 @@
+---
+/** The bulb of the centre's seal. `pull` adds the cord a visitor can pull. Brightness comes from data-level (0 to 5) on the closest [data-stage]. */
+import site from '@/data/site.json';
+import type { Lang } from '@/lib/i18n';
+interface Props { lang: Lang; pull?: boolean; wire?: boolean }
+const { lang, pull, wire } = Astro.props;
+---
+<div class="bulb" data-bulb>
+  <svg viewBox={wire ? '205 165 590 730' : '205 165 590 660'} aria-hidden="true">
+    <path class="top" d="M500 187 757 331 655 390A170 170 0 0 0 345 390L243 331Z" />
+    <path class="left" d="M225 365 308 411C328 423 331 440 331 462 335 540 372 588 418 612V738L485 776V805L225 660Z" />
+    <path class="right" d="M775 365 692 411C672 423 669 440 669 462 665 540 628 588 582 612V738L515 776V805L775 660Z" />
+    <path class="glass" d="M500 307A153 153 0 0 1 653 460C652 531 616 572 568 596V612H432V596C384 572 348 531 347 460A153 153 0 0 1 500 307Z" />
+    <circle class="glow" cx="500" cy="460" r="146" />
+    <path class="line" d="M354 413Q500 474 646 413" />
+    <g class="rays"><path d="m337 306 24 27" /><path d="m413 257 13 33" /><path d="M500 238V275" /><path d="m587 257-13 33" /><path d="m663 306-24 27" /></g>
+    <path class="line base" d="M434 642H566M436 677H564M446 712H554M478 744H522" />
+    <path class="wire" d={wire ? 'M500 750V895' : 'M500 750V805'} />
+    {pull && <g class="cord"><path d="M568 696C594 696 604 706 604 728V846" /><circle cx="604" cy="858" r="13" /></g>}
+  </svg>
+  {pull && <button type="button" data-cord aria-label={site.light.off[lang]} data-on={site.light.on[lang]} data-off={site.light.off[lang]}></button>}
+</div>
+
+<style>
+  .bulb { position: relative; --line: #fff; --left: var(--deep); --right: #ffffff26; --top: #ffffff52; --glow: 0 }
+  svg { display: block; width: 100%; height: auto; overflow: visible; fill: none; stroke: var(--line); stroke-width: 12; stroke-linecap: round; stroke-linejoin: round }
+  .top, .left, .right { stroke: none }
+  .top { fill: var(--top) }
+  .left { fill: var(--left) }
+  .right { fill: var(--right) }
+  /* flat light that grows with every few letters */
+  .glow { fill: var(--lamp); stroke: none; transform: scale(var(--glow)); transform-origin: 500px 460px; transition: transform .45s var(--ease) }
+  .rays path, .wire { transition: stroke .35s, opacity .35s }
+  .base { stroke-width: 15 }
+  .rays path { opacity: .35 }
+  .cord { stroke-width: 5; transition: transform .25s var(--ease) }
+  .cord circle { fill: var(--lamp); stroke: none }
+  .bulb:has(button:hover) .cord { transform: translateY(8px) }
+  .bulb:has(button:active) .cord { transform: translateY(26px) }
+  button { position: absolute; left: 67.6%; top: 77%; width: 52px; height: 23%; min-height: 48px; translate: -50% 0; touch-action: manipulation }
+
+  :global([data-level='1']) .bulb { --glow: .3 }
+  :global([data-level='2']) .bulb { --glow: .5 }
+  :global([data-level='3']) .bulb { --glow: .7 }
+  :global([data-level='4']) .bulb { --glow: .86 }
+  :global([data-level='5']) .bulb { --glow: 1 }
+  :global([data-level='5']) .glass { fill: var(--lamp) }
+  :global(:is([data-level='1'], [data-level='2'], [data-level='3'], [data-level='4'], [data-level='5'])) .wire,
+  :global(:is([data-level='1'], [data-level='2'], [data-level='3'], [data-level='4'], [data-level='5'])) .rays path:nth-child(1),
+  :global(:is([data-level='2'], [data-level='3'], [data-level='4'], [data-level='5'])) .rays path:nth-child(2),
+  :global(:is([data-level='3'], [data-level='4'], [data-level='5'])) .rays path:nth-child(3),
+  :global(:is([data-level='4'], [data-level='5'])) .rays path:nth-child(4),
+  :global([data-level='5']) .rays path:nth-child(5) { stroke: var(--lamp); opacity: 1 }
+
+  /* the page is lit: the seal in its own colours, the bulb white */
+  :global(.on-lamp) .bulb { --line: var(--ink); --left: var(--deep); --right: var(--seal); --top: #fff }
+  :global(.on-lamp) .glass { fill: #fff !important }
+  :global(.on-lamp) .glow { display: none }
+  :global(.on-lamp) .rays path, :global(.on-lamp) .wire { stroke: var(--ink) !important; opacity: 1 !important }
+  :global(.on-lamp) .cord circle { fill: var(--ink) }
+</style>
