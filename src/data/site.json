@@ -145,8 +145,8 @@
       "en": "We run hackathons, bootcamps and training at Odlar Yurdu University, and help you build a team and turn your idea into a prototype."
     },
     "proof": {
-      "az": "Tələbələrimizin son nəticəsi",
-      "en": "Our students’ latest result"
+      "az": "Tələbələrimizin son birinciliyi",
+      "en": "Our students’ latest first place"
     },
     "photo": {
       "src": "site/cheque.webp",
@@ -302,68 +302,6 @@
       "en": "Programs"
     }
   },
-  "startupsUi": {
-    "allLink": {
-      "label": {
-        "az": "Bütün startapları görün",
-        "en": "See all startups"
-      },
-      "href": {
-        "az": "/startaplar",
-        "en": "/en/startups"
-      }
-    },
-    "contactLabel": {
-      "az": "Komanda ilə əlaqə",
-      "en": "Contact the team"
-    }
-  },
-  "resultsUi": {
-    "allLink": {
-      "label": {
-        "az": "Bütün nəticələri görün",
-        "en": "See all results"
-      },
-      "href": {
-        "az": "/nailiyyetler",
-        "en": "/en/results"
-      }
-    },
-    "previous": {
-      "az": "Əvvəlki",
-      "en": "Previous"
-    },
-    "next": {
-      "az": "Növbəti",
-      "en": "Next"
-    },
-    "tableHeaders": [
-      {
-        "az": "Tarix",
-        "en": "Date"
-      },
-      {
-        "az": "Yarış",
-        "en": "Contest"
-      },
-      {
-        "az": "Nəticə",
-        "en": "Result"
-      },
-      {
-        "az": "Tələbələrimiz",
-        "en": "Our students"
-      }
-    ],
-    "instagramPost": {
-      "az": "Instagram paylaşımı",
-      "en": "Instagram post"
-    },
-    "linkedinProfile": {
-      "az": "LinkedIn profili",
-      "en": "LinkedIn profile"
-    }
-  },
   "studentsUi": {
     "previous": {
       "az": "Əvvəlki tələbə",
@@ -409,120 +347,6 @@
         "external": true
       }
     }
-  },
-  "blog": {
-    "heading": {
-      "az": "Bloq",
-      "en": "Blog"
-    },
-    "intro": {
-      "az": "Mərkəzdən xəbərlər və tədbir paylaşımları.",
-      "en": "News and event posts from the center."
-    },
-    "filtersLabel": {
-      "az": "Bölmələr",
-      "en": "Sections"
-    },
-    "search": {
-      "placeholder": {
-        "az": "Bloqda axtarış",
-        "en": "Search the blog"
-      },
-      "ariaLabel": {
-        "az": "Bloqda axtarış",
-        "en": "Search the blog"
-      }
-    },
-    "more": {
-      "az": "Daha çox paylaşım",
-      "en": "Show more"
-    },
-    "categories": {
-      "": {
-        "az": "Hamısı",
-        "en": "All"
-      },
-      "h": {
-        "az": "Hakatonlar",
-        "en": "Hackathons"
-      },
-      "t": {
-        "az": "Təlimlər",
-        "en": "Training"
-      },
-      "u": {
-        "az": "Tələbə uğurları",
-        "en": "Student success"
-      },
-      "x": {
-        "az": "Xəbərlər",
-        "en": "News"
-      }
-    },
-    "noResults": {
-      "az": "“{query}” üzrə paylaşım tapılmadı. Başqa söz yazın və ya bölməni dəyişin.",
-      "en": "No posts found for “{query}”. Try another word or section."
-    },
-    "counter": {
-      "az": "{shown} / {total} paylaşım",
-      "en": "{shown} of {total} posts"
-    },
-    "openOnInstagram": {
-      "az": "Instagram-da açın",
-      "en": "Open on Instagram"
-    },
-    "openOnInstagramTitle": {
-      "az": "Instagram-da açın: ",
-      "en": "Open on Instagram: "
-    },
-    "pageSize": {
-      "mobile": 6,
-      "desktop": 12,
-      "mobileBelowPx": 680
-    }
-  },
-  "postDialog": {
-    "previous": {
-      "az": "Əvvəlki paylaşım",
-      "en": "Previous post"
-    },
-    "next": {
-      "az": "Növbəti paylaşım",
-      "en": "Next post"
-    },
-    "close": {
-      "az": "Bağlayın",
-      "en": "Close"
-    },
-    "watchVideo": {
-      "az": "Videoya baxın",
-      "en": "Watch the video"
-    },
-    "seePhotos": {
-      "az": "Bütün şəkillərə baxın",
-      "en": "See all photos"
-    },
-    "open": {
-      "az": "Instagram-da açın",
-      "en": "Open on Instagram"
-    },
-    "openPost": {
-      "az": "Paylaşımı Instagram-da açın",
-      "en": "Open the post on Instagram"
-    },
-    "noText": {
-      "az": "Bu paylaşımın mətni yoxdur.",
-      "en": "This post has no text."
-    },
-    "originalInAzerbaijani": {
-      "az": null,
-      "en": "The original text is in Azerbaijani."
-    },
-    "frameTitle": {
-      "az": "Instagram paylaşımı",
-      "en": "Instagram post"
-    },
-    "fallbackImage": "site/logo.webp"
   },
   "contacts": {
     "heading": {

@@ -121,8 +121,12 @@ img.screen{aspect-ratio:1.42;object-fit:cover;height:auto}
       });
     });
     const fromHash = () => {
-      const n = names.findIndex((x, i) => location.hash === `#${x.id}` || location.hash === `#${screens[i].id}`);
-      if (n >= 0) pick(n);
+      // "#seasentry" is how the old site linked to a startup
+      const id = location.hash.slice(1);
+      const n = names.findIndex((x, i) => id && [x.id, screens[i].id, screens[i].id.replace('ekran-', '')].includes(id));
+      if (n < 0) return;
+      pick(n);
+      if (!document.getElementById(id)) box.scrollIntoView();
     };
     pick(0);
     fromHash();

@@ -18,10 +18,12 @@ interface Props {
   crumbs?: Crumb[];
   /** Date of an article, like 2026-12-23 */
   published?: string;
+  /** Not for search engines: no address, no language pair */
+  hidden?: boolean;
   /** More structured data */
   schema?: Record<string, unknown>[];
 }
-const { lang, title, description, urls, image, published, schema = [] } = Astro.props;
+const { lang, title, description, urls, image, published, schema = [], hidden = false } = Astro.props;
 const other = lang === 'az' ? 'en' : 'az';
 const locale = { az: 'az_AZ', en: 'en_US' };
 const share = image ?? { src: '/og.jpg', width: 1200, height: 630 };
@@ -51,10 +53,12 @@ const data = [
     </script>
     <title>{title}</title>
     <meta name="description" content={description} />
+    {hidden ? <meta name="robots" content="noindex" /> : (
     <link rel="canonical" href={abs(urls[lang])} />
     <link rel="alternate" hreflang="az" href={abs(urls.az)} />
     <link rel="alternate" hreflang="en" href={abs(urls.en)} />
     <link rel="alternate" hreflang="x-default" href={abs(urls.az)} />
+    )}
     <meta property="og:type" content={published ? 'article' : 'website'} />
     <meta property="og:site_name" content={site.brand.name[lang]} />
     <meta property="og:locale" content={locale[lang]} />

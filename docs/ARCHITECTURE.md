@@ -68,7 +68,7 @@ Records refer to each other in four ways. A wrong reference is found by the buil
 
 Order in the file is order on the page. Results are grouped by the year of `date.iso`; posts by month. `milestones.json` is the exception: oldest first, shown newest first, and only items with `"home": true` are shown. It must contain one `planned` item.
 
-The JSON was carried over from version 1, and some fields have no reader now (for example `homeOrder` and `resultsUi.tableHeaders` in `site.json`, `theme` and `tagline` in `startups.json`, `declaredSize`). Search `src/` before relying on a field. The templates in CONTENT.md contain only fields that are used.
+The JSON was carried over from version 1, and some fields have no reader now (for example `homeOrder` in `site.json`, `theme` and `tagline` in `startups.json`, `declaredSize`). Search `src/` before relying on a field. The templates in CONTENT.md contain only fields that are used.
 
 ### Azerbaijani endings
 

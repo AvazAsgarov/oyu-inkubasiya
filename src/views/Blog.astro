@@ -79,7 +79,7 @@ const [part, query] = lang === 'az' ? ['bolme', 'axtar'] : ['section', 'q'];
       found += open;
     }
     for (const tab of tabs) tab.setAttribute('aria-pressed', String(tab.dataset.c === category));
-    state.textContent = found === 1 ? one : found ? count.replace('{n}', String(found)) : none.replace('{q}', input.value.trim());
+    state.textContent = found === 1 ? one : found ? count.replace('{n}', String(found)) : none.replace('{q}', () => input.value.trim());
     all.hidden = found > 0;
   }
 
@@ -154,7 +154,7 @@ const [part, query] = lang === 'az' ? ['bolme', 'axtar'] : ['section', 'q'];
   .tools{margin-block:clamp(28px,4vw,64px) clamp(36px,5vw,80px)}
   input{width:100%;height:68px;padding:0;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;font-size:clamp(24px,3vw,44px);font-weight:600;letter-spacing:-.025em;appearance:none}
   input::placeholder{color:var(--soft);opacity:1}
-  input:focus{outline:0;border-color:var(--seal);box-shadow:0 2px 0 var(--seal)}
+  input:focus{outline:3px solid transparent;border-color:var(--seal);box-shadow:0 2px 0 var(--seal)}
   [role=group]{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:14px}
   [role=group] button{min-height:44px;font-weight:600;text-decoration:underline transparent 3px;text-underline-offset:.42em}
   [role=group] span{color:var(--soft);font-weight:400;font-size:var(--small);font-variant-numeric:tabular-nums}

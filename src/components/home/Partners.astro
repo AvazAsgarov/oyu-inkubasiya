@@ -21,7 +21,7 @@ const size = ({ logo: { box: [x, y, w, h], scale = 1 } }: Partner) => {
   <ul class="did">
     {proven.map((x) => (
       <li>
-        <span class="logo"><span style={size(x)}><Image src={image(x.logo.src)} alt={x.name[lang]} widths={[300, 600, 880]} sizes="300px" loading="lazy" /></span></span>
+        <span class="logo"><span style={size(x)}><Image src={image(x.logo.src)} alt={x.name[lang]} widths={[300, 600, 880]} sizes="180px" loading="lazy" /></span></span>
         <a href={postUrl(lang, x.post!)}>{x.did![lang]}</a>
       </li>
     ))}
@@ -30,7 +30,7 @@ const size = ({ logo: { box: [x, y, w, h], scale = 1 } }: Partner) => {
   <ul class="more">
     {others.map((x) => (
       <li>
-        <span class="logo"><span style={size(x)}><Image src={image(x.logo.src)} alt={x.name[lang]} widths={[300, 600, 880]} sizes="300px" loading="lazy" /></span></span>
+        <span class="logo"><span style={size(x)}><Image src={image(x.logo.src)} alt={x.name[lang]} widths={[300, 600, 880]} sizes="180px" loading="lazy" /></span></span>
       </li>
     ))}
   </ul>

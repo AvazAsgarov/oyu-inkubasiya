@@ -84,7 +84,7 @@ const year = Number(last.slice(0, 4)) + (last.slice(5) === '12' ? 1 : 0);
   input { display: block; width: 100%; border: 0; border-radius: 0; background: none; padding: 4px 0; min-height: 52px; caret-color: var(--lamp); appearance: none }
   :global(.on-lamp) input { caret-color: var(--ink) }
   input::placeholder { color: var(--soft); opacity: 1 }
-  input:focus-visible { outline: 0; box-shadow: inset 0 -3px var(--ring) }
+  input:focus-visible { outline: 3px solid transparent; box-shadow: inset 0 -3px var(--ring) }
   form .btn { align-self: stretch; min-width: 210px; font-size: 18px }
 
   .entry { align-items: start; grid-template-columns: var(--col, clamp(96px, 12vw, 200px)) minmax(0, 1fr) minmax(400px, 1.15fr); padding-block: 26px 30px }
@@ -126,6 +126,7 @@ const year = Number(last.slice(0, 4)) + (last.slice(5) === '12' ? 1 : 0);
   function light(stage: HTMLElement, change: () => void) {
     const bulb = stage.querySelector('[data-bulb] .glass') ?? stage;
     const root = document.documentElement;
+    if (root.classList.contains('lighting')) return;
     if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return change();
     const b = bulb.getBoundingClientRect();
     const x = b.left + b.width / 2, y = b.top + b.height / 2;
@@ -154,11 +155,11 @@ const year = Number(last.slice(0, 4)) + (last.slice(5) === '12' ? 1 : 0);
     const fill = (idea: string) => { input.value = idea; stage.dataset.level = level(idea) };
     const tell = (empty: boolean) => { note.textContent = (empty ? note.dataset.empty : note.dataset.privacy)!; note.classList.toggle('stop', empty) };
 
-    input.addEventListener('input', () => { stage.dataset.level = level(input.value); if (note.classList.contains('stop')) tell(false) });
+    input.addEventListener('input', () => { stage.dataset.level = level(input.value); if (!input.value) save(''); if (note.classList.contains('stop')) tell(false) });
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const idea = input.value.trim();
-      if (!idea) { tell(true); input.focus(); return }
+      if (!idea) { save(''); tell(true); input.focus(); return }
       save(idea);
       const done = () => { show(idea); $('[data-done]').focus({ preventScroll: true }); entry.scrollIntoView({ block: 'nearest' }) };
       seal ? light(stage, done) : done();

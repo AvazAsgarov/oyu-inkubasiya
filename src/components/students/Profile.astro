@@ -14,8 +14,8 @@ interface Student {
   post?: string;
   profile?: { subtitle: Text; body: Text; action: { label: Text; post?: string; href?: string } };
 }
-interface Props { lang: Lang; id: string }
-const { lang, id } = Astro.props;
+interface Props { lang: Lang; id: string; first?: boolean }
+const { lang, id, first = false } = Astro.props;
 const s = (data.items as Student[]).find((x) => x.id === id)!;
 const src = image(s.image.src);
 
@@ -37,7 +37,7 @@ const post = s.profile?.action.post ?? s.post;
 const label = s.profile?.action.label[lang] ?? ui.readPost[lang];
 ---
 <article id={s.id}>
-  <Image src={src} alt={s.image.alt[lang]} widths={widths(src, [420, 600])} sizes="(min-width:1024px) 34vw, (min-width:680px) 42vw, 100vw" quality={82} loading="lazy" />
+  <Image src={src} alt={s.image.alt[lang]} widths={widths(src, [420, 600])} sizes="(min-width:1024px) 34vw, (min-width:680px) 42vw, 100vw" quality={82} loading={first ? 'eager' : 'lazy'} fetchpriority={first ? 'high' : 'auto'} />
   <div class="say">
     <h2>{s.name}</h2>
     <p class="sub">{s.profile ? s.profile.subtitle[lang] : s.summary[lang]}</p>

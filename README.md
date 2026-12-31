@@ -29,7 +29,7 @@ Bir də səhifədə klaviaturada `işıq` yazın.
 
 Yalnız məzmun dəyişmək üçün bu lazım deyil: hər şeyi [GitHub saytında](docs/CONTENT.md#heç-nə-quraşdırmadan-github-saytında) etmək olar.
 
-[Node.js](https://nodejs.org) 24 lazımdır (ən azı 22.23.4).
+[Node.js](https://nodejs.org) 24 lazımdır.
 
 ```bash
 git clone https://github.com/AvazAsgarov/oyu-inkubasiya.git

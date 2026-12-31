@@ -5,8 +5,7 @@ import Base from '@/layouts/Base.astro';
 import { LANGS, PAGES } from '@/lib/i18n';
 const t = site.notFound;
 ---
-<Base lang="az" title={`${t.title.az} | ${t.title.en}`} description={t.text.az} urls={PAGES.home}>
-  <meta slot="head" name="robots" content="noindex" />
+<Base lang="az" title={`${t.title.az} | ${t.title.en}`} description={t.text.az} urls={PAGES.home} hidden>
   <section class="out on-seal" data-stage>
     <div class="wrap grid">
       <div class="light"><Bulb lang="az" pull wire /></div>
@@ -42,8 +41,12 @@ const t = site.notFound;
 <script>
   // Here the cord does what a cord should: it brings the light back
   const stage = document.querySelector<HTMLElement>('.out')!;
-  stage.querySelector('[data-cord]')!.addEventListener('click', (e) => {
+  const cord = stage.querySelector<HTMLElement>('[data-cord]')!;
+  const name = () => cord.setAttribute('aria-label', (stage.classList.contains('on-lamp') ? cord.dataset.off : cord.dataset.on)!);
+  name();
+  cord.addEventListener('click', (e) => {
     e.stopImmediatePropagation();
     if (!stage.classList.replace('on-seal', 'on-lamp')) stage.classList.replace('on-lamp', 'on-seal');
+    name();
   }, true);
 </script>

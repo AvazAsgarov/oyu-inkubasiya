@@ -123,6 +123,9 @@ ol li p{font-size:16px;line-height:1.4;color:var(--soft)}
 
 <script>
   const list = document.querySelector<HTMLElement>('#proqramlar .list');
+  matchMedia('(min-width:900px)').addEventListener('change', (e) => {
+    if (e.matches && list && !list.querySelector('details[open]')) list.querySelector('details')!.open = true;
+  });
   list?.addEventListener('click', (e) => {
     const row = (e.target as Element).closest('summary');
     if (!row) return;
