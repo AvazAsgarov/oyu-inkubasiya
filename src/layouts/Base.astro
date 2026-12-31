@@ -1,0 +1,83 @@
+---
+import '@/styles/global.css';
+import Footer from '@/components/Footer.astro';
+import Header from '@/components/Header.astro';
+import site from '@/data/site.json';
+import { PAGES, type Lang, type Text } from '@/lib/i18n';
+import { abs, breadcrumbs, organization, type Crumb } from '@/lib/seo';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** The same page in both languages, for the language switch and search engines */
+  urls: Text;
+  /** Picture for shared links. Without it: the picture of the centre */
+  image?: { src: string; width: number; height: number };
+  /** The way to this page after the home page. Without it: the page alone */
+  crumbs?: Crumb[];
+  /** Date of an article, like 2026-12-23 */
+  published?: string;
+  /** More structured data */
+  schema?: Record<string, unknown>[];
+}
+const { lang, title, description, urls, image, published, schema = [] } = Astro.props;
+const other = lang === 'az' ? 'en' : 'az';
+const locale = { az: 'az_AZ', en: 'en_US' };
+const share = image ?? { src: '/og.jpg', width: 1200, height: 630 };
+const crumbs = Astro.props.crumbs ?? [{ name: title.split(' | ')[0], path: urls[lang] }];
+const data = [
+  ...(urls.az === PAGES.home.az
+    ? [organization(lang)]
+    : [breadcrumbs([{ name: site.brand.name[lang], path: PAGES.home[lang] }, ...crumbs])]),
+  ...schema,
+];
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    {/* Old links to a post look like /#p-DhSrCnHIoXw, on any page */}
+    <script is:inline>
+      (function () {
+        function open() {
+          var post = /^#p-([\w-]{5,20})$/.exec(location.hash);
+          if (post) location.replace((document.documentElement.lang === 'en' ? '/en/blog/' : '/bloq/') + post[1]);
+        }
+        open();
+        addEventListener('hashchange', open);
+      })();
+    </script>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={abs(urls[lang])} />
+    <link rel="alternate" hreflang="az" href={abs(urls.az)} />
+    <link rel="alternate" hreflang="en" href={abs(urls.en)} />
+    <link rel="alternate" hreflang="x-default" href={abs(urls.az)} />
+    <meta property="og:type" content={published ? 'article' : 'website'} />
+    <meta property="og:site_name" content={site.brand.name[lang]} />
+    <meta property="og:locale" content={locale[lang]} />
+    <meta property="og:locale:alternate" content={locale[other]} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={abs(urls[lang])} />
+    <meta property="og:image" content={abs(share.src)} />
+    <meta property="og:image:width" content={String(share.width)} />
+    <meta property="og:image:height" content={String(share.height)} />
+    {published && <meta property="article:published_time" content={published} />}
+    <meta name="twitter:card" content={share.width > share.height ? 'summary_large_image' : 'summary'} />
+    <meta name="theme-color" content="#0d479b" />
+    <link rel="icon" href="/icon.png" />
+    <link rel="preload" href="/fonts/hg.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/hg-ext.woff2" as="font" type="font/woff2" crossorigin />
+    {data.map((item) => <script is:inline type="application/ld+json" set:html={JSON.stringify(item).replace(/</g, '\\u003c')} />)}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{lang === 'az' ? 'Məzmuna keçin' : 'Skip to content'}</a>
+    <Header lang={lang} urls={urls} />
+    <main id="main"><slot /></main>
+    <Footer lang={lang} />
+  </body>
+</html>
