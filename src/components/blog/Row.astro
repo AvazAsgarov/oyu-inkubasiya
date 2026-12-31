@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import blog from '@/data/blog.json';
+import { postUrl, type Lang } from '@/lib/i18n';
+import { picture, words, type Post } from '@/lib/posts';
+
+/** One post as a row of the ledger: day, title, picture. `large` is for the home page */
+interface Props { post: Post; lang: Lang; large?: boolean }
+const { post, lang, large = false } = Astro.props;
+const [day, month] = post.date[lang].split(' ');
+const photo = picture(post);
+// Cropped to 4:3 and never enlarged: many of the originals are only 302 px wide
+const width = photo ? Math.min(photo.width, Math.floor((photo.height * 4) / 3), large ? 448 : 304) : 0;
+---
+<li class:list={['row', { large }]} data-c={large ? undefined : post.category} data-w={large ? undefined : words(post, lang)}>
+  <a href={postUrl(lang, post.code)}>
+    <time datetime={post.date.iso}><b>{day}</b><span class:list={{ sr: !large }}> {month}</span></time>
+    <div>
+      <h3>{post.title[lang]}</h3>
+      <p>{blog.categories[post.category][lang]}{post.video && ', video'}</p>
+    </div>
+    {photo && <Image src={photo} alt="" width={width} height={Math.round(width * 0.75)} fit="cover" position="attention" quality={64} loading="lazy" decoding="async" />}
+  </a>
+</li>
+<style>
+  .row{border-top:1px solid var(--rule)}
+  .row:last-child{border-bottom:1px solid var(--rule)}
+  a{display:grid;grid-template-columns:44px minmax(0,1fr) 100px;gap:4px 12px;align-items:start;padding-block:16px;text-decoration:none}
+  b{display:block;font-size:26px;line-height:1.05;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  h3{font-size:18px;line-height:1.25;letter-spacing:-.01em;font-weight:600;text-wrap:pretty;overflow-wrap:break-word;text-decoration:underline transparent 2px;text-underline-offset:.18em;transition:text-decoration-color .2s}
+  p,span{color:var(--soft);font-size:var(--small);line-height:1.4}
+  p{margin-top:5px}
+  img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  @media(hover:hover){a:hover h3{text-decoration-color:var(--seal);color:var(--seal)}}
+  @media(min-width:700px){
+    a{grid-template-columns:72px minmax(0,1fr) 152px;gap:24px;padding-block:20px}
+    b{font-size:36px}
+    h3{font-size:22px;max-width:28em}
+  }
+  .large a{grid-template-columns:minmax(0,1fr) 112px;padding-block:22px;gap:10px 18px}
+  .large time{grid-column:1/-1;display:flex;align-items:baseline;gap:8px}
+  .large b{font-size:46px}
+  .large h3{font-size:22px;line-height:1.18;letter-spacing:-.02em}
+  .large span{font-size:17px}
+  @media(min-width:900px){
+    .large a{grid-template-columns:minmax(150px,1fr) minmax(0,2.6fr) 224px;gap:var(--gap);padding-block:28px}
+    .large time{grid-column:auto;display:block}
+    .large b{font-size:clamp(64px,7vw,112px);line-height:.86}
+    .large span{display:block;margin-top:10px}
+    .large h3{font-size:clamp(28px,2.7vw,44px);line-height:1.08;letter-spacing:-.03em;max-width:17em}
+    .large p{margin-top:14px;font-size:17px}
+  }
+</style>

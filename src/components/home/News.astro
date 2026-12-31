@@ -1,0 +1,20 @@
+---
+import Row from '@/components/blog/Row.astro';
+import blog from '@/data/blog.json';
+import { PAGES, type Lang } from '@/lib/i18n';
+import { posts } from '@/lib/posts';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<section class="wrap band" id="bloq">
+  <header>
+    <h2>{blog.newsTitle[lang]}</h2>
+    <a href={PAGES.blog[lang]}>{blog.all[lang]}</a>
+  </header>
+  <ol>{posts.slice(0, 3).map((post) => <Row post={post} lang={lang} large />)}</ol>
+</section>
+<style>
+  header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px;margin-bottom:clamp(20px,3vw,48px)}
+  a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--seal);text-decoration-thickness:2px}
+  @media(hover:hover){a:hover{color:var(--ink)}}
+</style>
