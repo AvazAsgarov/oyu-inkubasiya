@@ -1,0 +1,39 @@
+---
+import Base from '@/layouts/Base.astro';
+import Profile from '@/components/students/Profile.astro';
+import data from '@/data/students.json';
+import site from '@/data/site.json';
+import { PAGES, type Lang } from '@/lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const page = site.pages.students, cta = site.studentsUi.cta;
+---
+<Base lang={lang} title={page.seo.title[lang]} description={page.seo.meta.description[lang]} urls={PAGES.students}>
+  <script is:inline slot="head">
+    addEventListener('pagereveal', function (e) {
+      var row = e.viewTransition && location.hash && document.getElementById(location.hash.slice(1)), photo = row && row.querySelector('img');
+      if (!photo) return;
+      photo.style.viewTransitionName = 'portrait';
+      e.viewTransition.finished.finally(function () { photo.style.viewTransitionName = ''; });
+    });
+  </script>
+  <div class="wrap page">
+    <a class="back" href={`${PAGES.home[lang]}#telebeler`}>{page.back.label[lang]}</a>
+    <h1>{page.heading[lang]}</h1>
+    <p class="lead">{page.intro[lang]}</p>
+    <nav aria-label={data.index[lang]}><ul>{data.items.map((s) => <li><a href={`#${s.id}`}>{s.name}</a></li>)}</ul></nav>
+    {data.items.map((s, i) => <Profile lang={lang} id={s.id} first={i === 0} />)}
+    <p class="cta"><span>{cta.text[lang]}</span><a class="btn" href={cta.action.href} target="_blank" rel="noopener">{cta.action.label[lang]}</a></p>
+  </div>
+</Base>
+<style>
+  .page{padding-block:clamp(28px,4vw,56px) var(--air)}
+  .back{display:inline-flex;align-items:center;min-height:44px;color:var(--seal);font-weight:600}
+  h1{margin-top:12px;font-size:clamp(40px,6.6vw,108px);max-width:11em}
+  .lead{margin-top:20px;color:var(--soft)}
+  nav{margin-block:20px clamp(36px,4vw,64px)}
+  ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 20px}
+  li a{display:flex;align-items:center;min-height:44px;font-weight:600;color:var(--seal)}
+  .cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding-top:28px;border-top:2px solid var(--ink);font-size:var(--h3);font-weight:700;line-height:1.2;letter-spacing:-.02em}
+  .cta .btn{font-size:17px;letter-spacing:0}
+</style>

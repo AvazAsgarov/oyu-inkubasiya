@@ -1,0 +1,69 @@
+---
+import { Image } from 'astro:assets';
+import raw from '@/data/partners.json';
+import { glue } from '@/components/glue';
+import { image } from '@/lib/images';
+import { postUrl, type Lang } from '@/lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const data = glue(raw);
+type Partner = (typeof data.items)[number];
+const proven = data.items.filter((x) => x.post), others = data.items.filter((x) => !x.post);
+const mail = data.partnerEmail as string;
+/** Same visual weight for wide and tall logos: equal area, cut to the ink of the file (logo.box) */
+const size = ({ logo: { box: [x, y, w, h], scale = 1 } }: Partner) => {
+  const width = scale * Math.min(190, Math.sqrt(5800 * (w / h)));
+  return `--w:${Math.round(width)}px;aspect-ratio:${w}/${h};--i:${(88000 / w).toFixed(1)}%;--x:${((-x / w) * 100).toFixed(1)}%;--y:${((-y / w) * 100).toFixed(1)}%`;
+};
+---
+<section class="wrap band" id="terefdaslar">
+  <h2>{data.heading[lang]}</h2>
+  <ul class="did">
+    {proven.map((x) => (
+      <li>
+        <span class="logo"><span style={size(x)}><Image src={image(x.logo.src)} alt={x.name[lang]} widths={[300, 600, 880]} sizes="180px" loading="lazy" /></span></span>
+        <a href={postUrl(lang, x.post!)}>{x.did![lang]}</a>
+      </li>
+    ))}
+  </ul>
+  <h3>{data.others[lang]}</h3>
+  <ul class="more">
+    {others.map((x) => (
+      <li>
+        <span class="logo"><span style={size(x)}><Image src={image(x.logo.src)} alt={x.name[lang]} widths={[300, 600, 880]} sizes="180px" loading="lazy" /></span></span>
+      </li>
+    ))}
+  </ul>
+  <div class="invite">
+    <h3>{data.invite.heading[lang]}</h3>
+    <p class="lead">{data.invite.text[lang]}</p>
+    {mail
+      ? <a class="btn" href={`mailto:${mail}`}>{data.invite.email[lang]}</a>
+      : <a class="btn" href={data.invite.instagram.href} target="_blank" rel="noopener">{data.invite.instagram.label[lang]}</a>}
+  </div>
+</section>
+
+<style>
+/* the news below are on the same white: one gap is enough */
+section{padding-bottom:0}
+h2{margin-bottom:clamp(20px,3vw,44px)}
+.logo{display:flex;align-items:center}
+.logo>span{display:block;overflow:hidden;width:calc(var(--w)*var(--s,.6))}
+.logo img{width:var(--i);max-width:none;margin:var(--y) 0 0 var(--x)}
+.did li{display:grid;grid-template-columns:116px 1fr;gap:16px;align-items:center;min-height:64px;padding:6px 0;border-top:1px solid var(--rule)}
+.did a{display:block;padding-block:4px;font-size:16px;line-height:1.3;text-wrap:pretty;text-decoration-color:var(--rule)}
+h3{margin-top:clamp(24px,3vw,48px);font-size:clamp(20px,1.6vw,24px)}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 20px;margin-top:8px}
+.more .logo{height:76px;--s:.56}
+.invite{display:grid;justify-items:start;gap:14px var(--gap);margin-top:clamp(28px,4vw,64px);padding-top:28px;border-top:3px solid var(--seal)}
+.invite h3{margin:0;font-size:clamp(28px,3.4vw,54px);letter-spacing:-.035em;line-height:1.02}
+@media(hover:hover){.did a:hover{text-decoration-color:currentColor}}
+@media(min-width:600px){.did li{grid-template-columns:200px 1fr}.logo{--s:.85}.more .logo{height:84px;--s:.8}}
+@media(min-width:1000px){
+  .did{display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--gap)}
+  .did li{grid-template-columns:clamp(120px,11vw,170px) 1fr;gap:20px;min-height:116px}
+  .did .logo{--s:.74}
+  .more{grid-template-columns:repeat(6,1fr)}
+  .invite{grid-template-columns:1.2fr 1fr auto;align-items:end}
+}
+</style>

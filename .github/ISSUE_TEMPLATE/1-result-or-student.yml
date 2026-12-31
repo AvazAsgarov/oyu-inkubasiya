@@ -1,0 +1,59 @@
+name: Yeni nəticə və ya tələbə
+description: Tələbənin yarış nəticəsini və ya tələbənin özünü sayta əlavə etmək üçün
+title: "Yeni nəticə və ya tələbə: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Bu səhifə hamıya açıqdır. Telefon nömrəsi və şəxsi e-poçt yazmayın.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Nə əlavə edirik?
+      options:
+        - Nəticə
+        - Tələbə
+        - Tələbə və onun nəticəsi
+    validations:
+      required: true
+  - type: input
+    id: people
+    attributes:
+      label: Ad və soyad
+      description: Saytda necə yazılmalıdırsa. Komandadırsa, komandanın adı və bütün üzvlər.
+      placeholder: "DevOra: Ad Soyad, Ad Soyad"
+    validations:
+      required: true
+  - type: input
+    id: contest
+    attributes:
+      label: Yarış, nəticə və tarix
+      description: Yalnız nəticə üçün
+      placeholder: HackTech hakatonu, 20 komanda arasında 2-ci yer, yanvar 2027
+  - type: textarea
+    id: about
+    attributes:
+      label: Qısa məlumat
+      description: Nəticə üçün komanda nə hazırlayıb, təşkilatçı və mükafat. Tələbə üçün kurs, nə ilə məşğul olur, nə edib.
+    validations:
+      required: true
+  - type: input
+    id: proof
+    attributes:
+      label: Təsdiqləyən link
+      description: Instagram paylaşımı, təşkilatçının saytı və ya LinkedIn. Yoxdursa, nə ilə təsdiqləndiyini yazın.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: photo
+    attributes:
+      label: Şəkil
+      description: Faylı bura sürüşdürün. Nəticə üçün üfüqi, eni 1200 piksel, tələbə üçün şaquli portret, eni ən azı 780 piksel.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Razılıq
+      options:
+        - label: Adı yazılan və şəkildə görünən hər kəs bunun açıq saytda göstərilməsinə razıdır
+          required: true

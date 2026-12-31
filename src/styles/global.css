@@ -1,0 +1,43 @@
+@font-face{font-family:Hanken;src:url(/fonts/hg-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:Hanken;src:url(/fonts/hg.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2190-2193,U+2212}
+
+:root{
+/* seal: the blue of the logo. lamp: light, first places and the visitor's own row, nothing else */
+--paper:#fff;--mist:#e9f0f8;--seal:#0d479b;--deep:#082a5e;--ink:#0a1f3f;--soft:#4a5c78;--lamp:#ffcb2e;--rule:#0a1f3f2e;
+--pad:clamp(18px,4.4vw,72px);--gap:clamp(20px,3vw,48px);--air:clamp(52px,6vw,104px);--bar:64px;
+--h1:clamp(42px,7.6vw,124px);--h2:clamp(34px,5vw,76px);--h3:clamp(22px,2vw,30px);--lead:clamp(18px,1.6vw,23px);--small:15px;
+--ease:cubic-bezier(.2,.8,.2,1);--ring:var(--seal)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 Hanken,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1;text-wrap:balance}
+h1{font-size:var(--h1)}h2{font-size:var(--h2)}h3{font-size:var(--h3);line-height:1.15;letter-spacing:-.02em}
+p{text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;text-align:left}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:2px}
+::selection{background:var(--lamp);color:var(--ink)}
+
+.wrap{padding-inline:var(--pad);max-width:1680px;margin-inline:auto}
+.band{padding-block:var(--air)}
+.lead{font-size:var(--lead);line-height:1.45;max-width:34em}
+.on-seal{background:var(--seal);color:#fff;--ring:#fff;--rule:#ffffff42;--soft:#cfdef3}
+.on-deep{background:var(--deep);color:#fff;--ring:#fff;--rule:#ffffff38;--soft:#c3d3ea}
+.on-mist{background:var(--mist)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:3px;background:var(--seal);color:#fff;font-weight:600;text-decoration:none;transition:background .2s,color .2s,transform .15s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.lamp{background:var(--lamp);color:var(--ink)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:is(.on-seal,.on-deep) .btn:not(.lamp,.line){background:#fff;color:var(--ink)}
+@media(hover:hover){.btn:hover{background:var(--ink);color:#fff}.btn.lamp:hover{background:#fff;color:var(--ink)}.btn.line:hover{background:var(--ink);color:#fff}:is(.on-seal,.on-deep) .btn:hover{background:var(--lamp);color:var(--ink)}:is(.on-seal,.on-deep) .btn.lamp:hover{background:#fff}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-80px;z-index:100;padding:12px 18px;background:var(--lamp);color:var(--ink);font-weight:600}
+.skip:focus{top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* pages fade into each other; student portraits travel to their profile */
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}

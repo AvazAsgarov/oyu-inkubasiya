@@ -1,0 +1,75 @@
+---
+import { Image } from 'astro:assets';
+import raw from '@/data/milestones.json';
+import { glue } from '@/components/glue';
+import { image } from '@/lib/images';
+import { postUrl, type Lang } from '@/lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const data = glue(raw);
+const next = data.items.find((x) => x.type === 'planned')!;
+const past = data.items.filter((x) => x.home).reverse();
+---
+<section class="band on-seal" id="novbeti">
+  <div class="wrap">
+    <div class="next">
+      <h2>{next.name![lang]}</h2>
+      <a class="poster" href={next.link} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <Image src={image(next.image!.src)} alt="" widths={[420, 760, 1100, 1600]} sizes="(min-width:1000px) 54vw, 92vw" loading="lazy" />
+      </a>
+      <div class="when">
+        <p class="date"><time datetime={next.date!.iso}>{next.date![lang]}</time><span>{next.badge![lang]}</span></p>
+        <div>
+          <p>{next.text[lang]}</p>
+          <p class="soft">{next.actions![1].label[lang]}.</p>
+        </div>
+        <a class="btn" href={next.link} target="_blank" rel="noopener">{next.actions![0].label[lang]}</a>
+      </div>
+    </div>
+    <div class="past" id="yol">
+      <h2>{data.heading[lang]}</h2>
+      <ul>
+        {past.map((x) => (
+          <li>
+            <Image src={image(x.image!.src)} alt={x.image!.alt[lang]} widths={[160, 320, 480]} sizes="(min-width:1000px) 160px, 112px" loading="lazy" />
+            <div>
+              <time datetime={x.date!.iso}>{x.date![lang]}</time>
+              <h3><a href={postUrl(lang, x.post!)}>{x.title[lang]}</a></h3>
+              <p>{x.text[lang]}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.wrap{display:grid;gap:64px var(--gap)}
+.next h2{max-width:10em}
+.poster{display:block;margin:clamp(20px,2.4vw,36px) 0 clamp(16px,1.6vw,24px)}
+.poster img{width:100%}
+.when{display:grid;gap:16px 32px;justify-items:start}
+.date{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.date time{font-size:clamp(30px,3vw,48px);font-weight:700;letter-spacing:-.035em;line-height:1.05}
+.date span{padding:3px 10px;border:1px solid currentColor;border-radius:2px;font-size:16px;font-weight:600;justify-self:start}
+.soft,li time,li p{color:var(--soft)}
+.past h2{font-size:clamp(26px,2.5vw,40px);margin-bottom:20px}
+li{display:grid;grid-template-columns:112px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
+li img{width:100%;aspect-ratio:4/3;object-fit:cover}
+li time{display:block;font-size:var(--small);line-height:1.3}
+li h3{font-size:19px;margin:2px 0 4px}
+li h3 a{display:block;padding-block:4px;text-decoration-color:var(--rule)}
+li p{font-size:var(--small);line-height:1.4}
+@media(hover:hover){li a:hover{text-decoration-color:currentColor}}
+/* on a phone the picture, the date and the name are enough, the post has the rest */
+@media(max-width:599px){li{align-items:center;padding:10px 0}li p{display:none}}
+@media(min-width:600px) and (max-width:999px){li{grid-template-columns:160px 1fr}}
+@media(min-width:1000px){
+  .wrap{grid-template-columns:7fr 5fr}
+  .past{padding-top:.4vw}
+  li{grid-template-columns:clamp(112px,10vw,160px) 1fr;gap:20px}
+  .when{grid-template-columns:auto 1fr auto;align-items:start}
+  .date{display:grid}
+}
+</style>

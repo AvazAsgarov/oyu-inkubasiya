@@ -1,0 +1,52 @@
+---
+import Bulb from '@/components/Bulb.astro';
+import site from '@/data/site.json';
+import Base from '@/layouts/Base.astro';
+import { LANGS, PAGES } from '@/lib/i18n';
+const t = site.notFound;
+---
+<Base lang="az" title={`${t.title.az} | ${t.title.en}`} description={t.text.az} urls={PAGES.home} hidden>
+  <section class="out on-seal" data-stage>
+    <div class="wrap grid">
+      <div class="light"><Bulb lang="az" pull wire /></div>
+      <div class="says">
+        {LANGS.map((l, i) => (
+          <div lang={l} data-says={l}>
+            {i === 0 ? <h1>{t.heading[l]}</h1> : <h2>{t.heading[l]}</h2>}
+            <p>{t.text[l]}</p>
+            <a class:list={['btn', i === 0 ? 'lamp' : 'line']} href={PAGES.home[l]}>{t.home[l]}</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .out { min-height: calc(100svh - var(--bar)); display: grid }
+  .grid { display: grid; grid-template-columns: clamp(220px, 32vw, 520px) minmax(0, 1fr); gap: clamp(32px, 6vw, 120px); width: 100% }
+  .light { align-self: end }
+  .says { align-self: center; padding-block: 40px }
+  h1, h2 { font-size: clamp(38px, 5.4vw, 88px) }
+  h2 { font-size: clamp(26px, 2.8vw, 44px) }
+  p { max-width: 34em; margin-block: 18px 22px }
+  .says > div + div { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--rule) }
+  @media (max-width: 760px) {
+    .grid { grid-template-columns: 1fr; gap: 0 }
+    .light { order: 2; justify-self: end; width: 46vw; max-width: 220px }
+    .says { padding-block: 32px 8px }
+  }
+</style>
+
+<script>
+  // Here the cord does what a cord should: it brings the light back
+  const stage = document.querySelector<HTMLElement>('.out')!;
+  const cord = stage.querySelector<HTMLElement>('[data-cord]')!;
+  const name = () => cord.setAttribute('aria-label', (stage.classList.contains('on-lamp') ? cord.dataset.off : cord.dataset.on)!);
+  name();
+  cord.addEventListener('click', (e) => {
+    e.stopImmediatePropagation();
+    if (!stage.classList.replace('on-seal', 'on-lamp')) stage.classList.replace('on-lamp', 'on-seal');
+    name();
+  }, true);
+</script>

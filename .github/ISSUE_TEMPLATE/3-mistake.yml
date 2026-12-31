@@ -1,0 +1,40 @@
+name: Saytda səhv
+description: Yanlış məlumat, yazı səhvi və ya işləməyən bir şey
+title: "Səhv: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Bu səhifə hamıya açıqdır. Təhlükəsizlik problemini burada yazmayın, onu [gizli formadan](https://github.com/AvazAsgarov/oyu-inkubasiya/security/advisories/new) göndərin.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Hansı növ səhvdir?
+      options:
+        - Məlumat yanlışdır
+        - Yazı və ya tərcümə səhvi
+        - Nəsə işləmir
+        - Pis görünür
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Harada?
+      description: Səhifənin ünvanı
+      placeholder: https://oyu-inkubasiya.vercel.app/nailiyyetler
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Nə səhvdir, necə olmalıdır?
+      description: Məlumat yanlışdırsa, düzgününü və mənbəni yazın. Ekran şəklini də bura sürüşdürə bilərsiniz.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Cihaz və brauzer
+      description: Yalnız nəsə işləmirsə və ya pis görünürsə
+      placeholder: iPhone 13, Safari

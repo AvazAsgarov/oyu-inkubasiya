@@ -1,0 +1,38 @@
+---
+import Bulb from '@/components/Bulb.astro';
+import IdeaRow from '@/components/IdeaRow.astro';
+import site from '@/data/site.json';
+import type { Lang } from '@/lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = site.finale;
+---
+<section class="finale on-lamp" data-stage>
+  <div class="wrap grid">
+    <div class="say">
+      <h2><span class="empty">{t.empty[lang]}</span><span class="filled">{t.filled[lang]}</span></h2>
+      <p class="lead"><span class="empty">{t.text[lang]}</span><span class="filled">{t.filledText[lang]}</span></p>
+    </div>
+    <div class="lamp"><Bulb lang={lang} wire /></div>
+    <div class="own"><IdeaRow lang={lang} id="ideya-son" /></div>
+  </div>
+</section>
+
+<style>
+  .finale { padding-block: clamp(56px, 6vw, 104px) clamp(64px, 8vw, 130px) }
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) clamp(120px, 24vw, 380px); column-gap: var(--gap) }
+  .say { align-self: end; padding-bottom: clamp(24px, 4vw, 64px) }
+  h2 { font-size: clamp(40px, 8vw, 132px); line-height: .96 }
+  .lead { margin-top: clamp(16px, 2vw, 30px) }
+  .lamp { align-self: end }
+  .own { grid-column: 1 / -1 }
+  .filled, [data-filled] .empty { display: none }
+  [data-filled] .filled { display: inline }
+  @media (max-width: 700px) {
+    .grid { grid-template-columns: minmax(0, 1fr) 38vw }
+    .say { display: contents }
+    h2 { grid-column: 1 / -1 }
+    .lead { align-self: end; padding-bottom: 20px }
+    .lamp { margin-top: 20px }
+  }
+</style>

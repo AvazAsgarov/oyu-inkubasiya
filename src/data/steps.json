@@ -1,0 +1,74 @@
+{
+  "heading": {
+    "az": "Necə qoşulmaq olar",
+    "en": "How to join"
+  },
+  "items": [
+    {
+      "number": 1,
+      "title": {
+        "az": "Qeydiyyatdan keçin",
+        "en": "Register"
+      },
+      "text": {
+        "az": "Luhive səhifəmizdə uyğun tədbiri və ya proqramı seçin.",
+        "en": "Pick an event or program on our Luhive page."
+      }
+    },
+    {
+      "number": 2,
+      "title": {
+        "az": "Mentorla görüşün",
+        "en": "Meet a mentor"
+      },
+      "text": {
+        "az": "Problemi və istifadəçini birlikdə dəqiqləşdirirsiniz.",
+        "en": "Together you pin down the problem and the people who have it."
+      }
+    },
+    {
+      "number": 3,
+      "title": {
+        "az": "Komandanızı qurun",
+        "en": "Build your team"
+      },
+      "text": {
+        "az": "Komandanız yoxdursa, sizi uyğun tələbələrlə tanış edirik.",
+        "en": "No team yet? We introduce you to students with matching skills."
+      }
+    },
+    {
+      "number": 4,
+      "title": {
+        "az": "İlk versiyanı hazırlayın",
+        "en": "Make a first version"
+      },
+      "text": {
+        "az": "İdeyanız prototip mərhələsinə çatır.",
+        "en": "Your idea becomes a prototype."
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "az": "Qeydiyyatdan keçin",
+        "en": "Register"
+      },
+      "href": "https://oyu.luhive.com",
+      "external": true
+    },
+    {
+      "label": {
+        "az": "Instagram-da yazın",
+        "en": "Message us on Instagram"
+      },
+      "href": "https://ig.me/m/oyu.incubation",
+      "external": true
+    }
+  ],
+  "programsHeading": {
+    "az": "Hansı sual sizinkidir?",
+    "en": "Which question is yours?"
+  }
+}

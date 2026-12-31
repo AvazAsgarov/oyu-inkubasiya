@@ -1,0 +1,188 @@
+---
+/**
+ * The empty row of the ledger. A visitor's idea is kept in sessionStorage only: nothing is sent.
+ * The closest [data-stage] gets data-level (0 to 5) while they type and .on-lamp when they switch the light on.
+ * Without JavaScript the row is a link to Luhive.
+ */
+import results from '@/data/results.json';
+import site from '@/data/site.json';
+import { glue } from '@/components/glue';
+import type { Lang } from '@/lib/i18n';
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const t = glue(site.idea);
+// The row after the newest result: a December result makes it the next year
+const last = results.items.map((r) => r.date.iso).sort().at(-1)!;
+const year = Number(last.slice(0, 4)) + (last.slice(5) === '12' ? 1 : 0);
+---
+<div class="idea" id={id} data-idea>
+  <a class="plain row" href={t.register.href}><span class="year">{year}</span><span class="big">{t.placeholder[lang]}</span><span class="btn lamp">{t.plain[lang]}</span></a>
+
+  <form class="row" action={t.register.href} data-form novalidate>
+    <span class="year" aria-hidden="true">{year}</span>
+    <div class="field">
+      <label for={`${id}-text`}>{t.label[lang]}</label>
+      <input class="big" id={`${id}-text`} type="text" maxlength="140" autocomplete="off" enterkeyhint="go" placeholder={t.placeholder[lang]} aria-describedby={`${id}-note`} />
+      <p id={`${id}-note`} data-note data-empty={t.empty[lang]} data-privacy={t.privacy[lang]} aria-live="polite">{t.privacy[lang]}</p>
+    </div>
+    <button class="btn lamp">{t.submit[lang]}</button>
+  </form>
+
+  <div class="entry row" data-entry hidden>
+    <span class="year">{year}</span>
+    <div class="mine">
+      <p class="done" tabindex="-1" data-done>{t.done[lang]}</p>
+      <p class="big" data-text></p>
+      <button class="edit" type="button" data-edit>{t.edit[lang]}</button>
+    </div>
+    <div class="next">
+      <p>{t.kept[lang]}</p>
+      <ol>
+        <li>
+          <div><h3>{t.message.title[lang]}</h3><p>{t.message.text[lang]}</p></div>
+          <a class="btn" href={t.message.href} target="_blank" rel="noopener" data-copy>{t.message.action[lang]}</a>
+        </li>
+        <li>
+          <div><h3>{t.register.title[lang]}</h3><p>{t.register.text[lang]}</p></div>
+          <a class="btn line" href={t.register.href} target="_blank" rel="noopener">{t.register.action[lang]}</a>
+        </li>
+      </ol>
+      <p class="said" role="status" data-said data-ok={t.copied[lang]} data-bad={t.notCopied[lang]}></p>
+    </div>
+  </div>
+</div>
+
+<style is:global>
+  .on-lamp { background: var(--lamp); color: var(--ink); --ring: var(--ink); --rule: #0a1f3f59; --soft: var(--ink) }
+  .on-lamp .btn.lamp { background: var(--seal); color: #fff }
+  @media (hover: hover) { .on-lamp .btn:hover, .on-lamp .btn.lamp:hover { background: var(--ink); color: #fff } }
+  /* light spreads from the bulb: the lit page is revealed by a growing circle, one compositor animation */
+  .lighting::view-transition-old(root), .lighting::view-transition-new(root) { animation: none; mix-blend-mode: normal }
+  .lighting::view-transition-group(root) { animation: none }
+</style>
+<style>
+  .idea { border-block: 2px solid currentColor; position: relative; scroll-margin-top: calc(var(--bar) + 40px) }
+  /* the current: runs along the rule to the bulb while somebody types */
+  .idea::before { content: ''; position: absolute; inset: -4px 0 auto; height: 6px; background: var(--lamp); transform: scaleX(0); transform-origin: 0 0; transition: transform .35s var(--ease) }
+  :global(.on-lamp) .idea::before { display: none }
+  :global([data-level='1']) .idea::before { transform: scaleX(.2) }
+  :global([data-level='2']) .idea::before { transform: scaleX(.4) }
+  :global([data-level='3']) .idea::before { transform: scaleX(.6) }
+  :global([data-level='4']) .idea::before { transform: scaleX(.8) }
+  :global([data-level='5']) .idea::before { transform: none }
+
+  .row { display: grid; grid-template-columns: var(--col, clamp(96px, 12vw, 200px)) 1fr auto; column-gap: var(--gap); align-items: center; padding-block: 18px }
+  .row[hidden], .plain { display: none }
+  .plain { text-decoration: none }
+  .year { font-size: clamp(34px, 4.4vw, 72px); font-weight: 700; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums }
+  .big { font-size: clamp(27px, 3.3vw, 54px); font-weight: 600; letter-spacing: -.03em; line-height: 1.12 }
+  .field { min-width: 0 }
+  label, [data-note] { display: block; font-size: 16px; line-height: 1.35 }
+  [data-note] { color: var(--soft) }
+  [data-note].stop { color: var(--lamp); font-weight: 600 }
+  :global(.on-lamp) [data-note].stop { color: var(--ink) }
+  input { display: block; width: 100%; border: 0; border-radius: 0; background: none; padding: 4px 0; min-height: 52px; caret-color: var(--lamp); appearance: none }
+  :global(.on-lamp) input { caret-color: var(--ink) }
+  input::placeholder { color: var(--soft); opacity: 1 }
+  input:focus-visible { outline: 3px solid transparent; box-shadow: inset 0 -3px var(--ring) }
+  form .btn { align-self: stretch; min-width: 210px; font-size: 18px }
+
+  .entry { align-items: start; grid-template-columns: var(--col, clamp(96px, 12vw, 200px)) minmax(0, 1fr) minmax(400px, 1.15fr); padding-block: 26px 30px }
+  .mine { min-width: 0 }
+  .done { font-weight: 600; outline: 0 }
+  .mine .big { font-size: clamp(26px, 2.7vw, 44px); overflow-wrap: break-word; margin-block: 6px 8px; text-wrap: balance }
+  .edit { min-height: 44px; text-decoration: underline; text-underline-offset: .2em }
+  .next li { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--rule); padding-block: 14px }
+  .next ol { margin-top: 14px }
+  .next li p { font-size: 16px; line-height: 1.4 }
+  .next .btn { flex: none; min-width: 200px }
+  .said:not(:empty) { font-weight: 600 }
+
+  @media (max-width: 1100px) {
+    .entry { grid-template-columns: var(--col, clamp(96px, 12vw, 200px)) minmax(0, 1fr) }
+    .next { grid-column: 1 / -1; margin-top: 18px }
+  }
+  @media (max-width: 700px) {
+    .row, .entry { grid-template-columns: minmax(0, 1fr); row-gap: 10px; padding-block: 14px 16px }
+    form .year { position: absolute; right: 0; top: 14px; font-size: 27px }
+    form label { padding-right: 76px }
+    form .btn { width: 100%; min-height: 54px }
+    .next li { flex-direction: column; align-items: stretch; gap: 12px }
+  }
+  @media (scripting: none) {
+    form.row { display: none }
+    .plain.row { display: grid }
+  }
+</style>
+
+<script>
+  const KEY = 'oyu-idea';
+  const read = () => { try { return sessionStorage.getItem(KEY) ?? '' } catch { return '' } };
+  const save = (v: string) => { try { sessionStorage.setItem(KEY, v) } catch { /* private mode: the row still works */ } };
+  const level = (v: string) => String(v.trim() ? Math.min(5, 1 + Math.floor(v.trim().length / 6)) : 0);
+  const rows: { show: (idea: string) => void; fill: (idea: string) => void; last: boolean }[] = [];
+
+  /** Runs the change under a circle of light that grows from the bulb */
+  function light(stage: HTMLElement, change: () => void) {
+    const bulb = stage.querySelector('[data-bulb] .glass') ?? stage;
+    const root = document.documentElement;
+    if (root.classList.contains('lighting')) return;
+    if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return change();
+    const b = bulb.getBoundingClientRect();
+    const x = b.left + b.width / 2, y = b.top + b.height / 2;
+    const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    root.classList.add('lighting');
+    const t = document.startViewTransition(change);
+    t.ready.then(() => root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
+      { duration: 750, easing: 'cubic-bezier(.45,0,.2,1)', pseudoElement: '::view-transition-new(root)' })).catch(() => {});
+    t.finished.finally(() => root.classList.remove('lighting'));
+  }
+
+  for (const row of document.querySelectorAll<HTMLElement>('[data-idea]')) {
+    const $ = <T extends HTMLElement>(s: string) => row.querySelector<T>(s)!;
+    const stage = row.closest<HTMLElement>('[data-stage]')!;
+    const form = $<HTMLFormElement>('[data-form]'), entry = $('[data-entry]'), input = $<HTMLInputElement>('input');
+    const note = $('[data-note]'), said = $('[data-said]'), text = $('[data-text]');
+    const seal = stage.classList.contains('on-seal');
+
+    const show = (idea: string) => {
+      text.textContent = idea;
+      form.hidden = true;
+      entry.hidden = false;
+      stage.dataset.filled = '';
+      if (seal) stage.classList.replace('on-seal', 'on-lamp');
+    };
+    const fill = (idea: string) => { input.value = idea; stage.dataset.level = level(idea) };
+    const tell = (empty: boolean) => { note.textContent = (empty ? note.dataset.empty : note.dataset.privacy)!; note.classList.toggle('stop', empty) };
+
+    input.addEventListener('input', () => { stage.dataset.level = level(input.value); if (!input.value) save(''); if (note.classList.contains('stop')) tell(false) });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const idea = input.value.trim();
+      if (!idea) { save(''); tell(true); input.focus(); return }
+      save(idea);
+      const done = () => { show(idea); $('[data-done]').focus({ preventScroll: true }); entry.scrollIntoView({ block: 'nearest' }) };
+      seal ? light(stage, done) : done();
+      for (const r of rows) if (r !== me) r.last ? r.show(idea) : r.fill(idea);
+    });
+    $('[data-edit]').addEventListener('click', () => {
+      entry.hidden = true;
+      form.hidden = false;
+      delete stage.dataset.filled;
+      said.textContent = '';
+      if (seal) stage.classList.replace('on-lamp', 'on-seal');
+      fill(text.textContent!);
+      input.focus();
+    });
+    // The link opens the chat by itself; the idea is on the clipboard before the new tab takes the focus
+    $('[data-copy]').addEventListener('click', () => {
+      const ok = () => { said.textContent = said.dataset.ok! }, bad = () => { said.textContent = said.dataset.bad! };
+      navigator.clipboard ? navigator.clipboard.writeText(text.textContent!).then(ok, bad) : bad();
+    });
+
+    const me = { show, fill, last: !seal };
+    rows.push(me);
+    const kept = read();
+    if (kept) { fill(kept); if (!seal) show(kept) } else if (input.value) fill(input.value);
+  }
+</script>

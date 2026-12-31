@@ -1,0 +1,97 @@
+---
+import { Image } from 'astro:assets';
+import Base from '@/layouts/Base.astro';
+import Games from '@/components/products/Games.astro';
+import rawStartups from '@/data/startups.json';
+import rawStudios from '@/data/studios.json';
+import { glue } from '@/components/glue';
+import text from '@/data/products.json';
+import site from '@/data/site.json';
+import { image } from '@/lib/images';
+import { PAGES, postUrl, type Lang } from '@/lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const startups = glue(rawStartups), studios = glue(rawStudios);
+const page = site.pages.startups, join = site.studentsUi.cta.action;
+const out = (href: string) => (href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {});
+---
+<Base lang={lang} title={page.seo.title[lang]} description={page.seo.meta.description[lang]} urls={PAGES.startups}>
+  <div class="wrap top">
+    <a class="back" href={`${PAGES.home[lang]}#startaplar`}>{page.back.label[lang]}</a>
+    <h1>{page.heading[lang]}</h1>
+    <p class="lead">{page.intro[lang]}</p>
+    <nav aria-label={text.choose[lang]}>{[...startups, ...studios].map((x) => <a href={`#${x.id}`}>{x.name}</a>)}</nav>
+  </div>
+
+  {startups.map((s, i) => (
+    <article class="wrap" id={s.id}>
+      <h2>{s.name}</h2>
+      <div class="about">
+        <p class="lead">{s.text[lang]}</p>
+        <p class="fact">{s.post ? <a href={postUrl(lang, s.post.code)}>{s.highlight[lang]}</a> : s.highlight[lang]}</p>
+        <div class="open">{s.links.map((l, n) => <a class:list={['btn', n > 0 && 'line']} href={l.href} target="_blank" rel="noopener">{l.label[lang]}</a>)}</div>
+        <h3>{text.contact[lang]}</h3>
+        <ul class="contacts">{s.contacts.map((c) => <li><a href={c.href} {...out(c.href)}>{c.href.startsWith('mailto:') ? c.href.slice(7) : c.label[lang]}</a></li>)}</ul>
+      </div>
+      <div class="mat" style={`background:${s.frame.background}`}>
+        <Image src={image(s.screenshot.src)} alt={s.screenshot.alt[lang]} widths={[420, 760, 1060, 1374]} sizes="(min-width:1000px) 62vw, 92vw" loading={i ? 'lazy' : 'eager'} />
+      </div>
+    </article>
+  ))}
+
+  <section class="on-mist band" id="studiyalar">
+    <div class="wrap">
+      <h2 class="big">{text.studios[lang]}</h2>
+      {studios.map((s) => (
+        <article class="studio" id={s.id}>
+          <div class="about">
+            <h3 class="name">{s.name}</h3>
+            <div class="open">{s.links.map((l, n) => <a class:list={['btn', n > 0 && 'line']} href={l.href} {...out(l.href)}>{l.href.startsWith('mailto:') ? l.href.slice(7) : l.label[lang]}</a>)}</div>
+          </div>
+          <div>
+            <p class="lead">{s.text[lang]}</p>
+            <dl>{s.facts.map((f) => <div><dt>{f.label[lang]}</dt><dd>{f.value[lang]}</dd></div>)}</dl>
+            <p class="fact"><a href={postUrl(lang, s.post.code)}>{s.post.label[lang]}</a></p>
+          </div>
+          <div class="wide"><Games lang={lang} games={s.games} full /></div>
+        </article>
+      ))}
+      <p class="cta"><span>{page.end[lang]}</span><a class="btn" href={join.href} target="_blank" rel="noopener">{join.label[lang]}</a></p>
+    </div>
+  </section>
+</Base>
+
+<style>
+.top{padding-block:clamp(28px,4vw,56px) clamp(28px,4vw,56px)}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--seal);font-weight:600}
+h1{margin:12px 0 18px;font-size:clamp(40px,6.6vw,108px)}
+.cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:clamp(48px,6vw,96px);padding-top:28px;border-top:2px solid var(--ink);font-size:var(--h3);font-weight:700;line-height:1.2;letter-spacing:-.02em}
+.cta .btn{font-size:17px;letter-spacing:0}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-top:20px}
+nav a{display:flex;align-items:center;min-height:44px;font-size:clamp(20px,2vw,30px);font-weight:700;letter-spacing:-.03em;color:var(--seal)}
+article{display:grid;gap:18px var(--gap);padding-bottom:clamp(56px,7vw,112px)}
+article h2{font-size:clamp(38px,4.6vw,72px)}
+.about h3:not(.name){margin-top:24px;font-size:17px;letter-spacing:0}
+.fact{margin-top:14px;font-weight:600}
+.fact a{display:inline-block;padding-block:8px}
+.open{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.contacts{display:flex;flex-wrap:wrap;gap:0 24px}
+.contacts a{display:flex;align-items:center;min-height:44px}
+.mat{grid-row:2;align-self:start;padding:20px 0 0 20px}
+.mat>img{width:100%}
+.big{margin-bottom:clamp(24px,3vw,48px)}
+.studio{padding:28px 0 0;border-top:1px solid var(--rule)}
+.studio+.studio{margin-top:clamp(48px,6vw,96px)}
+.name{font-size:clamp(34px,4vw,64px);letter-spacing:-.035em;line-height:1}
+dl{display:grid;gap:12px 32px;margin-top:20px}
+dt{font-size:var(--small);color:var(--soft)}
+dd{font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.2}
+@media(min-width:600px){nav{display:flex;flex-wrap:wrap;gap:0 36px}dl{grid-auto-flow:column;justify-content:start}}
+@media(min-width:1000px){
+  article{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+  article:not(.studio){grid-template-rows:auto 1fr}
+  .mat{grid-area:1/2/3/3;padding:clamp(20px,2.4vw,40px) 0 0 clamp(20px,2.4vw,40px)}
+  .studio{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .wide{grid-column:1/-1;margin-top:12px}
+}
+</style>

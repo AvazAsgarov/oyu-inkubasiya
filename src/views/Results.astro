@@ -1,0 +1,45 @@
+---
+import Base from '@/layouts/Base.astro';
+import Row from '@/components/results/Row.astro';
+import { results, ui } from '@/components/results/data';
+import site from '@/data/site.json';
+import { PAGES, type Lang } from '@/lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const page = site.pages.results, join = site.studentsUi.cta.action;
+const years = [...new Set(results.map((r) => r.date.iso.slice(0, 4)))].map((year) => ({ year, rows: results.filter((r) => r.date.iso.startsWith(year)) }));
+const count = (n: number) => (n === 1 ? ui.count1 : ui.count)[lang].replace('{n}', String(n));
+---
+<Base lang={lang} title={page.seo.title[lang]} description={page.seo.meta.description[lang]} urls={PAGES.results}>
+  <div class="wrap page">
+    <a class="back" href={`${PAGES.home[lang]}#neticeler`}>{page.back.label[lang]}</a>
+    <h1>{page.heading[lang]}</h1>
+    <p class="lead">{page.seo.meta.description[lang]}</p>
+    <nav aria-label={ui.jump[lang]}>{years.map((y) => <a href={`#y${y.year}`}>{y.year}</a>)}</nav>
+    <p class="empty"><span class="cell" aria-hidden="true"></span><span class="line">{ui.empty[lang]} <a href={join.href} target="_blank" rel="noopener">{join.label[lang]}</a></span></p>
+    {years.map((y) => (
+      <section aria-labelledby={`y${y.year}`}>
+        <header><h2 id={`y${y.year}`}>{y.year}</h2><p>{count(y.rows.length)}</p></header>
+        {y.rows.map((r) => <Row lang={lang} result={r} />)}
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  .page{padding-block:clamp(28px,4vw,56px) var(--air)}
+  .back{display:inline-flex;align-items:center;min-height:44px;color:var(--seal);font-weight:600}
+  h1{margin-top:12px;font-size:clamp(40px,6.6vw,108px);max-width:11em;overflow-wrap:break-word}
+  .lead{margin-top:20px;color:var(--soft)}
+  nav{display:flex;gap:8px 28px;flex-wrap:wrap;margin-top:20px}
+  nav a{display:inline-flex;align-items:center;min-height:44px;font-size:20px;font-weight:600;color:var(--seal)}
+  .empty{display:flex;align-items:center;gap:16px;margin-top:28px;border-block:2px solid var(--ink);font-size:clamp(20px,1.75vw,28px);font-weight:700;letter-spacing:-.015em;line-height:1.25}
+  .cell{flex:none;width:72px;height:92px;background:var(--lamp)}
+  .line{padding-block:10px}
+  .line a{display:inline-block;padding-block:8px;color:var(--seal)}
+  section{margin-top:clamp(56px,6vw,96px)}
+  header{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-bottom:16px}
+  h2{font-variant-numeric:lining-nums}
+  header p{color:var(--soft)}
+  @media(min-width:680px){.empty{gap:24px}.cell{width:104px}}
+  @media(min-width:1024px){.empty{gap:var(--gap)}.cell{width:clamp(96px,7.6vw,132px)}}
+</style>

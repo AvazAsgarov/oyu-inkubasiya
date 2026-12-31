@@ -1,0 +1,36 @@
+---
+import { Image } from 'astro:assets';
+import { image } from '@/lib/images';
+import type studios from '@/data/studios.json';
+import type { Lang } from '@/lib/i18n';
+/** full: with a line about each game, for the startups page */
+interface Props { lang: Lang; games: (typeof studios)[number]['games']; full?: boolean }
+const { lang, games, full } = Astro.props;
+---
+<ul class:list={['games', { full }]}>
+  {games.map((g) => (
+    <li>
+      <a href={g.link.href} target="_blank" rel="noopener">
+        <Image src={image(g.image.src)} alt="" style={`object-position:${g.image.focus}`} widths={[300, 560, 890]} sizes={full ? '(min-width:900px) 23vw, 46vw' : '(min-width:900px) 31vw, 46vw'} loading="lazy" />
+        <strong>{g.name}</strong>
+        {full && <><span>{g.text[lang]}</span><span class="to">{g.link.label[lang]}</span></>}
+      </a>
+    </li>
+  ))}
+</ul>
+
+<style>
+/* on wide screens the games of the home page fill the height of their frame */
+@media(min-width:900px){.games:not(.full){height:100%;grid-template-rows:repeat(2,minmax(0,1fr))}.games:not(.full) a{display:flex;flex-direction:column}.games:not(.full) img{flex:1;min-height:0;aspect-ratio:auto}}
+.games{display:grid;grid-template-columns:1fr 1fr}
+a{display:block;height:100%;text-decoration:none}
+img{width:100%;aspect-ratio:7/4;object-fit:cover}
+strong{display:block;padding:10px 12px;font-size:16px;line-height:24px;font-weight:600}
+.full{gap:24px 16px}
+.full img{aspect-ratio:4/3}
+.full strong{padding:12px 0 2px;font-size:20px;letter-spacing:-.01em}
+.full span{display:block;font-size:16px;line-height:1.4}
+.full .to{margin-top:6px;text-decoration:underline;text-underline-offset:.2em}
+@media(hover:hover){a:hover strong{text-decoration:underline;text-underline-offset:.2em}}
+@media(min-width:900px){.full{grid-template-columns:repeat(4,1fr);gap:24px}}
+</style>

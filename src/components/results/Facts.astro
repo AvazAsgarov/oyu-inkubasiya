@@ -1,0 +1,23 @@
+---
+import { postUrl, type Lang } from '@/lib/i18n';
+import { ui, type Result } from './data';
+/** brief: only what the row does not say yet; the results page and the post have the rest */
+interface Props { lang: Lang; result: Result; brief?: boolean }
+const { lang, result: r, brief } = Astro.props;
+const details = brief ? r.details.filter((d) => ['Prize', 'Project', 'Mentor'].includes(d.label.en)) : r.details;
+---
+<p class="text">{r.text[lang]}</p>
+{details.length > 0 && (
+  <dl>{details.map((d) => <div><dt>{d.label[lang]}</dt><dd>{d.value[lang]}</dd></div>)}</dl>
+)}
+{r.post && <a class="more" href={postUrl(lang, r.post)}>{ui.readPost[lang]}<span class="sr">: {r.contest[lang]}</span></a>}
+{r.link && <a class="more" href={r.link} target="_blank" rel="noopener">{ui.linkedin[lang]}<span class="sr">: {r.people.join(', ')}</span></a>}
+<style>
+  .text{max-width:36em}
+  dl{margin-top:16px;max-width:44em}
+  dl div{display:grid;grid-template-columns:minmax(96px,8.5em) 1fr;gap:16px;padding-block:9px;border-top:1px solid var(--rule);font-size:16px;line-height:1.4}
+  dt{color:var(--soft)}
+  dd{overflow-wrap:anywhere}
+  .more{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;color:var(--seal);font-weight:600}
+  @media(hover:hover){.more:hover{color:var(--ink)}}
+</style>

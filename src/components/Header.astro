@@ -1,0 +1,159 @@
+---
+import { Image } from 'astro:assets';
+import site from '@/data/site.json';
+import { PAGES, type Lang, type Text } from '@/lib/i18n';
+import { image } from '@/lib/images';
+interface Props { lang: Lang; urls: Text }
+const { lang, urls } = Astro.props;
+const t = site.navigation;
+const other = lang === 'az' ? 'en' : 'az';
+const home = PAGES.home[lang];
+const blog = PAGES.blog[lang];
+const links = [
+  ...t.sections.map((s) => ({ label: s.label[lang], href: `${home}#${s.id}`, current: false })),
+  { label: t.blog[lang], href: blog, current: Astro.url.pathname.startsWith(blog) },
+];
+const [first, second] = site.brand.headerLogo.lines;
+---
+<header class="bar" data-header>
+  <div class="wrap in">
+    <a class="brand" href={home}>
+      <Image src={image(site.brand.headerLogo.src)} alt="" width={46} height={46} densities={[1, 2, 3]} loading="eager" />
+      <span>{first![lang]}<br />{second![lang]}</span>
+    </a>
+    <nav aria-label={t.ariaLabel[lang]}>
+      {links.map((l) => <a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
+    </nav>
+    <a class="lang" href={urls[other]} lang={other} hreflang={other} aria-label={`${other.toUpperCase()}, ${t.language[lang]}`}>{other.toUpperCase()}</a>
+    <a class="btn go" href={`${home}#ideya`}>{t.action[lang]}</a>
+    {/* Without JavaScript this goes to the same links in the footer */}
+    <a class="open" href="#bolmeler" data-open>{t.menu[lang]}</a>
+  </div>
+</header>
+
+<dialog class="menu on-seal" data-menu aria-label={t.ariaLabel[lang]}>
+  <div class="wrap sheet">
+    <div class="head"><button type="button" data-close>{t.close[lang]}</button></div>
+    <nav aria-label={t.ariaLabel[lang]}>
+      {links.map((l) => <a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
+    </nav>
+    <div class="foot">
+      <a class="btn lamp" href={`${home}#ideya`}>{t.action[lang]}</a>
+      <a class="btn line" href={urls[other]} lang={other} hreflang={other} aria-label={`${other.toUpperCase()}, ${t.language[lang]}`}>{other.toUpperCase()}</a>
+    </div>
+  </div>
+</dialog>
+
+<div class="night" data-night hidden></div>
+<div class="nightbar" data-nightbar hidden>
+  <p role="status" data-text={site.light.status[lang]}></p>
+  <button class="btn lamp" type="button">{site.light.back[lang]}</button>
+</div>
+
+<style>
+  .bar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--rule) }
+  .in { display: flex; align-items: center; height: var(--bar); gap: clamp(14px, 1.7vw, 28px) }
+  .brand { display: flex; align-items: center; gap: 11px; margin-right: auto; min-height: 48px; font-size: 15px; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; text-decoration: none; white-space: nowrap }
+  .brand img { width: 46px; height: 46px }
+  .bar nav { display: flex; gap: clamp(12px, 1.6vw, 28px) }
+  .bar nav a, .lang, .open { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 500; text-decoration: none; white-space: nowrap }
+  .bar nav a { box-shadow: inset 0 0 var(--seal); transition: box-shadow .2s }
+  .bar nav a[aria-current] { box-shadow: inset 0 -3px var(--seal) }
+  .lang { min-width: 44px; justify-content: center; font-weight: 600 }
+  .go { min-height: 44px; padding: 8px 18px; font-size: 16px; white-space: nowrap }
+  .open { display: none; min-width: 64px; justify-content: flex-end; font-weight: 600; font-size: 17px }
+  @media (hover: hover) { .bar nav a:hover { box-shadow: inset 0 -3px var(--seal) } .lang:hover { text-decoration: underline } }
+  @media (max-width: 1023px) {
+    .bar nav, .lang { display: none }
+    .open { display: inline-flex }
+  }
+  @media (max-width: 480px) { .go { display: none } }
+
+  .menu { width: 100%; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; margin: 0; overscroll-behavior: contain }
+  .menu[open] { animation: drop .3s var(--ease) }
+  @keyframes drop { from { clip-path: inset(0 0 100%) } to { clip-path: inset(0) } }
+  :global(html:has(dialog[data-menu][open])) { overflow: hidden }
+  .sheet { min-height: 100%; display: flex; flex-direction: column; padding-bottom: max(18px, env(safe-area-inset-bottom)) }
+  .head { display: flex; justify-content: flex-end; height: var(--bar) }
+  .head button { min-width: 88px; text-align: right; font-weight: 600 }
+  .sheet nav { margin-top: auto }
+  .sheet nav a { display: flex; align-items: center; min-height: clamp(50px, 9.5dvh, 76px); border-top: 1px solid var(--rule); font-size: clamp(27px, 5dvh, 42px); font-weight: 700; letter-spacing: -.035em; line-height: 1; text-decoration: none }
+  .sheet nav a[aria-current] { color: var(--lamp) }
+  .foot { display: grid; grid-template-columns: 1fr 84px; gap: 10px; padding-top: 16px; border-top: 1px solid var(--rule) }
+
+  /* the light is off: a dark sheet with one hole that follows the pointer */
+  .night { position: fixed; inset: 0; z-index: 90; pointer-events: none; background: radial-gradient(circle at var(--x, 50%) var(--y, 40%), #ffcb2e1f 0, #ffcb2e1f clamp(80px, 12vw, 170px), #040c1ef0 clamp(110px, 16vw, 230px)) }
+  .nightbar { position: fixed; z-index: 91; inset: auto 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 24px; padding: 14px var(--pad) max(14px, env(safe-area-inset-bottom)); background: var(--ink); color: #fff; --ring: #fff }
+  .night[hidden], .nightbar[hidden] { display: none }
+  @media print { .bar { position: static } .night, .nightbar { display: none } }
+</style>
+
+<script>
+  // --- menu: a modal dialog gives the focus trap, Escape, the inert page and the returned focus ---
+  const open = document.querySelector<HTMLElement>('[data-open]')!;
+  const menu = document.querySelector<HTMLDialogElement>('[data-menu]')!;
+  if (typeof menu.showModal === 'function') {
+    open.setAttribute('role', 'button');
+    open.setAttribute('aria-haspopup', 'dialog');
+    open.addEventListener('click', (e) => { e.preventDefault(); menu.showModal() });
+    open.addEventListener('keydown', (e) => { if (e.key === ' ') { e.preventDefault(); menu.showModal() } });
+    menu.addEventListener('click', (e) => { if ((e.target as Element).closest('a,[data-close]')) menu.close() });
+    matchMedia('(min-width: 1024px)').addEventListener('change', (e) => { if (e.matches) menu.close() });
+  }
+
+  // --- addresses shared from the old site: old id -> the section that has its content now ---
+  const OLD: Record<string, string[]> = { biz: ['main'], qeydiyyat: ['proqramlar', 'ideya'], nailiyyetler: ['neticeler'], yol: ['novbeti', 'neticeler'] };
+  const land = () => {
+    const id = location.hash.slice(1);
+    if (id === 'ideya') document.querySelector<HTMLElement>('#ideya input')?.focus({ preventScroll: true });
+    if (document.getElementById(id) || !Object.hasOwn(OLD, id)) return;
+    const now = OLD[id].find((x) => document.getElementById(x));
+    if (now) { history.replaceState(null, '', `#${now}`); document.getElementById(now)!.scrollIntoView() }
+  };
+  land();
+  addEventListener('hashchange', land);
+  // the same link a second time does not change the hash
+  document.addEventListener('click', (e) => { if (location.hash === '#ideya' && (e.target as Element).closest('a[href$="#ideya"]')) setTimeout(land) });
+
+  // --- the light switch: pull the bulb's cord or type "işıq" ---
+  const night = document.querySelector<HTMLElement>('[data-night]')!;
+  const bar = document.querySelector<HTMLElement>('[data-nightbar]')!;
+  const said = bar.querySelector('p')!;
+  const cords = document.querySelectorAll<HTMLElement>('[data-cord]');
+  let from: HTMLElement | null = null, frame = 0, x = 0, y = 0;
+  const aim = (px: number, py: number) => {
+    x = px; y = py;
+    frame ||= requestAnimationFrame(() => { frame = 0; night.style.setProperty('--x', `${x}px`); night.style.setProperty('--y', `${y}px`) });
+  };
+  const byPointer = (e: PointerEvent) => aim(e.clientX, e.clientY);
+  const byTouch = (e: TouchEvent) => aim(e.touches[0]!.clientX, e.touches[0]!.clientY);
+  const byFocus = (e: FocusEvent) => { const b = (e.target as Element).getBoundingClientRect(); if (!bar.contains(e.target as Node)) aim(b.left + b.width / 2, b.top + b.height / 2) };
+  const byKey = (e: KeyboardEvent) => { if (e.key === 'Escape' && !menu.open) toggle() };
+  function toggle() {
+    const dark = night.hidden;
+    night.hidden = bar.hidden = !dark;
+    said.textContent = dark ? said.dataset.text! : '';
+    for (const c of cords) c.setAttribute('aria-label', (dark ? c.dataset.on : c.dataset.off)!);
+    const how = dark ? 'addEventListener' : 'removeEventListener';
+    window[how]('pointermove', byPointer as EventListener, { passive: true });
+    window[how]('touchstart', byTouch as EventListener, { passive: true });
+    window[how]('touchmove', byTouch as EventListener, { passive: true });
+    window[how]('focusin', byFocus as EventListener);
+    window[how]('keydown', byKey as EventListener);
+    if (dark) from = document.activeElement as HTMLElement;
+    else if (bar.contains(document.activeElement) || document.activeElement === document.body) from?.focus({ preventScroll: true });
+  }
+  bar.querySelector('button')!.addEventListener('click', toggle);
+  for (const c of cords) c.addEventListener('click', () => { const b = c.getBoundingClientRect(); aim(b.left, b.top); toggle() });
+
+  let typed = '';
+  addEventListener('keydown', (e) => {
+    if (e.key.length !== 1 || e.ctrlKey || e.metaKey || e.altKey || (e.target as Element).closest?.('input,textarea,select,[contenteditable]')) return;
+    typed = (typed + e.key.toLocaleLowerCase('az')).slice(-4);
+    if (typed === 'işıq' || typed === 'isiq' || typed === 'ısıq') { typed = ''; aim(innerWidth / 2, innerHeight / 2); toggle() }
+  });
+
+  console.log(document.documentElement.lang === 'az'
+    ? '%cSalam! Lampanın içinə baxan adam bizə lazımdır.%c\nKod açıqdır: https://github.com/AvazAsgarov/oyu-inkubasiya\nSəhifədə "işıq" yazın.'
+    : '%cHello! We like people who look inside the lamp.%c\nThe code is open: https://github.com/AvazAsgarov/oyu-inkubasiya\nType "isiq" on the page.', 'font:700 18px sans-serif;background:#ffcb2e;color:#0a1f3f;padding:4px 8px', '');
+</script>

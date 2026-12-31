@@ -1,0 +1,962 @@
+{
+  "ledger": {
+    "heading": {
+      "az": "Seçilmiş nəticələr",
+      "en": "Selected results"
+    },
+    "intro": {
+      "az": "Tələbələrimizin hakaton, ideyaton və müsabiqələrdə qazandığı səkkiz nəticə.",
+      "en": "Eight results our students earned in hackathons, ideathons and contests."
+    },
+    "all": {
+      "az": "Bütün {n} nəticəyə baxın",
+      "en": "See all {n} results"
+    },
+    "ids": [
+      "DhSrCnHIoXw",
+      "DhPZRqJIv9n",
+      "human-centered-cities-hackathon",
+      "De9UG5CoRJo",
+      "DfVBg1xiCjc",
+      "DUkpcmSCIS_",
+      "DQpeuSgCFrE",
+      "josephcup-2025-vex-v5-robotics-championship"
+    ]
+  },
+  "journey": {
+    "heading": {
+      "az": "MegaMorph: mayda dördüncü, dekabrda birinci",
+      "en": "MegaMorph: fourth in May, first in December"
+    },
+    "intro": {
+      "az": "Məhəmməd Məhərrəmli, Əşrəf Quliyev və Maysa Dəryayevanın oyun studiyası dörd addımda.",
+      "en": "The game studio of Məhəmməd Məhərrəmli, Əşrəf Quliyev and Maysa Dəryayeva, in four steps."
+    },
+    "steps": [
+      {
+        "place": 4,
+        "title": {
+          "az": "GameDev Bootcamp, may 2026",
+          "en": "GameDev Bootcamp, May 2026"
+        },
+        "text": {
+          "az": "Komanda mərkəzin bootcampını 4-cü yerlə bitirdi və 3000 AZN qazandı.",
+          "en": "The team finished the center’s bootcamp in 4th place and won 3,000 AZN."
+        },
+        "post": "DYwISVYiNHv",
+        "image": {
+          "src": "posts/DYwaJrTiPHz.webp",
+          "alt": {
+            "az": "MegaMorph komandası səhnədə, çekdə “3,000 azn, 4th place”",
+            "en": "Team MegaMorph on stage with a cheque that reads “3,000 azn, 4th place”"
+          },
+          "position": "62% 50%"
+        }
+      },
+      {
+        "place": null,
+        "title": {
+          "az": "GameSummit 2026",
+          "en": "GameSummit 2026"
+        },
+        "text": {
+          "az": "Bakı Konqres Mərkəzində ziyarətçilər onların Tetherival oyununu sınaqdan keçirdi.",
+          "en": "Visitors to the Baku Convention Center tried their game Tetherival."
+        },
+        "post": "DepH1bCoGvH",
+        "image": {
+          "src": "games/tether.webp",
+          "alt": {
+            "az": "Tetherival oyunundan görüntü",
+            "en": "Screenshot of Tetherival"
+          },
+          "position": "0% 50%"
+        }
+      },
+      {
+        "place": null,
+        "title": {
+          "az": "GameJam+, 16–18 oktyabr 2026",
+          "en": "GameJam+, 16–18 October 2026"
+        },
+        "text": {
+          "az": "Oyun marafonunda Wilt adlı parkur oyununu hazırladılar.",
+          "en": "At this game-making marathon they built Wilt, a parkour game."
+        },
+        "post": "DfVBg1xiCjc",
+        "image": {
+          "src": "games/wilt.webp",
+          "alt": {
+            "az": "Wilt oyunundan görüntü",
+            "en": "Screenshot of Wilt"
+          }
+        }
+      },
+      {
+        "place": 1,
+        "title": {
+          "az": "NeecroLearn Demo Day, 19 dekabr 2026",
+          "en": "NeecroLearn Demo Day, 19 December 2026"
+        },
+        "text": {
+          "az": "487 müraciətdən 14-ü finala çıxdı. “Echo Frame” oyunu “Emerging Track” kateqoriyasında birinci oldu.",
+          "en": "Of 487 applications, 14 reached the final. Their game “Echo Frame” came first in the “Emerging Track” category."
+        },
+        "post": "DhSrCnHIoXw",
+        "image": {
+          "src": "games/echo.webp",
+          "alt": {
+            "az": "Echo Frame oyunundan görüntü",
+            "en": "Screenshot of Echo Frame"
+          },
+          "position": "50% 15%"
+        }
+      }
+    ]
+  },
+  "ui": {
+    "readPost": {
+      "az": "Paylaşımı oxuyun",
+      "en": "Read the post"
+    },
+    "linkedin": {
+      "az": "LinkedIn profili",
+      "en": "LinkedIn profile"
+    },
+    "jump": {
+      "az": "İllər",
+      "en": "Years"
+    },
+    "count": {
+      "az": "{n} nəticə",
+      "en": "{n} results"
+    },
+    "count1": {
+      "az": "1 nəticə",
+      "en": "1 result"
+    },
+    "empty": {
+      "az": "Növbəti sətir sizin ola bilər.",
+      "en": "The next row could be yours."
+    }
+  },
+  "items": [
+    {
+      "id": "DhPZRqJIv9n",
+      "date": {
+        "az": "dekabr 2026",
+        "en": "December 2026",
+        "iso": "2026-12"
+      },
+      "contest": {
+        "az": "NETTY 2026, Milli İnternet Mükafatı",
+        "en": "NETTY 2026, National Internet Award"
+      },
+      "place": null,
+      "result": {
+        "az": "İlin süni intellekt həlli",
+        "en": "AI Solution of the Year"
+      },
+      "note": null,
+      "team": "SeaSentry",
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": true,
+      "text": {
+        "az": "Şıxı İbrahimovun komandası ilə yaratdığı SeaSentry startapı Milli İnternet Mükafatında qalib oldu. SeaSentry peyk görüntüləri və süni intellektlə dənizdə neft sızmalarını aşkarlayır.",
+        "en": "SeaSentry, the startup Şıxı İbrahimov built with a team, won at the National Internet Award. It detects oil spills at sea with satellite images and artificial intelligence."
+      },
+      "details": [],
+      "post": "DhPZRqJIv9n",
+      "link": null,
+      "image": {
+        "src": "results/netty.webp",
+        "width": 1200,
+        "height": 899,
+        "alt": {
+          "az": "Şıxı İbrahimov NETTY 2026 mükafatı ilə",
+          "en": "Şıxı İbrahimov with the NETTY 2026 award"
+        }
+      }
+    },
+    {
+      "id": "DhSrCnHIoXw",
+      "date": {
+        "az": "dekabr 2026",
+        "en": "December 2026",
+        "iso": "2026-12"
+      },
+      "contest": {
+        "az": "NeecroLearn Demo Day",
+        "en": "NeecroLearn Demo Day"
+      },
+      "place": 1,
+      "result": {
+        "az": "1-ci yer",
+        "en": "1st place"
+      },
+      "note": {
+        "az": "487 müraciətdən seçilmiş 14 layihə arasında",
+        "en": "among 14 projects chosen from 487 applications"
+      },
+      "team": "MegaMorph",
+      "people": [
+        "Məhəmməd Məhərrəmli",
+        "Əşrəf Quliyev",
+        "Maysa Dəryayeva"
+      ],
+      "countsAsWin": true,
+      "text": {
+        "az": "“Echo Frame” psixoloji qorxu və tapmaca janrında oyundur. Layihə 6 aylıq NeecroLearn proqramının yekununda “Emerging Track” kateqoriyası üzrə birinci olub.",
+        "en": "“Echo Frame” is a psychological horror and puzzle game. It took first place in the “Emerging Track” category at the final of the six-month NeecroLearn program."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Tarix",
+            "en": "Date"
+          },
+          "value": {
+            "az": "19 dekabr 2026",
+            "en": "19 December 2026"
+          }
+        },
+        {
+          "label": {
+            "az": "Təşkilatçılar",
+            "en": "Organizers"
+          },
+          "value": {
+            "az": "INNOLAND və Neecro Project",
+            "en": "INNOLAND and Neecro Project"
+          }
+        },
+        {
+          "label": {
+            "az": "Mükafat",
+            "en": "Prize"
+          },
+          "value": {
+            "az": "1200 AZN, 10 000 dollarlıq AWS bulud krediti, INNOLAND-da rezidentlik",
+            "en": "1,200 AZN, AWS cloud credits worth $10,000, residency at INNOLAND"
+          }
+        }
+      ],
+      "post": "DhSrCnHIoXw",
+      "link": null,
+      "image": {
+        "src": "results/echo.webp",
+        "width": 1076,
+        "height": 716,
+        "alt": {
+          "az": "MegaMorph komandası INNOLAND səhnəsində 1200 AZN-lik çeklə",
+          "en": "Team MegaMorph on the INNOLAND stage with a cheque for 1,200 AZN"
+        }
+      }
+    },
+    {
+      "id": "healthtech-future-of-healthcare-baku-ideathon",
+      "date": {
+        "az": "noyabr 2026",
+        "en": "November 2026",
+        "iso": "2026-11"
+      },
+      "contest": {
+        "az": "“HealthTech & Future of Healthcare” Bakı ideyatonu",
+        "en": "“HealthTech & Future of Healthcare” Baku Ideathon"
+      },
+      "place": 2,
+      "result": {
+        "az": "2-ci yer",
+        "en": "2nd place"
+      },
+      "note": null,
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "Səhiyyə texnologiyalarına həsr olunmuş ideyaton.",
+        "en": "An ideathon on healthcare technology."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Təşkilatçı",
+            "en": "Organizer"
+          },
+          "value": {
+            "az": "INNONATION proqramı",
+            "en": "INNONATION program"
+          }
+        }
+      ],
+      "post": null,
+      "link": null
+    },
+    {
+      "id": "human-centered-cities-hackathon",
+      "date": {
+        "az": "noyabr 2026",
+        "en": "November 2026",
+        "iso": "2026-11"
+      },
+      "contest": {
+        "az": "İnsanyönümlü Şəhərlər Hakatonu",
+        "en": "Human-Centered Cities Hackathon"
+      },
+      "place": 3,
+      "result": {
+        "az": "3-cü yer",
+        "en": "3rd place"
+      },
+      "note": null,
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "Şəhər mühitinin insan üçün daha rahat olmasına yönəlmiş həllər hakatonu.",
+        "en": "A hackathon for solutions that make cities more comfortable for people."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Təşkilatçı",
+            "en": "Organizer"
+          },
+          "value": {
+            "az": "Azərbaycan Gənclər Fondu",
+            "en": "Azerbaijan Youth Foundation"
+          }
+        }
+      ],
+      "post": null,
+      "link": null,
+      "image": {
+        "src": "results/seher.webp",
+        "width": 960,
+        "height": 640,
+        "alt": {
+          "az": "Şıxı İbrahimov üzərində “III yer” yazılmış lövhə ilə",
+          "en": "Şıxı İbrahimov with a large board that reads “3rd place”"
+        }
+      }
+    },
+    {
+      "id": "De9UG5CoRJo",
+      "date": {
+        "az": "oktyabr 2026",
+        "en": "October 2026",
+        "iso": "2026-10"
+      },
+      "contest": {
+        "az": "Replit AI & Dev Hackathon Baku",
+        "en": "Replit AI & Dev Hackathon Baku"
+      },
+      "place": 1,
+      "result": {
+        "az": "1-ci yer",
+        "en": "1st place"
+      },
+      "note": null,
+      "people": [
+        "Aladdin Vəlimətov",
+        "Hamza Qurbanov",
+        "Şamil Allahverənov"
+      ],
+      "countsAsWin": true,
+      "text": {
+        "az": "Süni intellekt və proqramlaşdırma üzrə hakaton. Universitetin tələbələrindən ibarət komanda birinci yerə layiq görülüb.",
+        "en": "A hackathon on artificial intelligence and software development. A team made up of students of the university took first place."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Tarix",
+            "en": "Date"
+          },
+          "value": {
+            "az": "19–20 oktyabr 2026",
+            "en": "19–20 October 2026"
+          }
+        },
+        {
+          "label": {
+            "az": "Təşkilatçılar",
+            "en": "Organizers"
+          },
+          "value": {
+            "az": "Replit Baku, Holberton School Azerbaijan ilə tərəfdaşlıqda",
+            "en": "Replit Baku, in partnership with Holberton School Azerbaijan"
+          }
+        },
+        {
+          "label": {
+            "az": "Dəstək",
+            "en": "Supported by"
+          },
+          "value": {
+            "az": "Azərbaycan İnnovasiya Mərkəzi, Luma Hub, Azerbaijan Startup Community, Tezsayt.dev",
+            "en": "Azerbaijan Innovation Center, Luma Hub, Azerbaijan Startup Community, Tezsayt.dev"
+          }
+        }
+      ],
+      "post": "De9UG5CoRJo",
+      "link": null,
+      "image": {
+        "src": "results/replit.webp",
+        "width": 900,
+        "height": 681,
+        "alt": {
+          "az": "Replit hakatonunun qalibləri səhnədə mükafat kuponu ilə",
+          "en": "Winners of the Replit hackathon on stage with their prize coupon"
+        }
+      }
+    },
+    {
+      "id": "replit-ai-dev-hackathon-baku-3",
+      "date": {
+        "az": "oktyabr 2026",
+        "en": "October 2026",
+        "iso": "2026-10"
+      },
+      "contest": {
+        "az": "Replit AI & Dev Hackathon Baku",
+        "en": "Replit AI & Dev Hackathon Baku"
+      },
+      "place": 3,
+      "result": {
+        "az": "3-cü yer",
+        "en": "3rd place"
+      },
+      "note": null,
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "Süni intellekt və proqramlaşdırma üzrə hakaton. Tələbələrimiz eyni yarışda həm birinci, həm də üçüncü yeri qazanıb.",
+        "en": "A hackathon on artificial intelligence and software development. Our students took both first and third place in the same contest."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Tarix",
+            "en": "Date"
+          },
+          "value": {
+            "az": "19–20 oktyabr 2026",
+            "en": "19–20 October 2026"
+          }
+        },
+        {
+          "label": {
+            "az": "Təşkilatçılar",
+            "en": "Organizers"
+          },
+          "value": {
+            "az": "Replit Baku, Holberton School Azerbaijan ilə tərəfdaşlıqda",
+            "en": "Replit Baku, in partnership with Holberton School Azerbaijan"
+          }
+        }
+      ],
+      "post": null,
+      "link": null
+    },
+    {
+      "id": "DfVBg1xiCjc",
+      "date": {
+        "az": "oktyabr 2026",
+        "en": "October 2026",
+        "iso": "2026-10"
+      },
+      "contest": {
+        "az": "GameJam+ 2026, Azərbaycan mərhələsi",
+        "en": "GameJam+ 2026, Azerbaijan round"
+      },
+      "place": 6,
+      "result": {
+        "az": "6-cı yer",
+        "en": "6th place"
+      },
+      "note": {
+        "az": "19 komanda arasında",
+        "en": "among 19 teams"
+      },
+      "team": "DevOra",
+      "people": [
+        "Leyla Qurbanova",
+        "Okan Əliyev",
+        "Tahir Qubadov",
+        "Hacı Məmmədzadə",
+        "Amin Rəhimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "35 ölkəni əhatə edən beynəlxalq oyun yaratma marafonunun Azərbaycan mərhələsi. “GambleOrDie” antik dükanda tələyə düşmüş iki sehrbazın kart dueli üzərində qurulub.",
+        "en": "The Azerbaijan round of an international game-making marathon held in 35 countries. “GambleOrDie” is a card duel between two wizards trapped in an antique shop."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Tarix",
+            "en": "Date"
+          },
+          "value": {
+            "az": "16–18 oktyabr 2026",
+            "en": "16–18 October 2026"
+          }
+        },
+        {
+          "label": {
+            "az": "Təşkilatçılar",
+            "en": "Organizers"
+          },
+          "value": {
+            "az": "Gamepons və IGDA Azerbaijan, INNOLAND-ın dəstəyi ilə",
+            "en": "Gamepons and IGDA Azerbaijan, with the support of INNOLAND"
+          }
+        },
+        {
+          "label": {
+            "az": "Layihə",
+            "en": "Project"
+          },
+          "value": {
+            "az": "GambleOrDie",
+            "en": "GambleOrDie"
+          }
+        }
+      ],
+      "post": "DfVBg1xiCjc",
+      "link": null,
+      "image": {
+        "src": "games/gamble.webp",
+        "width": 1000,
+        "height": 750,
+        "alt": {
+          "az": "GambleOrDie oyunundan görüntü",
+          "en": "Screenshot of GambleOrDie"
+        }
+      }
+    },
+    {
+      "id": "farm2tour-hackathon",
+      "date": {
+        "az": "may 2026",
+        "en": "May 2026",
+        "iso": "2026-05"
+      },
+      "contest": {
+        "az": "Farm2Tour Hackathon",
+        "en": "Farm2Tour Hackathon"
+      },
+      "place": 2,
+      "result": {
+        "az": "2-ci yer",
+        "en": "2nd place"
+      },
+      "note": null,
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "Aqroturizm həlləri üzrə hakaton. Təqdim olunan layihə Azərbaycanda aqroturizm və ekoturizm məkanlarını tapmaq üçün platformadır.",
+        "en": "A hackathon on agritourism solutions. The project is a platform for finding agritourism and ecotourism places in Azerbaijan."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Yer",
+            "en": "Place"
+          },
+          "value": {
+            "az": "Quba",
+            "en": "Quba"
+          }
+        },
+        {
+          "label": {
+            "az": "Layihə",
+            "en": "Project"
+          },
+          "value": {
+            "az": "FarMorfX",
+            "en": "FarMorfX"
+          }
+        }
+      ],
+      "post": null,
+      "link": null
+    },
+    {
+      "id": "rc-code-programming-contest",
+      "date": {
+        "az": "may 2026",
+        "en": "May 2026",
+        "iso": "2026-05"
+      },
+      "contest": {
+        "az": "RC Code proqramlaşdırma müsabiqəsi",
+        "en": "RC Code programming contest"
+      },
+      "place": 2,
+      "result": {
+        "az": "2-ci yer",
+        "en": "2nd place"
+      },
+      "note": null,
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "Python dili üzrə proqramlaşdırma müsabiqəsi.",
+        "en": "A programming contest in Python."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Yaş kateqoriyası",
+            "en": "Age category"
+          },
+          "value": {
+            "az": "18–25",
+            "en": "18–25"
+          }
+        }
+      ],
+      "post": null,
+      "link": null
+    },
+    {
+      "id": "DXvp1saCOAr",
+      "date": {
+        "az": "aprel 2026",
+        "en": "April 2026",
+        "iso": "2026-04"
+      },
+      "contest": {
+        "az": "AZCON Future Tech",
+        "en": "AZCON Future Tech"
+      },
+      "place": 3,
+      "result": {
+        "az": "3-cü yer",
+        "en": "3rd place"
+      },
+      "note": {
+        "az": "800 AZN mükafat",
+        "en": "prize of 800 AZN"
+      },
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "Nəqliyyat, telekommunikasiya və süni intellekt üzrə hakaton. Ən yaxşı layihələr 27 apreldə keçirilən Pitch Day-də təqdim olunub.",
+        "en": "A hackathon on transport, telecom and artificial intelligence. The best projects were presented at the Pitch Day on 27 April."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Tarix",
+            "en": "Date"
+          },
+          "value": {
+            "az": "25–27 aprel 2026",
+            "en": "25–27 April 2026"
+          }
+        },
+        {
+          "label": {
+            "az": "Təşkilatçılar",
+            "en": "Organizers"
+          },
+          "value": {
+            "az": "Holberton School Azerbaijan, AZCON Holding-in dəstəyi ilə",
+            "en": "Holberton School Azerbaijan, with the support of AZCON Holding"
+          }
+        },
+        {
+          "label": {
+            "az": "Mükafat",
+            "en": "Prize"
+          },
+          "value": {
+            "az": "800 AZN",
+            "en": "800 AZN"
+          }
+        }
+      ],
+      "post": "DXvp1saCOAr",
+      "link": null,
+      "image": {
+        "src": "results/azcon.webp",
+        "width": 1076,
+        "height": 749,
+        "alt": {
+          "az": "AZCON Future Tech hakatonunda mükafat alan iştirakçılar sertifikatlarla",
+          "en": "Prize winners at the AZCON Future Tech hackathon with their certificates"
+        }
+      }
+    },
+    {
+      "id": "DUkpcmSCIS_",
+      "date": {
+        "az": "fevral 2026",
+        "en": "February 2026",
+        "iso": "2026-02"
+      },
+      "contest": {
+        "az": "GəncVİZYON ideyatonu",
+        "en": "GəncVİZYON Ideathon"
+      },
+      "place": 3,
+      "result": {
+        "az": "3-cü yer",
+        "en": "3rd place"
+      },
+      "note": {
+        "az": "40 komanda arasında",
+        "en": "among 40 teams"
+      },
+      "team": "Hexra",
+      "people": [
+        "Şıxı İbrahimov",
+        "Ayan Əliyeva"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "18–29 yaşlı gənclər üçün respublika miqyaslı innovasiya yarışı. 240-dan çox gənc 40 komandada iştirak edib, finala 10 komanda çıxıb.",
+        "en": "A nationwide innovation contest for people aged 18 to 29. More than 240 participants competed in 40 teams, and 10 teams reached the final."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Təşkilatçı",
+            "en": "Organizer"
+          },
+          "value": {
+            "az": "Azərbaycan Gənclər Fondu",
+            "en": "Azerbaijan Youth Foundation"
+          }
+        },
+        {
+          "label": {
+            "az": "Layihə",
+            "en": "Project"
+          },
+          "value": {
+            "az": "KutleWe",
+            "en": "KutleWe"
+          }
+        },
+        {
+          "label": {
+            "az": "Mentor",
+            "en": "Mentor"
+          },
+          "value": {
+            "az": "Rəvanə Göyüşlü",
+            "en": "Rəvanə Göyüşlü"
+          }
+        }
+      ],
+      "post": "DUkpcmSCIS_",
+      "link": null,
+      "image": {
+        "src": "results/genc.webp",
+        "width": 1076,
+        "height": 703,
+        "alt": {
+          "az": "GəncVİZYON ideyatonunun mükafatçıları səhnədə",
+          "en": "GəncVİZYON Ideathon prize winners on stage"
+        }
+      }
+    },
+    {
+      "id": "DUS-cCVCBLc",
+      "date": {
+        "az": "yanvar 2026",
+        "en": "January 2026",
+        "iso": "2026-01"
+      },
+      "contest": {
+        "az": "Ai4Cyber hakatonu",
+        "en": "Ai4Cyber hackathon"
+      },
+      "place": 3,
+      "result": {
+        "az": "3-cü yer",
+        "en": "3rd place"
+      },
+      "note": null,
+      "team": "CyberVision",
+      "people": [
+        "Şıxı İbrahimov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "Süni intellekt və kibertəhlükəsizliyin kəsişməsində həllər hakatonu.",
+        "en": "A hackathon for solutions that combine artificial intelligence and cybersecurity."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Təşkilatçı",
+            "en": "Organizer"
+          },
+          "value": {
+            "az": "Holberton School Azerbaijan",
+            "en": "Holberton School Azerbaijan"
+          }
+        },
+        {
+          "label": {
+            "az": "Dəstək",
+            "en": "Supported by"
+          },
+          "value": {
+            "az": "TEDSPACE və GDG Baku",
+            "en": "TEDSPACE and GDG Baku"
+          }
+        }
+      ],
+      "post": "DUS-cCVCBLc",
+      "link": null
+    },
+    {
+      "id": "DQpeuSgCFrE",
+      "date": {
+        "az": "oktyabr 2025",
+        "en": "October 2025",
+        "iso": "2025-10"
+      },
+      "contest": {
+        "az": "ICPC Azerbaijan Qualification",
+        "en": "ICPC Azerbaijan Qualification"
+      },
+      "place": null,
+      "result": {
+        "az": "Növbəti tura keçid",
+        "en": "Advanced to the next round"
+      },
+      "note": null,
+      "people": [
+        "Kənan Əhmədov",
+        "Murad Rakhmanov",
+        "Qurban Yusubov"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "ICPC tələbələr arasında keçirilən beynəlxalq proqramlaşdırma olimpiadasıdır. Komandamız seçim mərhələsindən keçərək növbəti tura vəsiqə qazanıb.",
+        "en": "ICPC is an international programming contest for university students. Our team passed the qualification stage and advanced to the next round."
+      },
+      "details": [
+        {
+          "label": {
+            "az": "Tarix",
+            "en": "Date"
+          },
+          "value": {
+            "az": "26 oktyabr 2025",
+            "en": "26 October 2025"
+          }
+        },
+        {
+          "label": {
+            "az": "Mentor",
+            "en": "Mentor"
+          },
+          "value": {
+            "az": "Fərid Nəcəfov",
+            "en": "Fərid Nəcəfov"
+          }
+        }
+      ],
+      "post": "DQpeuSgCFrE",
+      "link": null,
+      "image": {
+        "src": "results/icpc.webp",
+        "width": 1076,
+        "height": 806,
+        "alt": {
+          "az": "ICPC komandası və mentoru",
+          "en": "The ICPC team and its mentor"
+        }
+      }
+    },
+    {
+      "id": "josephcup-2025-vex-v5-robotics-championship",
+      "date": {
+        "az": "2025",
+        "en": "2025",
+        "iso": "2025"
+      },
+      "contest": {
+        "az": "JOSEPHCUP 2025, VEX V5 robototexnika çempionatı",
+        "en": "JOSEPHCUP 2025, VEX V5 robotics championship"
+      },
+      "place": 3,
+      "result": {
+        "az": "3-cü yer",
+        "en": "3rd place"
+      },
+      "note": {
+        "az": "robot bacarıqları üzrə",
+        "en": "in robot skills"
+      },
+      "people": [
+        "Abdulla Abdullazadə"
+      ],
+      "countsAsWin": false,
+      "text": {
+        "az": "VEX V5 robototexnika üzrə Azərbaycan çempionatı.",
+        "en": "The Azerbaijan championship in VEX V5 robotics."
+      },
+      "details": [],
+      "post": null,
+      "link": "https://www.linkedin.com/in/abdullaxows/"
+    },
+    {
+      "id": "saf-2024-cubesat",
+      "date": {
+        "az": "2024",
+        "en": "2024",
+        "iso": "2024"
+      },
+      "contest": {
+        "az": "SAF 2024, CubeSAT",
+        "en": "SAF 2024, CubeSAT"
+      },
+      "place": 2,
+      "result": {
+        "az": "2-ci yer",
+        "en": "2nd place"
+      },
+      "note": {
+        "az": "komandanın mentoru kimi",
+        "en": "as a team mentor"
+      },
+      "people": [
+        "Abdulla Abdullazadə"
+      ],
+      "role": {
+        "az": "mentor",
+        "en": "mentor"
+      },
+      "countsAsWin": false,
+      "text": {
+        "az": "Kiçik peyk (CubeSAT) layihələri üzrə yarış. Abdulla Abdullazadə komandaya mentorluq edib.",
+        "en": "A contest of small satellite (CubeSAT) projects. Abdulla Abdullazadə mentored the team."
+      },
+      "details": [],
+      "post": null,
+      "link": "https://www.linkedin.com/in/abdullaxows/"
+    }
+  ]
+}

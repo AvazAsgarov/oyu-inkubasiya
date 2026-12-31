@@ -1,0 +1,16 @@
+---
+import { Image } from 'astro:assets';
+import { image } from '@/lib/images';
+import type startups from '@/data/startups.json';
+/** The product's own logo; its name is written next to it when the logo does not say it */
+interface Props { startup: (typeof startups)[number] }
+const { startup: s } = Astro.props;
+const square = s.logo.width === s.logo.height;
+---
+<Image class:list={{ square }} src={image(s.logo.src)} alt={s.logoContainsName ? s.name : ''} height={square ? 144 : 96} loading="lazy" />{!s.logoContainsName && <span>{s.name}</span>}
+
+<style>
+img{height:38px;width:auto}
+.square{height:64px}
+span{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1}
+</style>

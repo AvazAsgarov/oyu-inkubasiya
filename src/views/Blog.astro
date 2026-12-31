@@ -1,0 +1,175 @@
+---
+import Row from '@/components/blog/Row.astro';
+import { fold } from '@/components/blog/fold';
+import blog from '@/data/blog.json';
+import Base from '@/layouts/Base.astro';
+import { PAGES, type Lang } from '@/lib/i18n';
+import { CATEGORIES, months, posts } from '@/lib/posts';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const capital = (word: string) => word[0].toLocaleUpperCase(lang) + word.slice(1);
+/** The names in the address: /bloq?bolme=hakatonlar&axtar=aws */
+const slug = (text: string) => fold(text).replace(/\s+/g, '-');
+const [part, query] = lang === 'az' ? ['bolme', 'axtar'] : ['section', 'q'];
+---
+<Base lang={lang} title={blog.seoTitle[lang]} description={blog.lead[lang]} urls={PAGES.blog} crumbs={[{ name: blog.title[lang], path: PAGES.blog[lang] }]}>
+  <noscript slot="head"><style is:inline>.tools{display:none!important}</style></noscript>
+  <div class="wrap page" id="blog" data-part={part} data-query={query} data-count={blog.count[lang]} data-one={blog.countOne[lang]} data-none={blog.none[lang]}>
+    <header>
+      <h1>{blog.title[lang]}</h1>
+      <p class="lead">{blog.lead[lang]}</p>
+    </header>
+    <div class="tools" role="search">
+      <input type="search" name={query} placeholder={blog.search[lang]} aria-label={blog.search[lang]} autocomplete="off" enterkeyhint="search" maxlength="60" />
+      <div role="group" aria-label={blog.filters[lang]}>
+        <button type="button" data-c="" data-slug="" aria-pressed="true">{blog.everything[lang]} <span>{posts.length}</span></button>
+        {CATEGORIES.map((c) => (
+          <button type="button" data-c={c} data-slug={slug(blog.categories[c][lang])} aria-pressed="false">
+            {blog.categories[c][lang]} <span>{posts.filter((post) => post.category === c).length}</span>
+          </button>
+        ))}
+      </div>
+      <p class="state" role="status">{blog.count[lang].replace('{n}', String(posts.length))}</p>
+      <button type="button" class="btn all" hidden>{blog.showAll[lang]}</button>
+    </div>
+    {months(lang).map(({ id, year, name, posts: list }) => (
+      <section class="month" aria-labelledby={`m${id}`}>
+        <h2 id={`m${id}`}>{capital(name)} <span>{year}</span></h2>
+        <ol>{list.map((post) => <Row post={post} lang={lang} />)}</ol>
+      </section>
+    ))}
+  </div>
+</Base>
+<script>
+  import { fold } from '@/components/blog/fold';
+
+  const page = document.querySelector<HTMLElement>('#blog')!;
+  const input = page.querySelector('input')!;
+  const tabs = [...page.querySelectorAll<HTMLButtonElement>('[data-slug]')];
+  const state = page.querySelector('.state')!;
+  const all = page.querySelector<HTMLButtonElement>('.all')!;
+  const { part = '', query = '', count = '', one = '', none = '' } = page.dataset;
+
+  const groups = [...page.querySelectorAll<HTMLElement>('.month')].map((el) => {
+    const month = el.querySelector('h2')!.textContent;
+    return {
+      el,
+      rows: [...el.querySelectorAll<HTMLElement>('li')].map((row) => ({
+        el: row,
+        category: row.dataset.c,
+        text: ` ${fold(`${row.textContent} ${month}`).replace(/[^\p{L}\p{N}]+/gu, ' ')} ${row.dataset.w} `,
+      })),
+    };
+  });
+
+  let category = '';
+  function show() {
+    const wanted = fold(input.value).match(/[\p{L}\p{N}]+/gu) ?? [];
+    let found = 0;
+    for (const group of groups) {
+      let open = 0;
+      for (const row of group.rows) {
+        // One or two letters, like AI, must be a whole word
+        const fits = (!category || row.category === category) && wanted.every((word) => row.text.includes(word.length < 3 ? ` ${word} ` : word));
+        row.el.hidden = !fits;
+        if (fits) open++;
+      }
+      group.el.hidden = !open;
+      found += open;
+    }
+    for (const tab of tabs) tab.setAttribute('aria-pressed', String(tab.dataset.c === category));
+    state.textContent = found === 1 ? one : found ? count.replace('{n}', String(found)) : none.replace('{q}', () => input.value.trim());
+    all.hidden = found > 0;
+  }
+
+  /** The address keeps the filter, so Back and shared links work */
+  function address() {
+    const url = new URL(location.href);
+    const slug = tabs.find((tab) => tab.dataset.c === category)?.dataset.slug;
+    if (slug) url.searchParams.set(part, slug);
+    else url.searchParams.delete(part);
+    if (input.value.trim()) url.searchParams.set(query, input.value.trim());
+    else url.searchParams.delete(query);
+    return url;
+  }
+  function read() {
+    const params = new URLSearchParams(location.search);
+    category = tabs.find((tab) => tab.dataset.slug === params.get(part))?.dataset.c ?? '';
+    input.value = params.get(query) ?? '';
+    show();
+  }
+
+  let timer = 0;
+  let typing = false; // one entry in the history for a whole word, not for every letter
+  function save() {
+    clearTimeout(timer);
+    const url = address();
+    if (url.href === location.href) return;
+    if (typing) history.replaceState(null, '', url);
+    else history.pushState(null, '', url);
+    typing = true;
+  }
+  input.addEventListener('input', () => {
+    show();
+    clearTimeout(timer);
+    timer = window.setTimeout(save, 350);
+  });
+  input.addEventListener('blur', () => {
+    save();
+    typing = false;
+  });
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') return input.blur(); // closes the keyboard of a phone
+    if (event.key !== 'Escape' || !input.value) return;
+    event.preventDefault();
+    input.value = '';
+    show();
+    save();
+  });
+  function choose(next: string) {
+    typing = false;
+    category = next;
+    show();
+    save();
+    typing = false;
+  }
+  for (const tab of tabs) tab.addEventListener('click', () => choose(tab.dataset.c ?? ''));
+  all.addEventListener('click', () => {
+    input.value = '';
+    choose('');
+    input.focus();
+  });
+  addEventListener('popstate', () => {
+    clearTimeout(timer);
+    typing = false;
+    read();
+  });
+  if (location.search || input.value) read();
+</script>
+<style>
+  .page{padding-block:clamp(36px,5vw,88px) var(--air)}
+  header{display:grid;gap:16px}
+  .lead{color:var(--soft)}
+  .tools{margin-block:clamp(28px,4vw,64px) clamp(36px,5vw,80px)}
+  input{width:100%;height:68px;padding:0;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;font-size:clamp(24px,3vw,44px);font-weight:600;letter-spacing:-.025em;appearance:none}
+  input::placeholder{color:var(--soft);opacity:1}
+  input:focus{outline:3px solid transparent;border-color:var(--seal);box-shadow:0 2px 0 var(--seal)}
+  [role=group]{display:flex;flex-wrap:wrap;gap:2px 22px;margin-top:14px}
+  [role=group] button{min-height:44px;font-weight:600;text-decoration:underline transparent 3px;text-underline-offset:.42em}
+  [role=group] span{color:var(--soft);font-weight:400;font-size:var(--small);font-variant-numeric:tabular-nums}
+  [aria-pressed=true]{color:var(--seal);text-decoration-color:currentColor!important}
+  .state{margin-top:10px;color:var(--soft);overflow-wrap:anywhere}
+  .all{margin-top:18px}
+  [hidden]{display:none!important}
+  .month{content-visibility:auto;contain-intrinsic-size:auto 900px}
+  .month+.month{margin-top:clamp(44px,5vw,88px)}
+  h2{font-size:32px;padding-bottom:16px}
+  h2 span{color:var(--soft);font-weight:400}
+  @media(hover:hover){[role=group] button:hover{color:var(--seal)}}
+  @media(min-width:1000px){
+    .month{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:var(--gap)}
+    h2{position:sticky;top:calc(var(--bar) + 24px);align-self:start;padding:20px 0 0;font-size:clamp(34px,3.2vw,52px)}
+    h2 span{display:block}
+  }
+</style>

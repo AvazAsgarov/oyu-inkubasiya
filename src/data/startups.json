@@ -1,0 +1,320 @@
+[
+  {
+    "id": "seasentry",
+    "name": "SeaSentry",
+    "logo": {
+      "src": "startups/seasentry-logo.webp",
+      "width": 240,
+      "height": 240
+    },
+    "logoContainsName": false,
+    "tagline": {
+      "az": "Dənizdə neft sızmasının aşkarlanması",
+      "en": "Oil spill detection at sea"
+    },
+    "text": {
+      "az": "Peyk görüntüləri və süni intellektlə dənizdə neft sızmasını aşkarlayır, təmizlənməsini planlaşdırmağa kömək edir.",
+      "en": "Detects oil spills at sea with satellite images and AI, and helps plan the clean-up."
+    },
+    "highlight": {
+      "az": "NETTY 2026-da ilin süni intellekt həlli",
+      "en": "AI Solution of the Year at NETTY 2026"
+    },
+    "links": [
+      {
+        "label": {
+          "az": "seasentry.space",
+          "en": "seasentry.space"
+        },
+        "href": "https://seasentry.space",
+        "external": true
+      }
+    ],
+    "contacts": [
+      {
+        "label": {
+          "az": "E-poçt",
+          "en": "Email"
+        },
+        "href": "mailto:info@seasentry.space"
+      },
+      {
+        "label": {
+          "az": "Instagram",
+          "en": "Instagram"
+        },
+        "href": "https://www.instagram.com/seasentry.space",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "LinkedIn",
+          "en": "LinkedIn"
+        },
+        "href": "https://www.linkedin.com/company/seasentry.space",
+        "external": true
+      }
+    ],
+    "screenshot": {
+      "src": "startups/seasentry.webp",
+      "width": 1276,
+      "height": 623,
+      "alt": {
+        "az": "SeaSentry paneli: Xəzərin peyk xəritəsi və mümkün sızmalar",
+        "en": "SeaSentry dashboard: satellite map of the Caspian Sea with possible spills"
+      },
+      "focus": "52% 50%"
+    },
+    "theme": "c-ss",
+    "post": {
+      "code": "DhPZRqJIv9n",
+      "label": {
+        "az": "Mükafat haqqında",
+        "en": "About the award"
+      }
+    },
+    "line": {
+      "az": "Peyk görüntüləri və süni intellektlə dənizdə neft sızmasını aşkarlayır, təmizlənməsini planlaşdırmağa kömək edir.",
+      "en": "Detects oil spills at sea with satellite images and AI, and helps plan the clean-up."
+    },
+    "frame": {
+      "background": "#001e4f",
+      "text": "#ffffff"
+    }
+  },
+  {
+    "id": "luhive",
+    "name": "Luhive",
+    "logo": {
+      "src": "startups/luhive-logo.webp",
+      "width": 900,
+      "height": 184
+    },
+    "logoContainsName": true,
+    "tagline": {
+      "az": "Tədbir keçirən icmalar üçün platforma",
+      "en": "Platform for communities that run events"
+    },
+    "text": {
+      "az": "Tədbir keçirən icmalar üçün platforma. Tədbir səhifəsi, bilet, girişdə qeydiyyat və üzvlərlə ünsiyyət bir yerdədir.",
+      "en": "A platform for communities that run events. Event pages, tickets, check-in and contact with members are all in one place."
+    },
+    "highlight": {
+      "az": "Mərkəzin tədbirlərinə qeydiyyat da buradadır",
+      "en": "Registration for the center’s events is here too"
+    },
+    "links": [
+      {
+        "label": {
+          "az": "luhive.com",
+          "en": "luhive.com"
+        },
+        "href": "https://luhive.com",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "Mərkəzin səhifəsi",
+          "en": "The center’s page"
+        },
+        "href": "https://oyu.luhive.com",
+        "external": true
+      }
+    ],
+    "contacts": [
+      {
+        "label": {
+          "az": "E-poçt",
+          "en": "Email"
+        },
+        "href": "mailto:hi@luhive.com"
+      },
+      {
+        "label": {
+          "az": "Instagram",
+          "en": "Instagram"
+        },
+        "href": "https://www.instagram.com/luhivecom",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "LinkedIn",
+          "en": "LinkedIn"
+        },
+        "href": "https://www.linkedin.com/company/luhive",
+        "external": true
+      }
+    ],
+    "screenshot": {
+      "src": "startups/luhive.webp",
+      "width": 1374,
+      "height": 858,
+      "alt": {
+        "az": "luhive.com saytının əsas səhifəsi",
+        "en": "Home page of luhive.com"
+      },
+      "focus": "50% 0"
+    },
+    "theme": "c-lu",
+    "line": {
+      "az": "Tədbir keçirən icmalar üçün platforma: tədbir səhifəsi, bilet və girişdə qeydiyyat bir yerdədir.",
+      "en": "A platform for communities that run events: event pages, tickets and check-in in one place."
+    },
+    "frame": {
+      "background": "#f5f4f0",
+      "text": "#1c1b19"
+    },
+    "post": {
+      "code": "DfjBk4vEYXS",
+      "label": {
+        "az": "Mərkəz Luhive-da",
+        "en": "The center on Luhive"
+      }
+    }
+  },
+  {
+    "id": "openly",
+    "name": "Openly",
+    "logo": {
+      "src": "startups/openly-logo.webp",
+      "width": 416,
+      "height": 136
+    },
+    "logoContainsName": true,
+    "tagline": {
+      "az": "Könüllülük və mübadilə proqramları",
+      "en": "Volunteering and exchange programs"
+    },
+    "text": {
+      "az": "Gənclər üçün könüllülük, mübadilə və təlim proqramlarını bir siyahıda toplayır, son müraciət tarixlərini xatırladır.",
+      "en": "Collects volunteering, exchange and training programs for young people in one list and reminds them of deadlines."
+    },
+    "highlight": {
+      "az": "Pulsuzdur",
+      "en": "Free to use"
+    },
+    "links": [
+      {
+        "label": {
+          "az": "openlyapply.com",
+          "en": "openlyapply.com"
+        },
+        "href": "https://openlyapply.com",
+        "external": true
+      }
+    ],
+    "contacts": [
+      {
+        "label": {
+          "az": "E-poçt",
+          "en": "Email"
+        },
+        "href": "mailto:info@openlyapply.com"
+      },
+      {
+        "label": {
+          "az": "Instagram",
+          "en": "Instagram"
+        },
+        "href": "https://www.instagram.com/openlyapply",
+        "external": true
+      }
+    ],
+    "screenshot": {
+      "src": "startups/openly.webp",
+      "width": 1374,
+      "height": 858,
+      "alt": {
+        "az": "openlyapply.com saytının əsas səhifəsi",
+        "en": "Home page of openlyapply.com"
+      },
+      "focus": "50% 0"
+    },
+    "theme": "c-op",
+    "line": {
+      "az": "Gənclər üçün könüllülük, mübadilə və təlim proqramlarını bir siyahıda toplayır, son müraciət tarixlərini xatırladır.",
+      "en": "Collects volunteering, exchange and training programs for young people in one list and reminds them of deadlines."
+    },
+    "frame": {
+      "background": "#003b95",
+      "text": "#ffffff"
+    }
+  },
+  {
+    "id": "canyouhack",
+    "name": "CanYouHack",
+    "logo": {
+      "src": "startups/canyouhack-logo.webp",
+      "width": 398,
+      "height": 120
+    },
+    "logoContainsName": false,
+    "tagline": {
+      "az": "Kibertəhlükəsizlik üzrə praktiki təlim",
+      "en": "Hands-on cybersecurity training"
+    },
+    "text": {
+      "az": "Kibertəhlükəsizliyi praktikada öyrədən CTF platforması. Tapşırıqlar təcrid olunmuş mühitdə həll edilir, canlı yarışlar keçirilir.",
+      "en": "A CTF platform that teaches cybersecurity through practice. Challenges run in isolated environments, and live competitions are held."
+    },
+    "highlight": {
+      "az": "NovruzCTF 2026 yarışı bu platformada keçirilib",
+      "en": "NovruzCTF 2026 was held on this platform"
+    },
+    "links": [
+      {
+        "label": {
+          "az": "canyouhack.org",
+          "en": "canyouhack.org"
+        },
+        "href": "https://canyouhack.org",
+        "external": true
+      }
+    ],
+    "contacts": [
+      {
+        "label": {
+          "az": "E-poçt",
+          "en": "Email"
+        },
+        "href": "mailto:info@canyouhack.org"
+      },
+      {
+        "label": {
+          "az": "Telegram",
+          "en": "Telegram"
+        },
+        "href": "https://t.me/canyouhackorg",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "LinkedIn",
+          "en": "LinkedIn"
+        },
+        "href": "https://www.linkedin.com/in/abdullaxows/",
+        "external": true
+      }
+    ],
+    "screenshot": {
+      "src": "startups/canyouhack.webp",
+      "width": 1296,
+      "height": 748,
+      "alt": {
+        "az": "CanYouHack platformasının əsas səhifəsi",
+        "en": "Home page of the CanYouHack platform"
+      },
+      "focus": "0 50%"
+    },
+    "theme": "c-cy",
+    "line": {
+      "az": "Kibertəhlükəsizliyi praktikada öyrədən CTF platforması.",
+      "en": "A CTF platform that teaches cybersecurity through practice."
+    },
+    "frame": {
+      "background": "#0a0f16",
+      "text": "#ffffff"
+    }
+  }
+]

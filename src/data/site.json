@@ -1,0 +1,766 @@
+{
+  "brand": {
+    "name": {
+      "az": "OYU Startap və İnkubasiya Mərkəzi",
+      "en": "OYU Startup and Incubation Center"
+    },
+    "headerLogo": {
+      "src": "site/logo.webp",
+      "width": 192,
+      "height": 192,
+      "declaredSize": [
+        46,
+        46
+      ],
+      "lines": [
+        {
+          "az": "OYU Startap və",
+          "en": "OYU Startup and"
+        },
+        {
+          "az": "İnkubasiya Mərkəzi",
+          "en": "Incubation Center"
+        }
+      ]
+    }
+  },
+  "seo": {
+    "title": {
+      "az": "OYU Startap və İnkubasiya Mərkəzi",
+      "en": "OYU Startup and Incubation Center"
+    },
+    "meta": {
+      "viewport": "width=device-width,initial-scale=1",
+      "description": {
+        "az": "Odlar Yurdu Universitetinin Startap və İnkubasiya Mərkəzi: proqramlar, hakatonlar, təlimlər və tələbələrimizin uğurları.",
+        "en": "The Startup and Incubation Center of Odlar Yurdu University in Baku: programs, hackathons, training and what our students have achieved."
+      },
+      "og:title": {
+        "az": "OYU Startap və İnkubasiya Mərkəzi",
+        "en": "OYU Startup and Incubation Center"
+      },
+      "og:description": {
+        "az": "Tələbə ideyaları üçün startap mərkəzi. Proqramlar, startaplar və tələbələrimizin uğurları.",
+        "en": "A startup center for student ideas. Programs, startups and what our students have achieved."
+      },
+      "og:type": "website",
+      "og:image": "https://oyu-inkubasiya.vercel.app/img/og.jpg",
+      "twitter:card": "summary_large_image",
+      "theme-color": "#ffffff"
+    },
+    "links": [
+      {
+        "rel": "canonical",
+        "href": {
+          "az": "https://oyu-inkubasiya.vercel.app/",
+          "en": "https://oyu-inkubasiya.vercel.app/en"
+        }
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "az",
+        "href": "https://oyu-inkubasiya.vercel.app/"
+      },
+      {
+        "rel": "alternate",
+        "hreflang": "en",
+        "href": "https://oyu-inkubasiya.vercel.app/en"
+      },
+      {
+        "rel": "icon",
+        "href": "/icon.png"
+      }
+    ]
+  },
+  "navigation": {
+    "ariaLabel": {
+      "az": "Əsas menyu",
+      "en": "Main menu"
+    },
+    "menu": {
+      "az": "Menyu",
+      "en": "Menu"
+    },
+    "close": {
+      "az": "Bağlayın",
+      "en": "Close"
+    },
+    "sections": [
+      {
+        "label": {
+          "az": "Nəticələr",
+          "en": "Results"
+        },
+        "id": "neticeler"
+      },
+      {
+        "label": {
+          "az": "Proqramlar",
+          "en": "Programs"
+        },
+        "id": "proqramlar"
+      },
+      {
+        "label": {
+          "az": "Startaplar",
+          "en": "Startups"
+        },
+        "id": "startaplar"
+      },
+      {
+        "label": {
+          "az": "Tələbələr",
+          "en": "Students"
+        },
+        "id": "telebeler"
+      },
+      {
+        "label": {
+          "az": "Tərəfdaşlar",
+          "en": "Partners"
+        },
+        "id": "terefdaslar"
+      }
+    ],
+    "blog": {
+      "az": "Bloq",
+      "en": "Blog"
+    },
+    "action": {
+      "az": "İdeyam var",
+      "en": "I have an idea"
+    },
+    "language": {
+      "az": "English version",
+      "en": "Azərbaycan dilində"
+    }
+  },
+  "hero": {
+    "heading": {
+      "az": "Tələbə ideyaları üçün startap mərkəzi",
+      "en": "A startup center for student ideas"
+    },
+    "text": {
+      "az": "Odlar Yurdu Universitetində hakatonlar, bootcamplar və təlimlər keçiririk. Komanda qurmağınıza və ideyanızı prototipə çevirməyinizə kömək edirik.",
+      "en": "We run hackathons, bootcamps and training at Odlar Yurdu University, and help you build a team and turn your idea into a prototype."
+    },
+    "proof": {
+      "az": "Tələbələrimizin son birinciliyi",
+      "en": "Our students’ latest first place"
+    },
+    "photo": {
+      "src": "site/cheque.webp",
+      "alt": {
+        "az": "ZeroTrace komandası 3000 AZN-lik çeklə səhnədə",
+        "en": "Team ZeroTrace on stage with a cheque for 3,000 AZN"
+      },
+      "caption": {
+        "az": "CyberAI Hackathon-un qalibi ZeroTrace, noyabr 2026",
+        "en": "ZeroTrace, winners of the CyberAI Hackathon, November 2026"
+      }
+    }
+  },
+  "about": {
+    "heading": {
+      "az": "Mərkəzdə kimlə tanış olacaqsınız",
+      "en": "Who you will meet at the center"
+    },
+    "text": {
+      "az": "Mərkəz ideyası olan tələbəni mentor, komanda və tərəfdaşla bir araya gətirir. Hakaton və bootcamp təşkil edir, erkən mərhələdə olan layihələrə məsləhət veririk.",
+      "en": "The center brings students with ideas together with mentors, teammates and partners. We organize hackathons and bootcamps and advise early-stage projects."
+    },
+    "image": {
+      "src": "site/biz-qrup.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": {
+        "az": "Mərkəzdə, loqonun qarşısında tələbələrin birgə şəkli",
+        "en": "Group photo of students at the center, in front of its logo"
+      },
+      "objectPosition": "50% 62%"
+    }
+  },
+  "people": [
+    {
+      "role": {
+        "az": "Mərkəzin rəhbəri",
+        "en": "Head of the center"
+      },
+      "name": "Rəvanə Göyüşlü",
+      "link": {
+        "post": "Dfhv3TORzgA",
+        "label": {
+          "az": "Podkastına baxın",
+          "en": "Watch the podcast"
+        }
+      }
+    },
+    {
+      "role": {
+        "az": "Menecer",
+        "en": "Manager"
+      },
+      "name": "Şıxı İbrahimov",
+      "link": {
+        "student": "sixi",
+        "label": {
+          "az": "Profilinə baxın",
+          "en": "See profile"
+        }
+      }
+    }
+  ],
+  "opened": {
+    "label": {
+      "az": "Mərkəzin açılışı",
+      "en": "Opened"
+    },
+    "date": {
+      "az": "iyul 2026",
+      "en": "July 2026",
+      "iso": "2026-07"
+    }
+  },
+  "sections": {
+    "proqramlar": {
+      "heading": {
+        "az": "Proqramlar",
+        "en": "Programs"
+      }
+    },
+    "qeydiyyat": {
+      "heading": {
+        "az": "Necə qoşulmaq olar",
+        "en": "How to join"
+      }
+    },
+    "startaplar": {
+      "heading": {
+        "az": "Startaplarımız",
+        "en": "Our startups"
+      },
+      "intro": {
+        "az": "Mərkəzin ətrafında böyüyən komandalar və qurduqları məhsullar.",
+        "en": "Teams growing around the center, and the products they have built."
+      }
+    },
+    "oyunlar": {
+      "heading": {
+        "az": "Oyun studiyaları",
+        "en": "Game studios"
+      },
+      "intro": {
+        "az": "Mərkəzin GameDev Bootcamp proqramında iştirak etmiş iki studiya, onların nəticələri və layihələri.",
+        "en": "Two studios that took part in the center’s GameDev Bootcamp, with their results and projects."
+      }
+    },
+    "nailiyyetler": {
+      "heading": {
+        "az": "Nailiyyətlər",
+        "en": "Achievements"
+      },
+      "intro": {
+        "az": "Tələbələrimizin hakaton, ideyaton və müsabiqələrdə qazandığı nəticələr.",
+        "en": "Results our students earned in hackathons, ideathons and contests."
+      }
+    },
+    "telebeler": {
+      "heading": {
+        "az": "Uğurlu tələbələrimiz",
+        "en": "Our successful students"
+      }
+    },
+    "yol": {
+      "heading": {
+        "az": "Keçdiyimiz yol",
+        "en": "Our milestones"
+      }
+    },
+    "terefdaslar": {
+      "heading": {
+        "az": "Tərəfdaşlarımız",
+        "en": "Our partners"
+      }
+    }
+  },
+  "homeOrder": [
+    "hero",
+    "biz",
+    "proqramlar",
+    "qeydiyyat",
+    "startaplar",
+    "oyunlar",
+    "nailiyyetler",
+    "telebeler",
+    "yol",
+    "terefdaslar",
+    "bloq"
+  ],
+  "programs": {
+    "tabsLabel": {
+      "az": "Proqramlar",
+      "en": "Programs"
+    }
+  },
+  "studentsUi": {
+    "previous": {
+      "az": "Əvvəlki tələbə",
+      "en": "Previous student"
+    },
+    "next": {
+      "az": "Növbəti tələbə",
+      "en": "Next student"
+    },
+    "pause": {
+      "az": "Kartların hərəkətini dayandırın",
+      "en": "Pause the cards"
+    },
+    "play": {
+      "az": "Kartları hərəkətə gətirin",
+      "en": "Move the cards"
+    },
+    "details": {
+      "az": "Daha ətraflı",
+      "en": "More details"
+    },
+    "allLink": {
+      "label": {
+        "az": "Bütün tələbələri görün",
+        "en": "See all students"
+      },
+      "href": {
+        "az": "/telebeler",
+        "en": "/en/students"
+      }
+    },
+    "cta": {
+      "text": {
+        "az": "Bu siyahıda sizin də adınız ola bilər.",
+        "en": "Your name could be on this list too."
+      },
+      "action": {
+        "label": {
+          "az": "Qeydiyyatdan keçin",
+          "en": "Register"
+        },
+        "href": "https://oyu.luhive.com",
+        "external": true
+      }
+    }
+  },
+  "contacts": {
+    "heading": {
+      "az": "Əlaqə",
+      "en": "Contact"
+    },
+    "address": [
+      {
+        "az": "Koroğlu Rəhimov küçəsi 13",
+        "en": "13 Koroğlu Rəhimov Street"
+      },
+      {
+        "az": "Bakı, AZ1072",
+        "en": "Baku AZ1072, Azerbaijan"
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "az": "Xəritədə baxın",
+          "en": "View on the map"
+        },
+        "href": "https://www.google.com/maps/search/?api=1&query=Odlar+Yurdu+Universiteti+Bak%C4%B1",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "Instagram",
+          "en": "Instagram"
+        },
+        "href": "https://www.instagram.com/oyu.incubation/",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "Luhive-da tədbirlər",
+          "en": "Events on Luhive"
+        },
+        "href": "https://oyu.luhive.com",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "oyu.edu.az",
+          "en": "oyu.edu.az"
+        },
+        "href": "https://oyu.edu.az",
+        "external": true
+      }
+    ],
+    "instagramMessage": {
+      "label": {
+        "az": "Instagram-da yazın",
+        "en": "Message us on Instagram"
+      },
+      "href": "https://ig.me/m/oyu.incubation",
+      "external": true
+    }
+  },
+  "footer": {
+    "name": {
+      "az": "Startap və İnkubasiya Mərkəzi",
+      "en": "Startup and Incubation Center"
+    },
+    "copyright": {
+      "az": "© 2026 Odlar Yurdu Universiteti",
+      "en": "© 2026 Odlar Yurdu University"
+    },
+    "sectionsHeading": {
+      "az": "Bölmələr",
+      "en": "Sections"
+    },
+    "code": {
+      "label": {
+        "az": "Saytın kodu GitHub-da",
+        "en": "This site’s code on GitHub"
+      },
+      "href": "https://github.com/AvazAsgarov/oyu-inkubasiya"
+    }
+  },
+  "pages": {
+    "students": {
+      "seo": {
+        "title": {
+          "az": "Uğurlu tələbələrimiz | OYU Startap və İnkubasiya Mərkəzi",
+          "en": "Our successful students | OYU Startup and Incubation Center"
+        },
+        "meta": {
+          "viewport": "width=device-width,initial-scale=1",
+          "description": {
+            "az": "Layihə və müsabiqələrdə uğur qazanmış tələbələrimiz.",
+            "en": "Students who have succeeded in projects and competitions."
+          },
+          "og:title": {
+            "az": "Uğurlu tələbələrimiz",
+            "en": "Our successful students"
+          },
+          "og:description": {
+            "az": "Layihə və müsabiqələrdə uğur qazanmış tələbələrimiz.",
+            "en": "Students who have succeeded in projects and competitions."
+          },
+          "og:type": "website",
+          "og:image": "https://oyu-inkubasiya.vercel.app/img/og.jpg",
+          "twitter:card": "summary_large_image",
+          "theme-color": "#ffffff"
+        },
+        "links": [
+          {
+            "rel": "canonical",
+            "href": {
+              "az": "https://oyu-inkubasiya.vercel.app/telebeler",
+              "en": "https://oyu-inkubasiya.vercel.app/en/students"
+            }
+          },
+          {
+            "rel": "alternate",
+            "hreflang": "az",
+            "href": "https://oyu-inkubasiya.vercel.app/telebeler"
+          },
+          {
+            "rel": "alternate",
+            "hreflang": "en",
+            "href": "https://oyu-inkubasiya.vercel.app/en/students"
+          },
+          {
+            "rel": "icon",
+            "href": "/icon.png"
+          }
+        ]
+      },
+      "back": {
+        "label": {
+          "az": "Ana səhifə",
+          "en": "Home page"
+        },
+        "href": {
+          "az": "/#telebeler",
+          "en": "/en#telebeler"
+        }
+      },
+      "heading": {
+        "az": "Uğurlu tələbələrimiz",
+        "en": "Our successful students"
+      },
+      "intro": {
+        "az": "Nə qurduqları, harada yarışdıqları və nə qazandıqları.",
+        "en": "What they build, where they have competed and what they have won."
+      }
+    },
+    "results": {
+      "seo": {
+        "title": {
+          "az": "Tələbələrimizin nailiyyətləri | OYU Startap və İnkubasiya Mərkəzi",
+          "en": "Our students’ achievements | OYU Startup and Incubation Center"
+        },
+        "meta": {
+          "viewport": "width=device-width,initial-scale=1",
+          "description": {
+            "az": "Hakaton, ideyaton və müsabiqələrdə qazanılan bütün nəticələr.",
+            "en": "All results from hackathons, ideathons and competitions."
+          },
+          "og:title": {
+            "az": "Tələbələrimizin nailiyyətləri",
+            "en": "Our students’ achievements"
+          },
+          "og:description": {
+            "az": "Hakaton, ideyaton və müsabiqələrdə qazanılan bütün nəticələr.",
+            "en": "All results from hackathons, ideathons and competitions."
+          },
+          "og:type": "website",
+          "og:image": "https://oyu-inkubasiya.vercel.app/img/og.jpg",
+          "twitter:card": "summary_large_image",
+          "theme-color": "#ffffff"
+        },
+        "links": [
+          {
+            "rel": "canonical",
+            "href": {
+              "az": "https://oyu-inkubasiya.vercel.app/nailiyyetler",
+              "en": "https://oyu-inkubasiya.vercel.app/en/results"
+            }
+          },
+          {
+            "rel": "alternate",
+            "hreflang": "az",
+            "href": "https://oyu-inkubasiya.vercel.app/nailiyyetler"
+          },
+          {
+            "rel": "alternate",
+            "hreflang": "en",
+            "href": "https://oyu-inkubasiya.vercel.app/en/results"
+          },
+          {
+            "rel": "icon",
+            "href": "/icon.png"
+          }
+        ]
+      },
+      "back": {
+        "label": {
+          "az": "Ana səhifə",
+          "en": "Home page"
+        },
+        "href": {
+          "az": "/#nailiyyetler",
+          "en": "/en#nailiyyetler"
+        }
+      },
+      "heading": {
+        "az": "Tələbələrimizin nailiyyətləri",
+        "en": "Our students’ achievements"
+      }
+    },
+    "startups": {
+      "seo": {
+        "title": {
+          "az": "Startaplarımız | OYU Startap və İnkubasiya Mərkəzi",
+          "en": "Our startups | OYU Startup and Incubation Center"
+        },
+        "meta": {
+          "viewport": "width=device-width,initial-scale=1",
+          "description": {
+            "az": "Mərkəzin ətrafında böyüyən komandalar, qurduqları məhsullar və əlaqə məlumatları.",
+            "en": "Teams growing around the center, their products and contact details."
+          },
+          "og:title": {
+            "az": "Startaplarımız",
+            "en": "Our startups"
+          },
+          "og:description": {
+            "az": "Mərkəzin ətrafında böyüyən komandalar, qurduqları məhsullar və əlaqə məlumatları.",
+            "en": "Teams growing around the center, their products and contact details."
+          },
+          "og:type": "website",
+          "og:image": "https://oyu-inkubasiya.vercel.app/img/og.jpg",
+          "twitter:card": "summary_large_image",
+          "theme-color": "#ffffff"
+        },
+        "links": [
+          {
+            "rel": "canonical",
+            "href": {
+              "az": "https://oyu-inkubasiya.vercel.app/startaplar",
+              "en": "https://oyu-inkubasiya.vercel.app/en/startups"
+            }
+          },
+          {
+            "rel": "alternate",
+            "hreflang": "az",
+            "href": "https://oyu-inkubasiya.vercel.app/startaplar"
+          },
+          {
+            "rel": "alternate",
+            "hreflang": "en",
+            "href": "https://oyu-inkubasiya.vercel.app/en/startups"
+          },
+          {
+            "rel": "icon",
+            "href": "/icon.png"
+          }
+        ]
+      },
+      "back": {
+        "label": {
+          "az": "Ana səhifə",
+          "en": "Home page"
+        },
+        "href": {
+          "az": "/#startaplar",
+          "en": "/en#startaplar"
+        }
+      },
+      "heading": {
+        "az": "Startaplarımız",
+        "en": "Our startups"
+      },
+      "intro": {
+        "az": "Mərkəzin ətrafında böyüyən komandalar, qurduqları məhsullar və əlaqə məlumatları.",
+        "en": "Teams growing around the center, their products and contact details."
+      },
+      "end": {
+        "az": "Növbəti startap sizin ola bilər.",
+        "en": "The next startup could be yours."
+      }
+    }
+  },
+  "idea": {
+    "label": {
+      "az": "İdeyanızı bir cümlə ilə yazın",
+      "en": "Write your idea in one sentence"
+    },
+    "placeholder": {
+      "az": "Sizin ideyanız",
+      "en": "Your idea"
+    },
+    "submit": {
+      "az": "İşığı yandırın",
+      "en": "Turn on the light"
+    },
+    "privacy": {
+      "az": "Sayt ideyanızı heç yerə göndərmir.",
+      "en": "The site does not send your idea anywhere."
+    },
+    "empty": {
+      "az": "Əvvəlcə ideyanızı yazın. İşıq ondan yanır.",
+      "en": "Write your idea first. That is what powers the light."
+    },
+    "plain": {
+      "az": "Luhive-da qeydiyyatdan keçin",
+      "en": "Register on Luhive"
+    },
+    "done": {
+      "az": "Bu sətir artıq sizindir.",
+      "en": "This row is yours now."
+    },
+    "kept": {
+      "az": "İdeya heç yerə göndərilmədi, yalnız bu vərəqdə qalır. Mərkəzə onu siz çatdırırsınız:",
+      "en": "Your idea has not been sent anywhere. It stays in this browser tab until you take it to the center yourself:"
+    },
+    "message": {
+      "title": {
+        "az": "Mərkəzə yazın",
+        "en": "Message the center"
+      },
+      "text": {
+        "az": "Düymə ideyanızı kopyalayır və Instagram yazışmasını açır. Yapışdırıb göndərin.",
+        "en": "The button copies your idea and opens the Instagram chat. Paste it there and send."
+      },
+      "action": {
+        "az": "Kopyalayın və yazın",
+        "en": "Copy and message"
+      },
+      "href": "https://ig.me/m/oyu.incubation"
+    },
+    "register": {
+      "title": {
+        "az": "Qeydiyyatdan keçin",
+        "en": "Register"
+      },
+      "text": {
+        "az": "Mərkəzin tədbirlərinə qeydiyyat Luhive-da aparılır.",
+        "en": "Registration for the center’s events is on Luhive."
+      },
+      "action": {
+        "az": "Luhive-ı açın",
+        "en": "Open Luhive"
+      },
+      "href": "https://oyu.luhive.com"
+    },
+    "copied": {
+      "az": "İdeyanız kopyalandı.",
+      "en": "Your idea is copied."
+    },
+    "notCopied": {
+      "az": "Kopyalamaq alınmadı. İdeyanı seçib özünüz kopyalayın.",
+      "en": "Copying did not work. Select the idea and copy it yourself."
+    },
+    "edit": {
+      "az": "İdeyanı dəyişin",
+      "en": "Change the idea"
+    }
+  },
+  "finale": {
+    "empty": {
+      "az": "Növbəti sətir sizindir",
+      "en": "The next row is yours"
+    },
+    "filled": {
+      "az": "İşıq hələ yanır",
+      "en": "The light is still on"
+    },
+    "text": {
+      "az": "Bu səhifədəki nəticələr tələbələrimizindir. Növbəti ideya sizin ola bilər.",
+      "en": "The results on this page belong to our students. The next idea could be yours."
+    },
+    "filledText": {
+      "az": "İdeyanız buradadır. İndi onu mərkəzə çatdırın.",
+      "en": "Your idea is here. Now take it to the center."
+    }
+  },
+  "light": {
+    "off": {
+      "az": "İpi çəkin: işığı söndürün",
+      "en": "Pull the cord: switch the light off"
+    },
+    "on": {
+      "az": "İpi çəkin: işığı yandırın",
+      "en": "Pull the cord: switch the light on"
+    },
+    "status": {
+      "az": "İşıq söndü. Lampa indi sizin əlinizdədir.",
+      "en": "The light is off. The lamp is in your hand now."
+    },
+    "back": {
+      "az": "İşığı yandırın (Esc)",
+      "en": "Turn on the light (Esc)"
+    }
+  },
+  "notFound": {
+    "title": {
+      "az": "Səhifə tapılmadı",
+      "en": "Page not found"
+    },
+    "heading": {
+      "az": "Bu səhifədə işıq yanmır",
+      "en": "Nobody left the light on here"
+    },
+    "text": {
+      "az": "Səhifə köçürülüb, silinib və ya ünvan səhv yazılıb. Lampanın ipini çəkə bilərsiniz, amma ana səhifəyə qayıtmaq daha faydalıdır.",
+      "en": "The page has moved, is gone, or the address has a typo. You can pull the cord on the lamp, but going back to the home page is more useful."
+    },
+    "home": {
+      "az": "Ana səhifəyə qayıdın",
+      "en": "Go to the home page"
+    }
+  }
+}

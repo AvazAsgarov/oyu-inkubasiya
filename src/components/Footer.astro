@@ -1,0 +1,58 @@
+---
+import { Image } from 'astro:assets';
+import site from '@/data/site.json';
+import { PAGES, type Lang } from '@/lib/i18n';
+import { image } from '@/lib/images';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const { contacts, footer, navigation } = site;
+const home = PAGES.home[lang];
+const other = lang === 'az' ? 'en' : 'az';
+---
+<footer class="on-deep">
+  <div class="wrap grid">
+    <div class="who">
+      <Image src={image('site/logo.webp')} alt="" width={96} height={96} densities={[1, 2]} loading="lazy" />
+      <p class="name">{footer.name[lang]}</p>
+    </div>
+    <div>
+      <h2>{contacts.heading[lang]}</h2>
+      <address>{contacts.address.map((a) => <span>{a[lang]}</span>)}</address>
+      <ul>{contacts.links.map((l) => <li><a href={l.href} target="_blank" rel="noopener">{l.label[lang]}</a></li>)}</ul>
+    </div>
+    <nav id="bolmeler" aria-labelledby="bolmeler-ad">
+      <h2 id="bolmeler-ad">{footer.sectionsHeading[lang]}</h2>
+      <ul>
+        {navigation.sections.map((s) => <li><a href={`${home}#${s.id}`}>{s.label[lang]}</a></li>)}
+        <li><a href={PAGES.blog[lang]}>{navigation.blog[lang]}</a></li>
+      </ul>
+    </nav>
+    <div class="last">
+      <p>{footer.copyright[lang]}</p>
+      <a href={footer.code.href} target="_blank" rel="noopener">{footer.code.label[lang]}</a>
+      <a href={PAGES.home[other]} lang={other} hreflang={other}>{navigation.language[lang]}</a>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer { padding-block: clamp(48px, 5vw, 88px) 20px }
+  .grid { display: grid; grid-template-columns: 2fr 1.2fr 1fr; gap: 44px var(--gap) }
+  .who img { width: 96px; height: 96px }
+  .name { margin-top: 20px; font-size: clamp(26px, 2.6vw, 42px); font-weight: 700; letter-spacing: -.03em; line-height: 1.05; max-width: 9em }
+  h2 { font-size: 18px; letter-spacing: -.01em; line-height: 1.3; margin-bottom: 8px }
+  address { font-style: normal; color: var(--soft); margin-bottom: 6px }
+  address span { display: block }
+  a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: transparent; transition: text-decoration-color .2s }
+  a:hover { text-decoration-color: currentColor }
+  .last { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0 32px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--soft); font-size: 16px }
+  .last p { margin-right: auto }
+  @media (max-width: 800px) {
+    .grid { grid-template-columns: 1fr 1fr; gap: 36px 20px }
+    .who { grid-column: 1 / -1; display: flex; align-items: center; gap: 18px }
+    .who img { width: 80px; height: 80px }
+    .name { margin: 0 }
+    .last p { width: 100% }
+  }
+  @media (max-width: 340px) { .grid { grid-template-columns: 1fr } }
+</style>

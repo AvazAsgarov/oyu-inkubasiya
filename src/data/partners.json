@@ -1,0 +1,351 @@
+{
+  "heading": {
+    "az": "Tərəfdaşlarımız",
+    "en": "Our partners"
+  },
+  "items": [
+    {
+      "id": "iria",
+      "name": {
+        "az": "İnnovasiya və Rəqəmsal İnkişaf Agentliyi",
+        "en": "Innovation and Digital Development Agency"
+      },
+      "logo": {
+        "src": "partners/iria.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          234,
+          44,
+          412,
+          352
+        ],
+        "scale": 1.3
+      },
+      "post": "DYts09NKeSe",
+      "did": {
+        "az": "GameDev proqramında və FireLand Hackathon-da tərəfdaşımız",
+        "en": "Partner in the GameDev program and the FireLand Hackathon"
+      }
+    },
+    {
+      "id": "digital",
+      "name": {
+        "az": "Digital Azerbaijan",
+        "en": "Digital Azerbaijan"
+      },
+      "logo": {
+        "src": "partners/digital.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          181,
+          111,
+          517,
+          217
+        ]
+      }
+    },
+    {
+      "id": "naic",
+      "name": {
+        "az": "NAIC, National Artificial Intelligence Center",
+        "en": "NAIC, National Artificial Intelligence Center"
+      },
+      "logo": {
+        "src": "partners/naic.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          157,
+          124,
+          565,
+          191
+        ]
+      }
+    },
+    {
+      "id": "akta",
+      "name": {
+        "az": "Azərbaycan Kibertəhlükəsizlik Təşkilatları Assosiasiyası",
+        "en": "Association of Cybersecurity Organizations of Azerbaijan"
+      },
+      "logo": {
+        "src": "partners/akta.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          171,
+          75,
+          538,
+          289
+        ],
+        "scale": 1.3
+      }
+    },
+    {
+      "id": "holberton",
+      "name": {
+        "az": "Holberton School Azerbaijan",
+        "en": "Holberton School Azerbaijan"
+      },
+      "logo": {
+        "src": "partners/holberton.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          139,
+          130,
+          601,
+          180
+        ]
+      },
+      "post": "DgIG4l-DVIJ",
+      "did": {
+        "az": "CyberAI Hackathon-un sponsoru, ilk beş komandaya kurslar hədiyyə edib",
+        "en": "Sponsor of the CyberAI Hackathon, gave courses to the top five teams"
+      }
+    },
+    {
+      "id": "xsolla",
+      "name": {
+        "az": "Xsolla",
+        "en": "Xsolla"
+      },
+      "logo": {
+        "src": "partners/xsolla.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          86,
+          144,
+          706,
+          151
+        ]
+      },
+      "post": "DVdwR8nCGn7",
+      "did": {
+        "az": "Universitetlə memorandum, GameDev proqramında tərəfdaşlıq",
+        "en": "Memorandum with the university, partner in the GameDev program"
+      }
+    },
+    {
+      "id": "binance",
+      "name": {
+        "az": "Binance Academy",
+        "en": "Binance Academy"
+      },
+      "logo": {
+        "src": "partners/binance.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          115,
+          138,
+          649,
+          164
+        ]
+      },
+      "post": "DgsFlJECEsy",
+      "did": {
+        "az": "Mərkəzlə birgə blokçeyn üzrə workshop keçirib",
+        "en": "Held a blockchain workshop with the center"
+      }
+    },
+    {
+      "id": "gdg",
+      "name": {
+        "az": "GDG Baku, Google Developer Groups",
+        "en": "GDG Baku, Google Developer Groups"
+      },
+      "logo": {
+        "src": "partners/gdg.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          51,
+          182,
+          779,
+          76
+        ]
+      },
+      "post": "DQpgH4viJlK",
+      "did": {
+        "az": "Mərkəzlə əməkdaşlıq memorandumu imzalayıb",
+        "en": "Signed a cooperation memorandum with the center"
+      }
+    },
+    {
+      "id": "igda",
+      "name": {
+        "az": "IGDA Azerbaijan",
+        "en": "IGDA Azerbaijan"
+      },
+      "logo": {
+        "src": "partners/igda.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          151,
+          127,
+          578,
+          185
+        ]
+      },
+      "post": "DYts09NKeSe",
+      "did": {
+        "az": "6 həftəlik GameDev proqramında tərəfdaşımız",
+        "en": "Partner in the 6-week GameDev program"
+      }
+    },
+    {
+      "id": "coders",
+      "name": {
+        "az": "Coders Azerbaijan",
+        "en": "Coders Azerbaijan"
+      },
+      "logo": {
+        "src": "partners/coders.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          129,
+          172,
+          622,
+          95
+        ]
+      },
+      "post": "DRcWOcFjGtL",
+      "did": {
+        "az": "FireLand Hackathon-un sponsoru",
+        "en": "Sponsor of the FireLand Hackathon"
+      }
+    },
+    {
+      "id": "asc",
+      "name": {
+        "az": "Azerbaijan Startup Community",
+        "en": "Azerbaijan Startup Community"
+      },
+      "logo": {
+        "src": "partners/asc.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          181,
+          93,
+          517,
+          253
+        ]
+      }
+    },
+    {
+      "id": "megasec",
+      "name": {
+        "az": "MegaSec",
+        "en": "MegaSec"
+      },
+      "logo": {
+        "src": "partners/megasec.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          113,
+          137,
+          653,
+          165
+        ]
+      }
+    },
+    {
+      "id": "rct",
+      "name": {
+        "az": "RCT",
+        "en": "RCT"
+      },
+      "logo": {
+        "src": "partners/rct.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          300,
+          28,
+          280,
+          385
+        ]
+      }
+    },
+    {
+      "id": "bakusec",
+      "name": {
+        "az": "BakuSec",
+        "en": "BakuSec"
+      },
+      "logo": {
+        "src": "partners/bakusec.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          256,
+          36,
+          368,
+          368
+        ]
+      },
+      "post": "DhOGa11gKLN",
+      "did": {
+        "az": "“CyberStart” kibertəhlükəsizlik təlimini keçirib",
+        "en": "Gave the “CyberStart” cybersecurity training"
+      }
+    },
+    {
+      "id": "luhive",
+      "name": {
+        "az": "Luhive",
+        "en": "Luhive"
+      },
+      "logo": {
+        "src": "partners/luhive.webp",
+        "width": 880,
+        "height": 440,
+        "box": [
+          70,
+          147,
+          739,
+          145
+        ]
+      },
+      "post": "DgC0m3eiC7s",
+      "did": {
+        "az": "CyberAI Hackathon-a dəstək göstərib",
+        "en": "Supported the CyberAI Hackathon"
+      }
+    }
+  ],
+  "partnerEmail": "",
+  "others": {
+    "az": "Bizimlə əməkdaşlıq edənlər",
+    "en": "Also working with us"
+  },
+  "invite": {
+    "heading": {
+      "az": "Növbəti tədbiri birgə keçirək",
+      "en": "Let’s hold the next event together"
+    },
+    "text": {
+      "az": "Hakaton, bootcamp və ya təlimə tərəfdaş, sponsor, yaxud təlimçi kimi qoşula bilərsiniz.",
+      "en": "Join us at a hackathon, bootcamp or training as a partner, sponsor or trainer."
+    },
+    "instagram": {
+      "label": {
+        "az": "Instagram-da yazın",
+        "en": "Message us on Instagram"
+      },
+      "href": "https://ig.me/m/oyu.incubation"
+    },
+    "email": {
+      "az": "E-poçt yazın",
+      "en": "Send an email"
+    }
+  }
+}

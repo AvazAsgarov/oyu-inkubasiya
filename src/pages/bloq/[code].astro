@@ -1,0 +1,7 @@
+---
+import { posts, type Post as Data } from '@/lib/posts';
+import Post from '@/views/Post.astro';
+export const getStaticPaths = () => posts.map((post) => ({ params: { code: post.code }, props: { post } }));
+interface Props { post: Data }
+---
+<Post lang="az" post={Astro.props.post} />
