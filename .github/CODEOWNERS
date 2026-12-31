@@ -1,0 +1,4 @@
+# Asked for review on every pull request.
+# When an area in CONTRIBUTING.md gets an owner with write access, add a line for its files below, for example:
+#   /src/data/results.json @github-name
+* @AvazAsgarov

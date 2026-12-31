@@ -1,0 +1,65 @@
+name: Yeni paylaşım və ya tədbir
+description: Bloqa paylaşım, sayta keçmiş və ya gələcək tədbir əlavə etmək üçün
+title: "Yeni paylaşım və ya tədbir: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Bu səhifə hamıya açıqdır. Telefon nömrəsi və şəxsi e-poçt yazmayın.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Nə əlavə edirik?
+      options:
+        - Instagram paylaşımı (bloq üçün)
+        - Keçirilmiş tədbir
+        - Gələcək tədbir
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Qısa başlıq
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Instagram paylaşımı, gələcək tədbir üçün onun saytı və ya qeydiyyat səhifəsi
+      placeholder: https://www.instagram.com/p/...
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Tarix
+      placeholder: 15 yanvar 2027
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Bloqun bölməsi
+      options:
+        - Hakatonlar
+        - Təlimlər
+        - Tələbə uğurları
+        - Xəbərlər
+  - type: textarea
+    id: text
+    attributes:
+      label: Mətn
+      description: Paylaşımın mətni və ya tədbir haqqında bir-iki cümlə. İngiliscəsi varsa, onu da yazın.
+  - type: textarea
+    id: photo
+    attributes:
+      label: Şəkil
+      description: Orijinal ölçüdə faylı bura sürüşdürün
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Təsdiq
+      options:
+        - label: Məlumat təsdiqlənib, şəkildəki adamlar onun saytda göstərilməsinə razıdır
+          required: true

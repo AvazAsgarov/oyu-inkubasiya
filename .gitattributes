@@ -1,0 +1,13 @@
+# Text files use LF everywhere, also on Windows
+* text=auto eol=lf
+
+*.avif binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary

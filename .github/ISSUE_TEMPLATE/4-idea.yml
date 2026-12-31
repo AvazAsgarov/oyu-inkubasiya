@@ -1,0 +1,28 @@
+name: İdeya
+description: Sayt üçün təklif
+title: "İdeya: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Bu forma sayt haqqında təkliflər üçündür. Startap ideyanızı mərkəzə [Instagram-da](https://ig.me/m/oyu.incubation) yazın.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Kimə nə çatmır?
+      description: Məsələn, birinci kurs tələbəsi növbəti tədbirin tarixini tapa bilmir
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Nə təklif edirsiniz?
+      description: Eskiz və ya nümunə varsa, bura sürüşdürün
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Kömək
+      options:
+        - label: Bunu özüm etmək istəyirəm
