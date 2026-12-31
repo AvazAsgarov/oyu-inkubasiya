@@ -1,0 +1,29 @@
+---
+import Base from '@/layouts/Base.astro';
+import Hero from '@/components/home/Hero.astro';
+import Ledger from '@/components/home/Ledger.astro';
+import Journey from '@/components/home/Journey.astro';
+import Programs from '@/components/home/Programs.astro';
+import Products from '@/components/home/Products.astro';
+import People from '@/components/home/People.astro';
+import Next from '@/components/home/Next.astro';
+import Partners from '@/components/home/Partners.astro';
+import News from '@/components/home/News.astro';
+import Finale from '@/components/home/Finale.astro';
+import site from '@/data/site.json';
+import { PAGES, type Lang } from '@/lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<Base lang={lang} title={site.seo.title[lang]} description={site.seo.meta.description[lang]} urls={PAGES.home}>
+  <Hero lang={lang} />
+  <Ledger lang={lang} />
+  <Journey lang={lang} />
+  <Programs lang={lang} />
+  <Products lang={lang} />
+  <People lang={lang} />
+  <Next lang={lang} />
+  <Partners lang={lang} />
+  <News lang={lang} />
+  <Finale lang={lang} />
+</Base>
