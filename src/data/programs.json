@@ -1,0 +1,179 @@
+[
+  {
+    "id": "incubation",
+    "title": {
+      "az": "İnkubasiya",
+      "en": "Incubation"
+    },
+    "tab": {
+      "az": "İnkubasiya",
+      "en": "Incubation"
+    },
+    "question": {
+      "az": "İdeyanız var, amma haradan başlayacağınızı bilmirsiniz?",
+      "en": "Have an idea but not sure where to start?"
+    },
+    "text": {
+      "az": "Mentorla birlikdə problemi və istifadəçini dəqiqləşdirir, komandanı qurur, ilk versiyanı hazırlayırsınız.",
+      "en": "With a mentor, you pin down the problem and the people who have it, build a team and make a first version."
+    },
+    "facts": [],
+    "image": {
+      "src": "programs/inkubasiya.webp",
+      "width": 1020,
+      "height": 680,
+      "alt": {
+        "az": "Mərkəzin rəhbəri tələbələrlə söhbət edir",
+        "en": "The head of the center talking with students"
+      },
+      "objectPosition": "100% 60%"
+    }
+  },
+  {
+    "id": "bootcamps",
+    "title": {
+      "az": "Bootcamplar",
+      "en": "Bootcamps"
+    },
+    "tab": {
+      "az": "Bootcamplar",
+      "en": "Bootcamps"
+    },
+    "question": {
+      "az": "Öz layihəniz üzərində işləmək istəyirsiniz?",
+      "en": "Want to work on a project of your own?"
+    },
+    "text": {
+      "az": "Fireland Startup Bootcamp-da iştirakçılar öz startapları, GameDev Bootcamp-da öz oyunları üzərində işləyib.",
+      "en": "In the Fireland Startup Bootcamp students worked on their own startups, and in the GameDev Bootcamp on their own games."
+    },
+    "facts": [
+      {
+        "value": {
+          "az": "18",
+          "en": "18"
+        },
+        "label": {
+          "az": "təlim, 6 həftə",
+          "en": "sessions in 6 weeks"
+        }
+      },
+      {
+        "value": {
+          "az": "16 000 $",
+          "en": "$16,000"
+        },
+        "label": {
+          "az": "mükafat fondu",
+          "en": "prize fund"
+        }
+      }
+    ],
+    "image": {
+      "src": "programs/bootcamp.webp",
+      "width": 1150,
+      "height": 727,
+      "alt": {
+        "az": "GameDev Bootcamp qalibləri çeklərlə səhnədə",
+        "en": "GameDev Bootcamp winners on stage with their cheques"
+      },
+      "objectPosition": "50% 60%"
+    },
+    "factsOf": {
+      "az": "GameDev Bootcamp, may 2026",
+      "en": "GameDev Bootcamp, May 2026"
+    }
+  },
+  {
+    "id": "hackathon-teams",
+    "title": {
+      "az": "Hakaton komandaları",
+      "en": "Hackathon teams"
+    },
+    "tab": {
+      "az": "Hakaton komandaları",
+      "en": "Hackathon teams"
+    },
+    "question": {
+      "az": "Hakatona getmək istəyirsiniz, amma komandanız yoxdur?",
+      "en": "Want to enter a hackathon but have no team?"
+    },
+    "text": {
+      "az": "Sizi uyğun tələbələrlə tanış edirik, komandaya mentor kömək edir. FireLand, Mini Hackathon, Xsolla Game Jam və CyberAI hakatonlarını özümüz keçirmişik.",
+      "en": "We introduce you to students with matching skills, and a mentor supports the team. FireLand, Mini Hackathon, Xsolla Game Jam and CyberAI were all our own events."
+    },
+    "facts": [
+      {
+        "value": {
+          "az": "80+",
+          "en": "80+"
+        },
+        "label": {
+          "az": "tələbə, FireLand",
+          "en": "students, FireLand"
+        }
+      },
+      {
+        "value": {
+          "az": "6000 AZN",
+          "en": "6,000 AZN"
+        },
+        "label": {
+          "az": "mükafat, CyberAI",
+          "en": "in prizes, CyberAI"
+        }
+      }
+    ],
+    "image": {
+      "src": "site/stage.webp",
+      "width": 1470,
+      "height": 998,
+      "alt": {
+        "az": "CyberAI Hackathon iştirakçıları sertifikatlarla səhnədə",
+        "en": "CyberAI Hackathon participants on stage with their certificates"
+      },
+      "objectPosition": "100% 42%"
+    }
+  },
+  {
+    "id": "training",
+    "title": {
+      "az": "Təlim və seminarlar",
+      "en": "Training and seminars"
+    },
+    "tab": {
+      "az": "Təlim və seminarlar",
+      "en": "Training and seminars"
+    },
+    "question": {
+      "az": "Yeni sahəni öyrənmək istəyirsiniz?",
+      "en": "Want to learn a new field?"
+    },
+    "text": {
+      "az": "Süni intellekt, bulud, kibertəhlükəsizlik, blokçeyn və oyun hazırlama üzrə təlimlər keçiririk. FireTalk görüşlərində isə qurucular keçdikləri yoldan danışır.",
+      "en": "We run training in artificial intelligence, cloud, cybersecurity, blockchain and game development. At FireTalk meetups, founders tell their own stories."
+    },
+    "facts": [
+      {
+        "value": {
+          "az": "30+",
+          "en": "30+"
+        },
+        "label": {
+          "az": "təlim, seminar və görüş",
+          "en": "training sessions, seminars and meetups"
+        }
+      }
+    ],
+    "image": {
+      "src": "programs/telim.webp",
+      "width": 1074,
+      "height": 716,
+      "alt": {
+        "az": "Süni intellektlə məhsul qurmaq üzrə workshop",
+        "en": "Workshop on building a product with AI"
+      },
+      "objectPosition": "50% 30%"
+    }
+  }
+]

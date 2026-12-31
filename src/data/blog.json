@@ -1,0 +1,32 @@
+{
+  "title": { "az": "Bloq", "en": "Blog" },
+  "lead": { "az": "Mərkəzdən xəbərlər və tədbir paylaşımları.", "en": "News and event posts from the center." },
+  "seoTitle": { "az": "Bloq | OYU Startap və İnkubasiya Mərkəzi", "en": "Blog | OYU Startup and Incubation Center" },
+  "newsTitle": { "az": "Son xəbərlər", "en": "Latest news" },
+  "all": { "az": "Bütün paylaşımlar", "en": "All posts" },
+  "filters": { "az": "Bölmələr", "en": "Sections" },
+  "everything": { "az": "Hamısı", "en": "All" },
+  "categories": {
+    "h": { "az": "Hakatonlar", "en": "Hackathons" },
+    "t": { "az": "Təlimlər", "en": "Training" },
+    "u": { "az": "Tələbə uğurları", "en": "Student success" },
+    "x": { "az": "Xəbərlər", "en": "News" }
+  },
+  "search": { "az": "Bloqda axtarış", "en": "Search the blog" },
+  "count": { "az": "{n} paylaşım", "en": "{n} posts" },
+  "countOne": { "az": "1 paylaşım", "en": "1 post" },
+  "none": {
+    "az": "“{q}” üzrə paylaşım tapılmadı. Başqa söz yazın və ya bölməni dəyişin.",
+    "en": "No posts found for “{q}”. Try another word or section."
+  },
+  "showAll": { "az": "Bütün paylaşımları göstərin", "en": "Show all posts" },
+  "older": { "az": "Əvvəlki paylaşım", "en": "Previous post" },
+  "newer": { "az": "Növbəti paylaşım", "en": "Next post" },
+  "neighbours": { "az": "Digər paylaşımlar", "en": "Other posts" },
+  "watchVideo": { "az": "Videoya Instagram-da baxın", "en": "Watch the video on Instagram" },
+  "seePhotos": { "az": "Bütün şəkillərə Instagram-da baxın", "en": "See all photos on Instagram" },
+  "openPost": { "az": "Paylaşımı Instagram-da açın", "en": "Open the post on Instagram" },
+  "noText": { "az": "Bu paylaşımın mətni yoxdur.", "en": "This post has no text." },
+  "original": { "az": "Mətnin orijinalı Azərbaycan dilindədir.", "en": "The original text is in Azerbaijani." },
+  "home": { "az": "Ana səhifə", "en": "Home page" }
+}

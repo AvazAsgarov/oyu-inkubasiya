@@ -1,0 +1,263 @@
+{
+  "heading": {
+    "az": "Keçdiyimiz yol",
+    "en": "Our milestones"
+  },
+  "marker": {
+    "src": "site/logo.webp",
+    "width": 192,
+    "height": 192
+  },
+  "items": [
+    {
+      "type": "event",
+      "date": {
+        "az": "noyabr 2025",
+        "en": "November 2025",
+        "iso": "2025-11"
+      },
+      "title": {
+        "az": "İlk hakatonumuzu keçirdik",
+        "en": "We held our first hackathon"
+      },
+      "text": {
+        "az": "FireLand Hackathon. 20 komanda, 80-dən çox tələbə, iki gün.",
+        "en": "FireLand Hackathon. 20 teams, more than 80 students, two days."
+      },
+      "image": {
+        "src": "milestones/fireland.webp",
+        "width": 886,
+        "height": 744,
+        "alt": {
+          "az": "FireLand Hackathon-da kod yazan iştirakçılar",
+          "en": "Participants coding at the FireLand Hackathon"
+        }
+      },
+      "post": "DRp094Xl8rW",
+      "home": true
+    },
+    {
+      "type": "event",
+      "date": {
+        "az": "may 2026",
+        "en": "May 2026",
+        "iso": "2026-05"
+      },
+      "title": {
+        "az": "İlk game jam-imizi keçirdik",
+        "en": "We held our first game jam"
+      },
+      "text": {
+        "az": "6 həftəlik təlimdən sonra üç günlük yarış, 16 000 dollar mükafat fondu.",
+        "en": "A three-day contest after six weeks of training, with a prize fund of $16,000."
+      },
+      "image": {
+        "src": "milestones/jam.webp",
+        "width": 1400,
+        "height": 932,
+        "alt": {
+          "az": "Game jam qalibləri səhnədə çeklərlə",
+          "en": "Game jam winners on stage with their cheques"
+        }
+      },
+      "post": "DYwISVYiNHv",
+      "home": true
+    },
+    {
+      "type": "event",
+      "date": {
+        "az": "iyun 2026",
+        "en": "June 2026",
+        "iso": "2026-06"
+      },
+      "title": {
+        "az": "AWS qrupumuz quruldu",
+        "en": "Our AWS group was founded"
+      },
+      "text": {
+        "az": "AWS Student Builder Group OYU universitetdə fəaliyyətə başladı.",
+        "en": "The AWS Student Builder Group OYU began its work at the university."
+      },
+      "image": {
+        "src": "milestones/aws.webp",
+        "width": 1000,
+        "height": 666,
+        "alt": {
+          "az": "Şıxı İbrahimov mərkəzin loqosu qarşısında",
+          "en": "Şıxı İbrahimov in front of the center’s logo"
+        }
+      },
+      "post": "DaNb0l9CIoO"
+    },
+    {
+      "type": "event",
+      "date": {
+        "az": "iyul 2026",
+        "en": "July 2026",
+        "iso": "2026-07"
+      },
+      "title": {
+        "az": "Startap və İnkubasiya Mərkəzi açıldı",
+        "en": "The Startup and Incubation Center opened"
+      },
+      "text": {
+        "az": "Açılışda universitetin rəhbərliyi, müəllimlər və tələbələr iştirak etdi.",
+        "en": "The university’s leadership, teachers and students came to the opening."
+      },
+      "image": {
+        "src": "milestones/acilis.webp",
+        "width": 1400,
+        "height": 926,
+        "alt": {
+          "az": "Mərkəzin açılış mərasimi",
+          "en": "Opening ceremony of the center"
+        }
+      },
+      "post": "DaXfNeRCNDl",
+      "home": true
+    },
+    {
+      "type": "event",
+      "date": {
+        "az": "avqust 2026",
+        "en": "August 2026",
+        "iso": "2026-08"
+      },
+      "title": {
+        "az": "Game jam-dən Şanxaya",
+        "en": "From the game jam to Shanghai"
+      },
+      "text": {
+        "az": "Tələbələrimiz Pocket Gamer Connects sammitində universiteti təmsil etdi.",
+        "en": "Our students represented the university at the Pocket Gamer Connects summit."
+      },
+      "image": {
+        "src": "milestones/sanxay.webp",
+        "width": 1400,
+        "height": 1049,
+        "alt": {
+          "az": "Tələbələrimiz Şanxayda, Pocket Gamer Connects stendinin qarşısında",
+          "en": "Our students in Shanghai, in front of the Pocket Gamer Connects stand"
+        }
+      },
+      "post": "DbtYGIIgBAf",
+      "home": true
+    },
+    {
+      "type": "event",
+      "date": {
+        "az": "noyabr 2026",
+        "en": "November 2026",
+        "iso": "2026-11"
+      },
+      "title": {
+        "az": "CyberAI Hackathon keçirdik",
+        "en": "We held the CyberAI Hackathon"
+      },
+      "text": {
+        "az": "Finalda 10 komanda, 6000 AZN mükafat. Qalib: ZeroTrace.",
+        "en": "10 teams in the final, 6,000 AZN in prizes. Winner: ZeroTrace."
+      },
+      "image": {
+        "src": "site/cheque.webp",
+        "width": 1059,
+        "height": 705,
+        "alt": {
+          "az": "ZeroTrace komandası 3000 AZN-lik çeklə səhnədə",
+          "en": "Team ZeroTrace on stage with a cheque for 3,000 AZN"
+        }
+      },
+      "post": "Df6mip5EQ9N"
+    },
+    {
+      "type": "event",
+      "date": {
+        "az": "dekabr 2026",
+        "en": "December 2026",
+        "iso": "2026-12"
+      },
+      "title": {
+        "az": "Startapımız ölkə mükafatı aldı",
+        "en": "Our startup won a national award"
+      },
+      "text": {
+        "az": "SeaSentry NETTY 2026-da ilin süni intellekt həlli seçildi.",
+        "en": "SeaSentry was named AI Solution of the Year at NETTY 2026."
+      },
+      "image": {
+        "src": "milestones/netty.webp",
+        "width": 685,
+        "height": 514,
+        "alt": {
+          "az": "SeaSentry NETTY mükafatı ilə",
+          "en": "SeaSentry with the NETTY award"
+        }
+      },
+      "post": "DhPZRqJIv9n",
+      "home": false
+    },
+    {
+      "type": "counter",
+      "value": 30,
+      "title": {
+        "az": "30-dan çox",
+        "en": "30+"
+      },
+      "text": {
+        "az": "təlim, seminar və görüş bu yol boyu keçirdik.",
+        "en": "training sessions, seminars and meetings held along the way."
+      }
+    },
+    {
+      "type": "planned",
+      "date": {
+        "az": "aprel 2027",
+        "en": "April 2027",
+        "iso": "2027-04"
+      },
+      "title": {
+        "az": "Ən böyük tədbirimiz: AWS Student Community Day",
+        "en": "Our biggest event: AWS Student Community Day"
+      },
+      "text": {
+        "az": "Odlar Yurdu Universitetində 200-dən çox iştirakçı gözlənilir.",
+        "en": "More than 200 participants are expected at Odlar Yurdu University."
+      },
+      "image": {
+        "src": "milestones/aws-scd.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": {
+          "az": "AWS Student Community Day tədbirinin örtüyü",
+          "en": "Cover of the AWS Student Community Day event"
+        }
+      },
+      "badge": {
+        "az": "Planlaşdırılır",
+        "en": "Planned"
+      },
+      "link": "https://aws-scd-baku.vercel.app/",
+      "actions": [
+        {
+          "label": {
+            "az": "Rəsmi sayt",
+            "en": "Official website"
+          },
+          "href": "https://aws-scd-baku.vercel.app/",
+          "external": true
+        },
+        {
+          "label": {
+            "az": "Qeydiyyat tezliklə açılır",
+            "en": "Registration opens soon"
+          },
+          "disabled": true
+        }
+      ],
+      "name": {
+        "az": "AWS Student Community Day",
+        "en": "AWS Student Community Day"
+      }
+    }
+  ]
+}

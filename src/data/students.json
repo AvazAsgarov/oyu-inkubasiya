@@ -1,0 +1,307 @@
+{
+  "heading": {
+    "az": "Nəticələrin arxasındakı tələbələr",
+    "en": "The students behind the results"
+  },
+  "all": {
+    "az": "Bütün tələbələrin profilləri",
+    "en": "All student profiles"
+  },
+  "resultsTitle": {
+    "az": "Nəticələri",
+    "en": "Results"
+  },
+  "index": {
+    "az": "Tələbələr",
+    "en": "Students"
+  },
+  "previous": {
+    "az": "Əvvəlki tələbələr",
+    "en": "Previous students"
+  },
+  "next": {
+    "az": "Növbəti tələbələr",
+    "en": "Next students"
+  },
+  "items": [
+    {
+      "id": "leyla",
+      "name": "Leyla Qurbanova",
+      "summary": {
+        "az": "Oyun dizayneri. DevOra ilə OYU Game Jam-də 5-ci, GameJam+ 2026-da 6-cı yeri tutub, Şanxayda Pocket Gamer Connects sammitində iştirak edib.",
+        "en": "Game designer. With DevOra she took 5th place at OYU Game Jam and 6th at GameJam+ 2026, and attended the Pocket Gamer Connects summit in Shanghai."
+      },
+      "image": {
+        "src": "students/leyla.webp",
+        "width": 780,
+        "height": 936,
+        "alt": {
+          "az": "Leyla Qurbanova Pocket Gamer Connects sammitində",
+          "en": "Leyla Qurbanova at the Pocket Gamer Connects summit"
+        }
+      },
+      "pageImageWide": {
+        "src": "students/leyla-genis.webp",
+        "width": 1220,
+        "height": 581,
+        "media": "(min-width:680px)"
+      },
+      "profile": {
+        "title": "Leyla Qurbanova",
+        "subtitle": {
+          "az": "Oyun dizayneri, 2-ci kurs tələbəsi",
+          "en": "Game designer, 2nd-year student"
+        },
+        "body": {
+          "az": "Oyun dizaynı ilə məşğul olur, Data Science öyrənir. GameJam+ 2026-da DevOra komandasına rəhbərlik edib.\n\n2026-cı ilin iyulunda Xsolla və İRİA-nın dəstəyi ilə Şanxayda keçirilən beynəlxalq Pocket Gamer Connects sammitində universiteti təmsil edib.\n\nDiv Academy-nin “Gələcəyi Yazanlar” proqramında 60% təqaüdlə Data Science üzrə təhsil alır. DOST Agentliyində könüllü kimi vətəndaşlara sosial xidmətlərdə dəstək olub.\n\nNəticələri:\n• OYU GameDev Bootcamp: proqramı bitirib\n• OYU Game Jam: 13 komanda arasında 5-ci yer, 2200 AZN mükafat\n• GameJam+ 2026: 19 komanda arasında 6-cı yer\n• FireLand Hackathon: 4-cü yer, 500 AZN dəyərində təlim kuponu\n• “Sənaye 4.0: Hakaton 2025”: sertifikat\n• ICPC Azerbaijan 2025, seçim mərhələsi: 173 komanda arasında 94-cü yer",
+          "en": "Leyla designs games and studies data science. She led the DevOra team at GameJam+ 2026.\n\nIn July 2026 she represented the university at Pocket Gamer Connects, an international summit in Shanghai, with the support of Xsolla and the Innovation and Digital Development Agency.\n\nShe is studying data science at Div Academy on a 60% scholarship under the “Gələcəyi Yazanlar” program. She has also volunteered at the DOST Agency, helping citizens with social services.\n\nResults:\n• OYU GameDev Bootcamp: completed the program\n• OYU Game Jam: 5th place out of 13 teams, 2,200 AZN prize\n• GameJam+ 2026: 6th place out of 19 teams\n• FireLand Hackathon: 4th place, training voucher worth 500 AZN\n• Industry 4.0: Hackathon 2025: certificate\n• ICPC Azerbaijan 2025, qualification round: 94th place out of 173 teams"
+        },
+        "action": {
+          "label": {
+            "az": "Pocket Gamer Connects paylaşımı",
+            "en": "Pocket Gamer Connects post"
+          },
+          "post": "DbtYGIIgBAf"
+        }
+      }
+    },
+    {
+      "id": "sixi",
+      "name": "Şıxı İbrahimov",
+      "summary": {
+        "az": "SeaSentry startapının qurucusu, NETTY 2026 qalibi. AWS Student Builder Group OYU-ya rəhbərlik edir.",
+        "en": "Founder of the startup SeaSentry, a NETTY 2026 winner. Leads the AWS Student Builder Group at OYU."
+      },
+      "image": {
+        "src": "students/sixi.webp",
+        "width": 630,
+        "height": 756,
+        "alt": {
+          "az": "Şıxı İbrahimov Holberton School məzun günündə",
+          "en": "Şıxı İbrahimov at the Holberton School graduation"
+        }
+      },
+      "post": "DhPZRqJIv9n"
+    },
+    {
+      "id": "nihad",
+      "name": "Nihad Ağazadə",
+      "summary": {
+        "az": "Replit-in Azərbaycandakı icma səfiri, Replit Baku icmasının rəhbəri.",
+        "en": "Replit’s community ambassador in Azerbaijan and head of the Replit Baku community."
+      },
+      "image": {
+        "src": "students/nihad.webp",
+        "width": 780,
+        "height": 936,
+        "alt": {
+          "az": "Nihad Ağazadə",
+          "en": "Nihad Ağazadə"
+        }
+      },
+      "post": "DcLeKEVg_Jy"
+    },
+    {
+      "id": "ayxan",
+      "name": "Ayxan Mahmudzadə",
+      "summary": {
+        "az": "PAŞA Bank və Div Academy-nin “AI for Good” proqramına seçilib.",
+        "en": "Selected for the “AI for Good” program by PAŞA Bank and Div Academy."
+      },
+      "image": {
+        "src": "students/ayxan.webp",
+        "width": 780,
+        "height": 936,
+        "alt": {
+          "az": "Ayxan Mahmudzadə",
+          "en": "Ayxan Mahmudzadə"
+        }
+      },
+      "post": "DUSxasSiDha"
+    },
+    {
+      "id": "amin",
+      "name": "Amin Rəhimov",
+      "summary": {
+        "az": "DevOra oyun studiyasının art direktoru. OYU Game Jam-də 5-ci, GameJam+ 2026-da 6-cı yer.",
+        "en": "Art director of the game studio DevOra. 5th place at OYU Game Jam, 6th at GameJam+ 2026."
+      },
+      "image": {
+        "src": "students/amin.webp",
+        "width": 790,
+        "height": 948,
+        "alt": {
+          "az": "Amin Rəhimov",
+          "en": "Amin Rəhimov"
+        }
+      },
+      "pageImage": {
+        "src": "students/amin-genis.webp",
+        "width": 1122,
+        "height": 1256,
+        "alt": {
+          "az": "Amin Rəhimov",
+          "en": "Amin Rəhimov"
+        }
+      },
+      "profile": {
+        "title": "Amin Rəhimov",
+        "subtitle": {
+          "az": "Kompüter mühəndisliyi, ingilis bölməsi, 2-ci kurs",
+          "en": "Computer engineering, English-taught program, 2nd year"
+        },
+        "body": {
+          "az": "Oyunlar üçün 2D qrafika çəkir, 3D modelləşdirmə öyrənir. Python və veb proqramlaşdırma ilə də məşğul olur.\n\nQrup yoldaşları ilə birlikdə qurduğu DevOra oyun studiyasının art direktorudur. Komanda hazırda SOCCER PACKS adlı futbol kart oyununu hazırlayır.\n\n2026-cı ildə iştirak etdiyi tədbirlər:\n• OYU Game Jam: 5-ci yer\n• GameJam+: 6-cı yer\n• GamePons Jam: 10-cu yer\n• GəncVİZYON ideyatonu: finalist\n• Odlar Yurdu GameDev Bootcamp: iştirakçı\n• Replit AI & Dev Hackathon Baku: iştirakçı",
+          "en": "Amin draws 2D art for games and is learning 3D modelling. He also works with Python and web programming.\n\nHe is the art director of DevOra, the game studio he founded with his groupmates. The team is now making SOCCER PACKS, a football card game.\n\nEvents he took part in during 2026:\n• OYU Game Jam: 5th place\n• GameJam+: 6th place\n• GamePons Jam: 10th place\n• GəncVİZYON Ideathon: finalist\n• Odlar Yurdu GameDev Bootcamp: participant\n• Replit AI & Dev Hackathon Baku: participant"
+        },
+        "action": {
+          "label": {
+            "az": "DevOra-nın GameJam+ nəticəsi",
+            "en": "DevOra at GameJam+"
+          },
+          "post": "DfVBg1xiCjc"
+        }
+      }
+    },
+    {
+      "id": "kenan",
+      "name": "Kənan Əhmədov",
+      "summary": {
+        "az": "Full stack proqramçı. Div Academy-nin Full Stack proqramını bitirib, ICPC Azerbaijan-ın regional mərhələsinə üç il ardıcıl vəsiqə qazanıb.",
+        "en": "Full stack developer. Completed the Full Stack program at Div Academy and qualified for the regional round of ICPC Azerbaijan three years in a row."
+      },
+      "image": {
+        "src": "students/kenan.webp",
+        "width": 800,
+        "height": 960,
+        "alt": {
+          "az": "Kənan Əhmədov Div Academy diplomu ilə",
+          "en": "Kənan Əhmədov with his Div Academy diploma"
+        }
+      },
+      "profile": {
+        "title": "Kənan Əhmədov",
+        "subtitle": {
+          "az": "Full stack proqramçı. İnformasiya texnologiyaları, 3-cü kurs",
+          "en": "Full stack developer. Information technology, 3rd year"
+        },
+        "body": {
+          "az": "TypeScript, React və Node.js ilə işləyir.\n\nSon layihəsi Sərfəli Səbətdir: Azərbaycan supermarketlərində qiymətləri müqayisə edən və səbətin ümumi məbləğini hesablayan xidmət.\n\nDiv Academy-nin Full Stack Web Development proqramını 2026-cı ilin dekabrında bitirib. Frontend üzrə I dərəcəli diplomu var.\n\nKomandası ilə Gameponsjam Vol. 5-də 5-ci yeri qazanaraq Gamepons Compass IV oyun inkubasiya proqramına qəbul olunub. Bu uğurdan sonra HamsterGang oyun studiyasını qurublar. Studiya Donertective və After Zero oyunlarını buraxıb.\n\nNəticələri:\n• ICPC Azerbaijan: 2024, 2025 və 2026-cı illərdə regional mərhələyə vəsiqə\n• FireLand Hackathon: 5-ci yer\n• Gameponsjam Vol. 5: 5-ci yer\n• OYU GameDev Bootcamp: 8-ci yer",
+          "en": "Kənan works with TypeScript, React and Node.js.\n\nHis latest project is Sərfəli Səbət, a service that compares prices in Azerbaijani supermarkets and works out the total cost of a basket.\n\nHe completed the Full Stack Web Development program at Div Academy in December 2026. He holds a first-degree diploma in front-end development.\n\nWith his team he took 5th place at Gameponsjam Vol. 5 and was accepted into the Gamepons Compass IV game incubation program. After this success they founded the game studio HamsterGang, which has released the games Donertective and After Zero.\n\nResults:\n• ICPC Azerbaijan: qualified for the regional round in 2024, 2025 and 2026\n• FireLand Hackathon: 5th place\n• Gameponsjam Vol. 5: 5th place\n• OYU GameDev Bootcamp: 8th place"
+        },
+        "action": {
+          "label": {
+            "az": "ICPC nəticəsi",
+            "en": "ICPC result"
+          },
+          "post": "DQpeuSgCFrE"
+        }
+      }
+    },
+    {
+      "id": "abdulla",
+      "name": "Abdulla Abdullazadə",
+      "summary": {
+        "az": "CanYouHack platformasının qurucusu, Expressbank-da DevSecOps təcrübəçisi.",
+        "en": "Founder of the CanYouHack platform and DevSecOps intern at Expressbank."
+      },
+      "image": {
+        "src": "students/abdulla.webp",
+        "width": 640,
+        "height": 768,
+        "alt": {
+          "az": "Abdulla Abdullazadə",
+          "en": "Abdulla Abdullazadə"
+        }
+      },
+      "profile": {
+        "title": "Abdulla Abdullazadə",
+        "subtitle": {
+          "az": "Kibertəhlükəsizlik və proqram mühəndisliyi",
+          "en": "Cybersecurity and software engineering"
+        },
+        "body": {
+          "az": "CanYouHack platformasının qurucusudur. Bu CTF platformasında kibertəhlükəsizlik praktiki tapşırıqlarla öyrənilir, beynəlxalq NovruzCTF 2026 yarışı da burada keçirilib.\n\n2026-cı ilin oktyabrından Expressbank-da DevSecOps təcrübəçisidir. Əvvəl Neurotime-da proqram mühəndisi işləyib.\n\nNəticələri:\n• JOSEPHCUP 2025, VEX V5 robototexnika üzrə Azərbaycan çempionatı: robot bacarıqları üzrə 3-cü yer\n• SAF 2024, CubeSAT: komandanın mentoru kimi 2-ci yer\n• SAF 2024, VEX V5: “Amaze Award” mükafatı\n• SAF 2023: “Attractive Team” mükafatı\n• Respublika Fənn Olimpiadası, informatika: finalist\n• İDDA CUP: finalist\n• Beynəlxalq Kibertəhlükəsizlik Olimpiadası (NUS, Sinqapur): iştirakçı",
+          "en": "Abdulla is the founder of CanYouHack, a CTF platform where people learn cybersecurity by solving practical challenges. The international NovruzCTF 2026 competition was held on it.\n\nHe has been a DevSecOps intern at Expressbank since October 2026. Before that he worked as a software engineer at Neurotime.\n\nResults:\n• JOSEPHCUP 2025, Azerbaijan VEX V5 robotics championship: 3rd place in robot skills\n• SAF 2024, CubeSAT: 2nd place, as a team mentor\n• SAF 2024, VEX V5: Amaze Award\n• SAF 2023: Attractive Team award\n• National Subject Olympiad, informatics: finalist\n• İDDA CUP: finalist\n• International Cyber Security Olympiad (NUS, Singapore): participant"
+        },
+        "action": {
+          "label": {
+            "az": "LinkedIn profili",
+            "en": "LinkedIn profile"
+          },
+          "href": "https://www.linkedin.com/in/abdullaxows/"
+        }
+      }
+    },
+    {
+      "id": "okan",
+      "name": "Okan Əliyev",
+      "summary": {
+        "az": "DevOra oyun studiyasında oyun proqramçısı. Komandası GameJam+ 2026-da 6-cı yeri tutub, ilk oyununu satışa hazırlayır.",
+        "en": "Game developer at the game studio DevOra. His team took 6th place at GameJam+ 2026 and is preparing its first game for release."
+      },
+      "image": {
+        "src": "students/okan.webp",
+        "width": 780,
+        "height": 936,
+        "alt": {
+          "az": "Okan Əliyev",
+          "en": "Okan Əliyev"
+        }
+      },
+      "profile": {
+        "title": "Okan Əliyev",
+        "subtitle": {
+          "az": "Oyun proqramçısı, 2-ci kurs tələbəsi",
+          "en": "Game developer, 2nd-year student"
+        },
+        "body": {
+          "az": "DevOra oyun studiyasının qurucularındandır.\n\nDörd oyun layihəsi üzərində işləyir. Biri satışa hazırlanır, qalan üçü demo mərhələsindədir.\n\nMədəniyyət Nazirliyinin təşkilatçılığı və Yaradıcı Mərkəzin dəstəyi ilə keçirilən oyun inkubasiya proqramının iştirakçısıdır.\n\nNəticələri:\n• OYU Game Jam: 13 komanda arasında 5-ci yer, 2200 AZN mükafat\n• GameJam+ 2026: 19 komanda arasında 6-cı yer\n• Global Game Jam: iştirakçı\n• Sumqayıt Cup 2026: proqramlaşdırma müsabiqəsində universiteti təmsil edib",
+          "en": "Okan is one of the founders of the game studio DevOra.\n\nHe is working on four game projects. One is being prepared for release, and the other three are at the demo stage.\n\nHe is taking part in a game incubation program organized by the Ministry of Culture with the support of the Creative Center.\n\nResults:\n• OYU Game Jam: 5th place out of 13 teams, 2,200 AZN prize\n• GameJam+ 2026: 6th place out of 19 teams\n• Global Game Jam: participant\n• Sumqayıt Cup 2026: represented the university in the programming contest"
+        },
+        "action": {
+          "label": {
+            "az": "DevOra-nın GameJam+ nəticəsi",
+            "en": "DevOra at GameJam+"
+          },
+          "post": "DfVBg1xiCjc"
+        }
+      }
+    },
+    {
+      "id": "tahir",
+      "name": "Tahir Qubadov",
+      "summary": {
+        "az": "DevOra oyun studiyasında oyun dizayneri. GameJam+ 2026-da 6-cı, Gameponsjam Vol. 5-də 10-cu yeri tutub.",
+        "en": "Game designer at the game studio DevOra. Took 6th place at GameJam+ 2026 and 10th at Gameponsjam Vol. 5."
+      },
+      "image": {
+        "src": "students/tahir.webp",
+        "width": 780,
+        "height": 936,
+        "alt": {
+          "az": "Tahir Qubadov Gameponsjam tədbirində",
+          "en": "Tahir Qubadov at Gameponsjam"
+        }
+      },
+      "profile": {
+        "title": "Tahir Qubadov",
+        "subtitle": {
+          "az": "Oyun dizayneri, DevOra",
+          "en": "Game designer, DevOra"
+        },
+        "body": {
+          "az": "Nəticələri:\n• GameJam+ 2026: 19 komanda arasında 6-cı yer\n• Gameponsjam Vol. 5: 10-cu yer",
+          "en": "Results:\n• GameJam+ 2026: 6th place out of 19 teams\n• Gameponsjam Vol. 5: 10th place"
+        },
+        "action": {
+          "label": {
+            "az": "DevOra-nın GameJam+ nəticəsi",
+            "en": "DevOra at GameJam+"
+          },
+          "post": "DfVBg1xiCjc"
+        }
+      }
+    }
+  ]
+}

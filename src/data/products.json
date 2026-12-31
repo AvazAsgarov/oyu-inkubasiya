@@ -1,0 +1,30 @@
+{
+  "heading": {
+    "az": "Özünüz yoxlayın",
+    "en": "Try them yourself"
+  },
+  "intro": {
+    "az": "Mərkəzin ətrafında böyüyən komandaların məhsulları və oyunları. Adı seçin, ekranı görün, saytı açın.",
+    "en": "Products and games by teams growing around the center. Pick a name, see the screen, open the site."
+  },
+  "choose": {
+    "az": "Məhsullar və studiyalar",
+    "en": "Products and studios"
+  },
+  "games": {
+    "az": "Oyunlar",
+    "en": "Games"
+  },
+  "studios": {
+    "az": "Oyun studiyaları",
+    "en": "Game studios"
+  },
+  "contact": {
+    "az": "Komanda ilə əlaqə",
+    "en": "Contact the team"
+  },
+  "all": {
+    "az": "Bütün startaplar və studiyalar",
+    "en": "All startups and studios"
+  }
+}

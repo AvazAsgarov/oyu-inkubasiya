@@ -1,0 +1,389 @@
+[
+  {
+    "id": "devora",
+    "name": "DevOra",
+    "text": {
+      "az": "Odlar Yurdu Universitetinin tələbələri tərəfindən yaradılmış oyun studiyası. Komanda strategiya, tapmaca və macəra janrlarında oyunlar hazırlayır, oyun yaratma yarışlarında iştirak edir.",
+      "en": "A game studio created by students of Odlar Yurdu University. The team develops strategy, puzzle and adventure games and takes part in game development contests."
+    },
+    "facts": [
+      {
+        "label": {
+          "az": "GameDev Bootcamp 2026",
+          "en": "GameDev Bootcamp 2026"
+        },
+        "value": {
+          "az": "5-ci yer",
+          "en": "5th place"
+        }
+      },
+      {
+        "label": {
+          "az": "GameJam+ 2026",
+          "en": "GameJam+ 2026"
+        },
+        "value": {
+          "az": "19 komanda arasında 6-cı yer",
+          "en": "6th place among 19 teams"
+        }
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "az": "Rəsmi sayt",
+          "en": "Official website"
+        },
+        "href": "https://devora-games.github.io/",
+        "external": true
+      }
+    ],
+    "games": [
+      {
+        "name": "GambleOrDie",
+        "text": {
+          "az": "İki nəfərlik strateji kart oyunu",
+          "en": "Two-player strategy card game"
+        },
+        "image": {
+          "src": "games/gamble.webp",
+          "width": 1000,
+          "height": 750,
+          "alt": {
+            "az": "GambleOrDie oyunundan görüntü",
+            "en": "Screenshot of GambleOrDie"
+          },
+          "focus": "50% 50%"
+        },
+        "link": {
+          "label": {
+            "az": "Oyunun səhifəsi",
+            "en": "Game page"
+          },
+          "href": "https://okaniyev.itch.io/gambleordie",
+          "ariaLabel": {
+            "az": "GambleOrDie: oyunun səhifəsi",
+            "en": "GambleOrDie: game page"
+          },
+          "external": true
+        }
+      },
+      {
+        "name": "Ghost Mirror",
+        "text": {
+          "az": "Tapmaca və macəra oyunu",
+          "en": "Puzzle adventure game"
+        },
+        "image": {
+          "src": "games/ghost.webp",
+          "width": 1000,
+          "height": 750,
+          "alt": {
+            "az": "Ghost Mirror oyunundan görüntü",
+            "en": "Screenshot of Ghost Mirror"
+          },
+          "focus": "50% 50%"
+        },
+        "link": {
+          "label": {
+            "az": "Oyunun səhifəsi",
+            "en": "Game page"
+          },
+          "href": "https://okaniyev.itch.io/ghost-mirror",
+          "ariaLabel": {
+            "az": "Ghost Mirror: oyunun səhifəsi",
+            "en": "Ghost Mirror: game page"
+          },
+          "external": true
+        }
+      },
+      {
+        "name": "pm",
+        "text": {
+          "az": "Macəra oyunu",
+          "en": "Adventure game"
+        },
+        "image": {
+          "src": "games/pm.webp",
+          "width": 1000,
+          "height": 750,
+          "alt": {
+            "az": "pm oyunundan görüntü",
+            "en": "Screenshot of pm"
+          },
+          "focus": "50% 50%"
+        },
+        "link": {
+          "label": {
+            "az": "Oyunun səhifəsi",
+            "en": "Game page"
+          },
+          "href": "https://okaniyev.itch.io/pm",
+          "ariaLabel": {
+            "az": "pm: oyunun səhifəsi",
+            "en": "pm: game page"
+          },
+          "external": true
+        }
+      },
+      {
+        "name": "Soccer Packs",
+        "text": {
+          "az": "Futbol kolleksiya oyunu, hazırlanır",
+          "en": "Football collecting game, in development"
+        },
+        "image": {
+          "src": "games/soccer.webp",
+          "width": 1000,
+          "height": 750,
+          "alt": {
+            "az": "Soccer Packs oyunundan görüntü",
+            "en": "Screenshot of Soccer Packs"
+          },
+          "focus": "50% 50%"
+        },
+        "link": {
+          "label": {
+            "az": "Studiyanın itch.io səhifəsi",
+            "en": "The studio’s itch.io page"
+          },
+          "href": "https://okaniyev.itch.io/",
+          "ariaLabel": {
+            "az": "Soccer Packs: studiyanın itch.io səhifəsi",
+            "en": "Soccer Packs: the studio’s itch.io page"
+          },
+          "external": true
+        }
+      }
+    ],
+    "line": {
+      "az": "Tələbələrin qurduğu studiya strategiya, tapmaca və macəra oyunları hazırlayır.",
+      "en": "A studio created by students that makes strategy, puzzle and adventure games."
+    },
+    "highlight": {
+      "az": "GameJam+ 2026-da 19 komanda arasında altıncı yer",
+      "en": "6th place among 19 teams at GameJam+ 2026"
+    },
+    "post": {
+      "code": "DfVBg1xiCjc",
+      "label": {
+        "az": "Yarış haqqında",
+        "en": "About the contest"
+      }
+    },
+    "frame": {
+      "background": "#1d1136",
+      "text": "#ffffff"
+    }
+  },
+  {
+    "id": "megamorph",
+    "name": "MegaMorph",
+    "text": {
+      "az": "Odlar Yurdu Universitetində qurulmuş oyun studiyası. Komanda müxtəlif janrlarda kompüter oyunları hazırlayır, oyun dizaynı, qrafika, proqramlaşdırma və səs işlərini özü həyata keçirir.",
+      "en": "A game studio founded at Odlar Yurdu University. The team develops computer games in different genres and handles game design, art, programming and sound itself."
+    },
+    "facts": [
+      {
+        "label": {
+          "az": "Təsisçi",
+          "en": "Founder"
+        },
+        "value": {
+          "az": "Məhəmməd Məhərrəmli",
+          "en": "Məhəmməd Məhərrəmli"
+        }
+      },
+      {
+        "label": {
+          "az": "GameDev Bootcamp 2026",
+          "en": "GameDev Bootcamp 2026"
+        },
+        "value": {
+          "az": "4-cü yer",
+          "en": "4th place"
+        }
+      },
+      {
+        "label": {
+          "az": "NeecroLearn Demo Day",
+          "en": "NeecroLearn Demo Day"
+        },
+        "value": {
+          "az": "1-ci yer",
+          "en": "1st place"
+        }
+      }
+    ],
+    "links": [
+      {
+        "label": {
+          "az": "Rəsmi sayt",
+          "en": "Official website"
+        },
+        "href": "https://megamorph.games",
+        "external": true
+      },
+      {
+        "label": {
+          "az": "E-poçt",
+          "en": "Email"
+        },
+        "href": "mailto:contact@megamorph.games"
+      }
+    ],
+    "games": [
+      {
+        "name": "Wilt",
+        "text": {
+          "az": "Parkur oyunu, GameJam+ 2026 layihəsi",
+          "en": "Parkour game, a GameJam+ 2026 project"
+        },
+        "image": {
+          "src": "games/wilt.webp",
+          "width": 890,
+          "height": 668,
+          "declaredSize": [
+            1000,
+            750
+          ],
+          "alt": {
+            "az": "Wilt oyunundan görüntü",
+            "en": "Screenshot of Wilt"
+          },
+          "focus": "50% 50%"
+        },
+        "link": {
+          "label": {
+            "az": "Oyunun səhifəsi",
+            "en": "Game page"
+          },
+          "href": "https://mahammad-maharramli.itch.io/wilt",
+          "ariaLabel": {
+            "az": "Wilt: oyunun səhifəsi",
+            "en": "Wilt: game page"
+          },
+          "external": true
+        }
+      },
+      {
+        "name": "Echo Frame",
+        "text": {
+          "az": "Səs əsaslı tapmaca, yarış qalibi",
+          "en": "Sound-based puzzle, competition winner"
+        },
+        "image": {
+          "src": "games/echo.webp",
+          "width": 890,
+          "height": 668,
+          "declaredSize": [
+            1000,
+            750
+          ],
+          "alt": {
+            "az": "Echo Frame oyunundan görüntü",
+            "en": "Screenshot of Echo Frame"
+          },
+          "focus": "50% 12%"
+        },
+        "link": {
+          "label": {
+            "az": "Oyunun səhifəsi",
+            "en": "Game page"
+          },
+          "href": "https://mahammad-maharramli.itch.io/echo-frame",
+          "ariaLabel": {
+            "az": "Echo Frame: oyunun səhifəsi",
+            "en": "Echo Frame: game page"
+          },
+          "external": true
+        }
+      },
+      {
+        "name": "Tetherival",
+        "text": {
+          "az": "Fantaziya janrında döyüş oyunu",
+          "en": "Fantasy combat game"
+        },
+        "image": {
+          "src": "games/tether.webp",
+          "width": 890,
+          "height": 668,
+          "declaredSize": [
+            1000,
+            750
+          ],
+          "alt": {
+            "az": "Tetherival oyunundan görüntü",
+            "en": "Screenshot of Tetherival"
+          },
+          "focus": "50% 50%"
+        },
+        "link": {
+          "label": {
+            "az": "Oyunun səhifəsi",
+            "en": "Game page"
+          },
+          "href": "https://mahammad-maharramli.itch.io/tetherival",
+          "ariaLabel": {
+            "az": "Tetherival: oyunun səhifəsi",
+            "en": "Tetherival: game page"
+          },
+          "external": true
+        }
+      },
+      {
+        "name": "Midnight Bazar",
+        "text": {
+          "az": "18 fərqli sonluğu olan oyun",
+          "en": "Game with 18 different endings"
+        },
+        "image": {
+          "src": "games/bazar.webp",
+          "width": 890,
+          "height": 668,
+          "declaredSize": [
+            1000,
+            750
+          ],
+          "alt": {
+            "az": "Midnight Bazar oyunundan görüntü",
+            "en": "Screenshot of Midnight Bazar"
+          },
+          "focus": "50% 100%"
+        },
+        "link": {
+          "label": {
+            "az": "Oyunun səhifəsi",
+            "en": "Game page"
+          },
+          "href": "https://mahammad-maharramli.itch.io/midnight-bazar",
+          "ariaLabel": {
+            "az": "Midnight Bazar: oyunun səhifəsi",
+            "en": "Midnight Bazar: game page"
+          },
+          "external": true
+        }
+      }
+    ],
+    "line": {
+      "az": "Oyun dizaynını, qrafikanı, proqramlaşdırmanı və səsi komanda özü hazırlayır.",
+      "en": "The team does its own game design, art, programming and sound."
+    },
+    "highlight": {
+      "az": "“Echo Frame” NeecroLearn Demo Day-də birinci oldu",
+      "en": "“Echo Frame” took 1st place at NeecroLearn Demo Day"
+    },
+    "post": {
+      "code": "DhSrCnHIoXw",
+      "label": {
+        "az": "Mükafat haqqında",
+        "en": "About the award"
+      }
+    },
+    "frame": {
+      "background": "#101013",
+      "text": "#ffffff"
+    }
+  }
+]
